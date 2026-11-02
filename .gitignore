@@ -1,0 +1,41 @@
+# --- Configuración local (rutas propias de cada equipo) ---
+02_config/paths.ini
+
+# --- Datos pesados: viven en disco externo, se regeneran con scripts ---
+03_data/c_raw_reads/*
+03_data/d_clean_reads/*
+03_data/e_reference_db/*
+!03_data/c_raw_reads/.gitkeep
+!03_data/d_clean_reads/.gitkeep
+!03_data/e_reference_db/.gitkeep
+
+# --- Archivos de secuencias / alineamientos (en cualquier carpeta) ---
+*.fastq
+*.fq
+*.fastq.gz
+*.fq.gz
+*.sra
+*.bam
+*.sam
+*.bt2
+*.bt2l
+
+# --- Temporales de Nextflow / Snakemake ---
+work/
+.nextflow/
+.nextflow.log*
+.snakemake/
+
+# --- Python / R / Jupyter ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Rproj.user/
+
+# --- Sistema ---
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+~$*
