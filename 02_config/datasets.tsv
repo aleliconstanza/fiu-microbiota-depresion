@@ -1,7 +1,7 @@
-id	accession	repositorio	poblacion	tecnica	linea	filtro	rol
-tunez_16s	PRJNA1495921	SRA	Túnez	16S	1_16S	-	cohorte 16S
-chongqing_16s	PRJNA1190316	SRA	China (Chongqing, adolescentes)	16S	1_16S	-	comparación 16S vs shotgun
-chongqing_wgs	PRJNA1186998	SRA	China (Chongqing, adolescentes)	shotgun	2_shotgun	-	desarrollo del pipeline; comparación 16S vs shotgun
-rusia_wgs	PRJNA762199	SRA	Rusia (Moscú)	shotgun	2_shotgun	-	cohorte adulta
-wuhan_wgs	PRJNA943232	SRA	China (Wuhan)	shotgun	2_shotgun	-	cohorte adulta
-espana_wgs	PRJEB76994	ENA	España	shotgun	2_shotgun	solo no obesos	cohorte occidental
+id	accession	tecnica	repositorio	pais	ciudad	poblacion	estudio	doi	linea	incluir	rol	nota
+tunez_16s	PRJNA1495921	16S	SRA	Tunez		adultos	sin_paper		1_16S	si	cohorte 16S	sin publicación verificada
+chongqing_16s	PRJNA1190316	16S	SRA	China	Chongqing	adolescentes	Liu2025	10.1038/s41398-025-03743-3	1_16S	si	comparación 16S vs shotgun	mismos sujetos que chongqing_wgs (ID antes del punto)
+chongqing_wgs	PRJNA1186998	shotgun	SRA	China	Chongqing	adolescentes	Liu2025	10.1038/s41398-025-03743-3	2_shotgun	si	desarrollo del pipeline; comparación 16S vs shotgun	SRA dice MiSeq/OTHER; paper dice NovaSeq
+rusia_wgs	PRJNA762199	shotgun	SRA	Rusia	Moscu	adultos	Kovtun2022	10.3390/biomedicines10092162	2_shotgun	si	cohorte adulta	ICD-10 F31-F33: revisar si incluye bipolar
+wuhan_wgs	PRJNA943232	shotgun	SRA	China	Wuhan	adultos jovenes	Chen2023	10.1016/j.neuroscience.2023.05.002	2_shotgun	si	cohorte adulta	
+espana_wgs	PRJEB76994	shotgun	ENA	Espana		adultos	MoraMartinez2026	10.1128/msystems.01263-25	2_shotgun	si	cohorte occidental	solo no obesos: regla en decisiones/filtros.tsv; IMC desde suplementario

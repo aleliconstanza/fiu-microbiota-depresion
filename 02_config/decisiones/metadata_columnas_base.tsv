@@ -1,0 +1,26 @@
+columna_final	prioridad	columna_origen	transformacion	tipo	nota
+sujeto	1	host_subject_id		texto	Wuhan
+sujeto	2	sample_alias	regex:^([A-Za-z]+_?\d+)	texto	Chongqing (YF728.338F_887R -> YF728), Rusia (PD_10)
+sujeto	3	sample_title		texto	España
+sujeto	4	bs_title		texto	Túnez (Ctrl43, MDD37)
+grupo	1	host_disease		texto	Túnez, Wuhan
+grupo	2	sample_description		texto	Chongqing (MDD/HC), España (Depression/Control)
+grupo	3	sample_alias		texto	Rusia (PD_/HC_)
+grupo	4	supl_grupo		texto	suplementario si existe
+sexo	1	host_sex		texto	Túnez, Wuhan
+sexo	2	sex		texto	España (mujer/hombre)
+sexo	3	supl_sexo		texto	suplementario
+sexo	4	sample_description	regex:\b(female|male)\b	texto	Rusia: texto libre, verificar con paper
+edad	1	host_age	regex:^(\d+(?:\.\d+)?)$	numero	solo edades exactas (Wuhan)
+edad	2	supl_edad		numero	suplementario
+edad	3	sample_description	regex:(\d{1,3})\s*years	numero	Rusia: texto libre, verificar con paper
+edad_rango	1	host_age	regex:^(\d+_\d+)$	texto	Túnez (18_29...)
+imc	1	host_body_mass_index		numero	Túnez, Wuhan
+imc	2	supl_imc		numero	España desde el paper
+fecha_toma	1	collection_date		texto	
+plataforma	1	instrument_model		texto	Chongqing WGS mal rotulado (MiSeq)
+estrategia	1	library_strategy		texto	
+layout	1	library_layout		texto	
+lecturas	1	read_count		numero	pares de lecturas por run
+bases	1	base_count		numero	
+gb_fastq	1	fastq_bytes	suma_gb	numero	R1+R2 en GB

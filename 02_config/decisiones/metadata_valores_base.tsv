@@ -1,0 +1,16 @@
+columna_final	valor_original	valor_final	coincidencia	nota
+grupo	MDD	MDD	exacta	Túnez, Chongqing
+grupo	Major depressive disorder	MDD	exacta	Wuhan
+grupo	Depression	MDD	exacta	España
+grupo	PD_	MDD	prefijo	Rusia
+grupo	HC	HC	exacta	Chongqing
+grupo	Healthy	HC	exacta	Túnez
+grupo	Healthy control	HC	exacta	Wuhan
+grupo	Control	HC	exacta	España
+grupo	HC_	HC	prefijo	Rusia
+sexo	female	F	exacta	
+sexo	mujer	F	exacta	España
+sexo	F	F	exacta	
+sexo	male	M	exacta	
+sexo	hombre	M	exacta	España
+sexo	M	M	exacta	
