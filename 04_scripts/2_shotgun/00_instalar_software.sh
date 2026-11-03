@@ -8,7 +8,9 @@
 #   fiu_nextflow    : Nextflow 25.04.8 + OpenJDK 17 + nf-core tools
 #   fiu_tools       : fastp, bowtie2, samtools, sylph, fastqc, multiqc, seqtk, aria2, pigz,
 #                     sra-tools, entrez-direct
-#   fiu_humann      : HUMAnN 3.9 + MetaPhlAn 4.1.1 + DIAMOND 2.0.15 (versiones emparejadas)
+#   fiu_humann      : HUMAnN 3.9 + MetaPhlAn 4.1.1 (versiones emparejadas)
+#   fiu_diamond     : DIAMOND 2.0.15 aparte (su libzlib antigua choca con MetaPhlAn/R); HUMAnN lo usa con
+#                     --diamond ~/miniforge3/envs/fiu_diamond/bin
 #   nf-core/taxprofiler 2.0.1 (descarga del pipeline; sus herramientas vienen en contenedores Docker)
 #   Docker Engine   : solo con --docker (en WSL requiere systemd=true en /etc/wsl.conf)
 #
@@ -114,17 +116,20 @@ escribir_yml fiu_tools \
   "  - seqtk" "  - aria2" "  - pigz" "  - sra-tools" "  - entrez-direct"
 escribir_yml fiu_humann \
   "name: fiu_humann" "channels: [conda-forge, bioconda]" "dependencies:" \
-  "  - python=3.12" "  - humann=3.9" "  - metaphlan=4.1.1" "  - diamond=2.0.15" "  - bowtie2" "  - samtools"
+  "  - python=3.12" "  - humann=3.9" "  - metaphlan=4.1.1" "  - bowtie2" "  - samtools"
+escribir_yml fiu_diamond \
+  "name: fiu_diamond" "channels: [conda-forge, bioconda]" "dependencies:" \
+  "  - diamond=2.0.15"
 
 # ---------------------------------------------------------------- 4. crear/actualizar entornos
 paso "4. Entornos conda (puede tardar 10–30 min la primera vez)"
-for env in fiu_nextflow fiu_tools fiu_humann; do
+for env in fiu_nextflow fiu_tools fiu_humann fiu_diamond; do
   if conda env list | awk '{print $1}' | grep -qx "$env"; then
     echo "   actualizando $env…"
-    "$MAMBA" env update -n "$env" -f "$ENVS/$env.yml" --prune -q
+    "$MAMBA" env update -n "$env" -f "$ENVS/$env.yml" --prune -q || { echo "   ✘ falló $env: corre sin -q para ver el detalle: $MAMBA env update -n $env -f $ENVS/$env.yml"; exit 1; }
   else
     echo "   creando $env…"
-    "$MAMBA" env create -f "$ENVS/$env.yml" -q
+    "$MAMBA" env create -f "$ENVS/$env.yml" -q || { echo "   ✘ falló $env: corre sin -q para ver el detalle: $MAMBA env create -f $ENVS/$env.yml"; exit 1; }
   fi
   ok "$env"
 done
@@ -153,7 +158,11 @@ fi
 paso "6. nf-core/taxprofiler $TAXPROFILER_VER"
 set +u; conda activate fiu_nextflow; set -u
 export NXF_HOME="${NXF_HOME:-$HOME/.nextflow}"
-nextflow -q pull nf-core/taxprofiler -r "$TAXPROFILER_VER" -q && ok "pipeline descargado en $NXF_HOME/assets"
+if nextflow pull nf-core/taxprofiler -r "$TAXPROFILER_VER"; then
+  ok "pipeline descargado en $NXF_HOME/assets/nf-core/taxprofiler"
+else
+  echo "   ✘ no se pudo descargar nf-core/taxprofiler $TAXPROFILER_VER"; exit 1
+fi
 if (( HACER_PRUEBA )); then
   if docker info >/dev/null 2>&1; then
     PRUEBA="$(mktemp -d)"
@@ -170,37 +179,31 @@ fi  # SOLO_VERSIONES
 
 # ---------------------------------------------------------------- 7. registro de versiones
 paso "7. Registro de versiones (02_config/envs/)"
-for env in fiu_nextflow fiu_tools fiu_humann; do
+for env in fiu_nextflow fiu_tools fiu_humann fiu_diamond; do
   if conda env list | awk '{print $1}' | grep -qx "$env"; then
     conda list -n "$env" --explicit --md5 > "$ENVS/$env.lock.txt"
     ok "$env.lock.txt"
   fi
 done
 
-ver() {  # entorno, herramienta, comando
-  local env="$1" herr="$2"; shift 2
-  local v
-  v="$(conda run -n "$env" bash -c "$*" 2>&1 | grep -Eo '[0-9]+\.[0-9]+(\.[0-9]+)?([.-][0-9A-Za-z]+)?' | head -1 || true)"
-  printf '%s\t%s\t%s\t%s\n' "$herr" "${v:-NO_ENCONTRADO}" "$env" "$HOY"
+pkg() {  # entorno, paquete conda -> versión exacta instalada (desde conda list)
+  local env="$1" p="$2" v
+  v="$(conda list -n "$env" --json 2>/dev/null | python3 -c "import json,sys; d=[x for x in json.load(sys.stdin) if x['name']=='$p']; print(d[0]['version'] if d else '')" 2>/dev/null || true)"
+  printf '%s\t%s\t%s\t%s\n' "$p" "${v:-NO_ENCONTRADO}" "$env" "$HOY"
 }
 {
   printf 'herramienta\tversion\tentorno\tfecha\n'
-  ver fiu_nextflow nextflow     "nextflow -version"
-  ver fiu_nextflow java         "java -version"
-  ver fiu_nextflow nf-core      "nf-core --version"
-  printf 'nf-core/taxprofiler\t%s\tfiu_nextflow (-r)\t%s\n' "$TAXPROFILER_VER" "$HOY"
-  ver fiu_tools fastp           "fastp --version"
-  ver fiu_tools bowtie2         "bowtie2 --version | head -1"
-  ver fiu_tools samtools        "samtools --version | head -1"
-  ver fiu_tools sylph           "sylph --version"
-  ver fiu_tools fastqc          "fastqc --version"
-  ver fiu_tools multiqc         "multiqc --version"
-  ver fiu_tools seqtk           "seqtk 2>&1 | grep -i version"
-  ver fiu_tools aria2c          "aria2c --version | head -1"
-  ver fiu_tools sra-tools       "fasterq-dump --version"
-  ver fiu_humann humann         "humann --version"
-  ver fiu_humann metaphlan      "metaphlan --version"
-  ver fiu_humann diamond        "diamond version"
+  pkg fiu_nextflow nextflow
+  pkg fiu_nextflow openjdk
+  pkg fiu_nextflow nf-core
+  if [[ -d "${NXF_HOME:-$HOME/.nextflow}/assets/nf-core/taxprofiler" ]]; then
+    printf 'nf-core/taxprofiler\t%s\tfiu_nextflow (-r)\t%s\n' "$TAXPROFILER_VER" "$HOY"
+  else
+    printf 'nf-core/taxprofiler\tNO_DESCARGADO\tfiu_nextflow (-r)\t%s\n' "$HOY"
+  fi
+  for p in fastp bowtie2 samtools sylph fastqc multiqc seqtk aria2 pigz sra-tools entrez-direct; do pkg fiu_tools "$p"; done
+  for p in humann metaphlan bowtie2 python; do pkg fiu_humann "$p"; done
+  pkg fiu_diamond diamond
   if command -v docker >/dev/null; then
     printf 'docker\t%s\tsistema\t%s\n' "$(docker --version | grep -Eo '[0-9]+\.[0-9]+\.[0-9]+' | head -1)" "$HOY"
   fi
@@ -212,10 +215,10 @@ REG="$ENVS/registro_instalacion.tsv"
 [[ -f "$REG" ]] || printf 'fecha_hora\taccion\tentornos\tmd5_versiones\tcommit\tequipo\n' > "$REG"
 ACCION="instalacion"; (( SOLO_VERSIONES )) && ACCION="solo_versiones"
 COMMIT="$(git -C "$ROOT" rev-parse --short HEAD 2>/dev/null || echo sin_git)"
-printf '%s\t%s\t%s\t%s\t%s\t%s\n' "$(date --iso-8601=seconds)" "$ACCION" "fiu_nextflow,fiu_tools,fiu_humann" \
+printf '%s\t%s\t%s\t%s\t%s\t%s\n' "$(date --iso-8601=seconds)" "$ACCION" "fiu_nextflow,fiu_tools,fiu_humann,fiu_diamond" \
   "$(md5sum "$ENVS/versiones_software.tsv" | cut -d' ' -f1)" "$COMMIT" "$(hostname)" >> "$REG"
 ok "registro_instalacion.tsv actualizado"
 
 paso "Listo"
 echo "   Sube a Git: git add 02_config/envs && git commit -m \"2_shotgun: entornos read-based y versiones\""
-echo "   Uso: conda activate fiu_tools | fiu_humann | fiu_nextflow"
+echo "   Uso: conda activate fiu_tools | fiu_humann | fiu_nextflow  (HUMAnN: --diamond $CONDA_DIR/envs/fiu_diamond/bin)"
