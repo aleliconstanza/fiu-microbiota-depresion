@@ -1,0 +1,7 @@
+name: fiu_nextflow
+channels: [conda-forge, bioconda]
+dependencies:
+  - nextflow=25.04.8
+  - openjdk=17
+  - nf-core
+  - git

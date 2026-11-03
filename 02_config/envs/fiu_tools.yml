@@ -1,0 +1,15 @@
+name: fiu_tools
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.12
+  - fastp
+  - bowtie2
+  - samtools
+  - sylph
+  - fastqc
+  - multiqc
+  - seqtk
+  - aria2
+  - pigz
+  - sra-tools
+  - entrez-direct

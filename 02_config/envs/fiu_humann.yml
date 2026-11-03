@@ -1,0 +1,8 @@
+name: fiu_humann
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.12
+  - humann=3.9
+  - metaphlan=4.1.1
+  - bowtie2
+  - samtools

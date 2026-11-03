@@ -1,0 +1,4 @@
+fecha_hora	accion	entornos	md5_versiones	commit	equipo
+2026-11-03T16:35:23-03:00	instalacion	fiu_nextflow,fiu_tools,fiu_humann,fiu_diamond	94aba03a8afa63c805e58223a17fe966	c0aa3a8	Desktop1
+2026-11-03T16:39:05-03:00	instalacion	fiu_nextflow,fiu_tools,fiu_humann,fiu_diamond	ccc3e6a7ccae30267e7ea36c9d07a209	c0aa3a8	Desktop1
+2026-11-03T16:56:11-03:00	instalacion	fiu_nextflow,fiu_tools,fiu_humann,fiu_diamond	8321a2340307984c86ba48511b59142f	c0aa3a8	Desktop1

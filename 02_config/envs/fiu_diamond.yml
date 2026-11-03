@@ -1,0 +1,4 @@
+name: fiu_diamond
+channels: [conda-forge, bioconda]
+dependencies:
+  - diamond=2.0.15
