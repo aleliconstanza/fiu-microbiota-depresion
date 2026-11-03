@@ -1,0 +1,7 @@
+id	accession	sujeto	grupo	sexo	edad	edad_rango	imc	fecha_toma	plataforma	estrategia	layout	lecturas	bases	gb_fastq
+tunez_16s	PRJNA1495921	100	100	100	0	100	99	100	100	100	100	100	100	100
+chongqing_16s	PRJNA1190316	100	100	0	0	0	0	100	100	100	100	100	100	100
+chongqing_wgs	PRJNA1186998	100	100	0	0	0	0	100	100	100	100	100	100	100
+rusia_wgs	PRJNA762199	100	100	100	100	0	0	100	100	100	100	100	100	100
+wuhan_wgs	PRJNA943232	100	100	100	100	0	100	100	100	100	100	100	100	100
+espana_wgs	PRJEB76994	100	100	98	0	0	0	0	100	100	100	100	100	98

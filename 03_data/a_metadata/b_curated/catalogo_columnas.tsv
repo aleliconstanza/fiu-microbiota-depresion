@@ -1,0 +1,203 @@
+id	accession	tecnica	columna	origen	con_dato	total	valores_distintos	ejemplos
+tunez_16s	PRJNA1495921	16S	run_accession	run	150	150	150	SRR39651413 | SRR39651424 | SRR39651426 | SRR39651432 | SRR39651439 | SRR39651440
+tunez_16s	PRJNA1495921	16S	sample_accession	run	150	150	150	SAMN61661316 | SAMN61661306 | SAMN61661305 | SAMN61661299 | SAMN61661293 | SAMN61661292
+tunez_16s	PRJNA1495921	16S	secondary_sample_accession	run	150	150	150	SRS29932674 | SRS29932664 | SRS29932662 | SRS29932657 | SRS29932650 | SRS29932648
+tunez_16s	PRJNA1495921	16S	experiment_accession	run	150	150	150	SRX34337118 | SRX34337107 | SRX34337105 | SRX34337099 | SRX34337092 | SRX34337091
+tunez_16s	PRJNA1495921	16S	study_accession	run	150	150	1	PRJNA1495921
+tunez_16s	PRJNA1495921	16S	sample_alias	run	1	150	1	78D
+tunez_16s	PRJNA1495921	16S	sample_title	run	1	150	1	MDD78
+tunez_16s	PRJNA1495921	16S	sample_description	run	1	150	1	MDD78
+tunez_16s	PRJNA1495921	16S	library_name	run	150	150	150	44T | 3D | 39T | 36T | 33D | 32T
+tunez_16s	PRJNA1495921	16S	instrument_model	run	150	150	1	Illumina MiSeq
+tunez_16s	PRJNA1495921	16S	library_strategy	run	150	150	1	AMPLICON
+tunez_16s	PRJNA1495921	16S	library_source	run	150	150	1	METAGENOMIC
+tunez_16s	PRJNA1495921	16S	library_layout	run	150	150	1	PAIRED
+tunez_16s	PRJNA1495921	16S	read_count	run	150	150	150	191699 | 110515 | 111597 | 121119 | 164501 | 119464
+tunez_16s	PRJNA1495921	16S	base_count	run	150	150	150	114848232 | 66399712 | 67011093 | 72695339 | 98821125 | 71748660
+tunez_16s	PRJNA1495921	16S	fastq_bytes	run	150	150	150	26513397;38083545 | 14841053;20244023 | 16192340;21816662 | 17575875;23089768 | 23033172;30369217 | 16944898;22402104
+tunez_16s	PRJNA1495921	16S	fastq_md5	run	150	150	150	ca3b1c767aca7bf2e9b615896737b12b;0de7c79 | bb0a5df9552165aa5f78d440d1df49e7;5a664f0 | 9b9df5b72df597f79132a5f5f0ad0b89;54d6e9b | 97de35a1ed4c6ca2213bae34232996dd;f28cf78 | 314ce54a8d5e41aa39ceec54de409590;5dc02bf | 361f00ebe8a29480562e4fe94e1faf5f;ff718b8
+tunez_16s	PRJNA1495921	16S	fastq_ftp	run	150	150	150	ftp.sra.ebi.ac.uk/vol1/fastq/SRR396/013/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR396/024/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR396/026/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR396/032/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR396/039/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR396/040/
+tunez_16s	PRJNA1495921	16S	first_public	run	150	150	1	2026-07-17
+tunez_16s	PRJNA1495921	16S	fuente_runs	run	150	150	1	ENA
+tunez_16s	PRJNA1495921	16S	bs_title	muestra	150	150	150	Ctrl44 | MDD3 | Ctrl39 | Ctrl36 | MDD33 | Ctrl32
+tunez_16s	PRJNA1495921	16S	bs_description	muestra	150	150	1	Keywords: GSC:MIxS;MIMS:6.0
+tunez_16s	PRJNA1495921	16S	collection_date	muestra	150	150	1	2021/2022
+tunez_16s	PRJNA1495921	16S	env_broad_scale	muestra	150	150	1	human-associated habitat [ENVO:00000486]
+tunez_16s	PRJNA1495921	16S	env_local_scale	muestra	150	150	1	Digestive tract environment [ENVO:010010
+tunez_16s	PRJNA1495921	16S	env_medium	muestra	150	150	1	Fecal material [ENVO:00002003]
+tunez_16s	PRJNA1495921	16S	geo_loc_name	muestra	150	150	1	Tunisia:Tunisia
+tunez_16s	PRJNA1495921	16S	host	muestra	150	150	1	Homosapiens
+tunez_16s	PRJNA1495921	16S	lat_lon	muestra	150	150	1	36.8104 N 10.0827 E
+tunez_16s	PRJNA1495921	16S	host_age	muestra	150	150	5	18_29 | 40_49 | 30_39 | 50_59 | 60_65
+tunez_16s	PRJNA1495921	16S	host_body_mass_index	muestra	148	150	26	22 | 26 | 24 | 28 | 27 | 35
+tunez_16s	PRJNA1495921	16S	host_disease	muestra	150	150	2	Healthy | MDD
+tunez_16s	PRJNA1495921	16S	host_sex	muestra	150	150	2	male | female
+tunez_16s	PRJNA1495921	16S	sample_identifier	muestra	150	150	150	Ctrl-sample-44 | MDD-sample-3 | Ctrl-sample-39 | Ctrl-sample-36 | MDD-sample-33 | Ctrl-sample-32
+tunez_16s	PRJNA1495921	16S	fuente_muestras	muestra	150	150	1	NCBI BioSample
+chongqing_16s	PRJNA1190316	16S	run_accession	run	90	90	90	SRR31486022 | SRR31486029 | SRR31486033 | SRR31486037 | SRR31486044 | SRR31486060
+chongqing_16s	PRJNA1190316	16S	sample_accession	run	90	90	90	SAMN44802194 | SAMN44802187 | SAMN44802184 | SAMN44802180 | SAMN44802174 | SAMN44802159
+chongqing_16s	PRJNA1190316	16S	secondary_sample_accession	run	90	90	90	SRS23337360 | SRS23337354 | SRS23337350 | SRS23337346 | SRS23337339 | SRS23337323
+chongqing_16s	PRJNA1190316	16S	experiment_accession	run	90	90	90	SRX26854299 | SRX26854292 | SRX26854288 | SRX26854284 | SRX26854277 | SRX26854261
+chongqing_16s	PRJNA1190316	16S	study_accession	run	90	90	1	PRJNA1190316
+chongqing_16s	PRJNA1190316	16S	sample_alias	run	90	90	90	YF831.338F_893R | YF719.338F_886R | YF661.338F_883R | YF608.338F_879R | YF538.338F_873R | YF324.338F_858R
+chongqing_16s	PRJNA1190316	16S	sample_title	run	90	90	1	Metagenome or environmental sample from
+chongqing_16s	PRJNA1190316	16S	sample_description	run	90	90	2	MDD | HC
+chongqing_16s	PRJNA1190316	16S	library_name	run	90	90	90	YF831.338F_806R | YF719.338F_806R | YF661.338F_806R | YF608.338F_806R | YF538.338F_806R | YF324.338F_806R
+chongqing_16s	PRJNA1190316	16S	instrument_model	run	90	90	1	Illumina MiSeq
+chongqing_16s	PRJNA1190316	16S	library_strategy	run	90	90	1	AMPLICON
+chongqing_16s	PRJNA1190316	16S	library_source	run	90	90	2	METAGENOMIC | OTHER
+chongqing_16s	PRJNA1190316	16S	library_layout	run	90	90	1	PAIRED
+chongqing_16s	PRJNA1190316	16S	read_count	run	90	90	90	84207 | 105468 | 106774 | 85063 | 86455 | 85257
+chongqing_16s	PRJNA1190316	16S	base_count	run	90	90	90	42271914 | 52944936 | 53600548 | 42701626 | 43400410 | 42799014
+chongqing_16s	PRJNA1190316	16S	fastq_bytes	run	90	90	90	5773993;5303337 | 6213192;6150363 | 5614544;6169445 | 6988501;5091338 | 6346054;5932626 | 5468218;5479770
+chongqing_16s	PRJNA1190316	16S	fastq_md5	run	90	90	90	781958e640620fda9a5a1a0b502ac9b6;56b0a83 | 9d9bf13ffd3ddab99649d34c68343d43;834c8e4 | 979a24a38ff177aa09db413ec2545c77;bffe5f6 | 65349e10915cc8a2ad4be19289c3412b;c02b31a | d8ea611d96a6544d31f77081674e30a6;868378b | 90dd7e0e104b0bf4bad1d6773f9667a1;7b5d3a9
+chongqing_16s	PRJNA1190316	16S	fastq_ftp	run	90	90	90	ftp.sra.ebi.ac.uk/vol1/fastq/SRR314/022/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR314/029/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR314/033/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR314/037/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR314/044/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR314/060/
+chongqing_16s	PRJNA1190316	16S	first_public	run	90	90	1	2024-12-01
+chongqing_16s	PRJNA1190316	16S	fuente_runs	run	90	90	1	ENA
+chongqing_16s	PRJNA1190316	16S	bs_title	muestra	90	90	1	Metagenome or environmental sample from
+chongqing_16s	PRJNA1190316	16S	bs_description	muestra	90	90	2	MDD | HC
+chongqing_16s	PRJNA1190316	16S	host	muestra	90	90	1	Homo sapiens
+chongqing_16s	PRJNA1190316	16S	isolation_source	muestra	0	90	0	
+chongqing_16s	PRJNA1190316	16S	collection_date	muestra	90	90	1	2021-12-01
+chongqing_16s	PRJNA1190316	16S	geo_loc_name	muestra	90	90	1	China:Chongqing
+chongqing_16s	PRJNA1190316	16S	lat_lon	muestra	90	90	90	29.3156 N 106.2980 E | 29.3156 N 106.2973 E | 29.3156 N 106.2970 E | 29.3156 N 106.2966 E | 29.3156 N 106.2960 E | 29.3156 N 106.2945 E
+chongqing_16s	PRJNA1190316	16S	uniqueID	muestra	90	90	90	YF831.338F_893R | YF719.338F_886R | YF661.338F_883R | YF608.338F_879R | YF538.338F_873R | YF324.338F_858R
+chongqing_16s	PRJNA1190316	16S	fuente_muestras	muestra	90	90	1	NCBI BioSample
+chongqing_wgs	PRJNA1186998	shotgun	run_accession	run	90	90	90	SRR31670507 | SRR31670518 | SRR31670521 | SRR31670527 | SRR31670535 | SRR31670543
+chongqing_wgs	PRJNA1186998	shotgun	sample_accession	run	90	90	90	SAMN44780101 | SAMN44780091 | SAMN44780088 | SAMN44780083 | SAMN44780075 | SAMN44780068
+chongqing_wgs	PRJNA1186998	shotgun	secondary_sample_accession	run	90	90	90	SRS23496800 | SRS23496788 | SRS23496785 | SRS23496778 | SRS23496772 | SRS23496764
+chongqing_wgs	PRJNA1186998	shotgun	experiment_accession	run	90	90	90	SRX27033072 | SRX27033061 | SRX27033058 | SRX27033052 | SRX27033044 | SRX27033036
+chongqing_wgs	PRJNA1186998	shotgun	study_accession	run	90	90	1	PRJNA1186998
+chongqing_wgs	PRJNA1186998	shotgun	sample_alias	run	90	90	90	YF661 | YF538 | YF491 | YF436 | YF312 | YF1001
+chongqing_wgs	PRJNA1186998	shotgun	sample_title	run	90	90	1	Metagenome or environmental sample from
+chongqing_wgs	PRJNA1186998	shotgun	sample_description	run	90	90	2	MDD | HC
+chongqing_wgs	PRJNA1186998	shotgun	library_name	run	90	90	90	YF661 | YF538 | YF491 | YF436 | YF312 | YF1001
+chongqing_wgs	PRJNA1186998	shotgun	instrument_model	run	90	90	1	Illumina MiSeq
+chongqing_wgs	PRJNA1186998	shotgun	library_strategy	run	90	90	1	OTHER
+chongqing_wgs	PRJNA1186998	shotgun	library_source	run	90	90	1	METAGENOMIC
+chongqing_wgs	PRJNA1186998	shotgun	library_layout	run	90	90	1	PAIRED
+chongqing_wgs	PRJNA1186998	shotgun	read_count	run	90	90	90	44378557 | 47176091 | 45254292 | 51560234 | 42013198 | 43549697
+chongqing_wgs	PRJNA1186998	shotgun	base_count	run	90	90	90	13402324214 | 14247179482 | 13666796184 | 15571190668 | 12687985796 | 13152008494
+chongqing_wgs	PRJNA1186998	shotgun	fastq_bytes	run	90	90	90	3247729611;3346571255 | 3407630857;3510425493 | 3260501822;3355800869 | 3726867704;3848528201 | 3094421728;3125617803 | 3164915805;3341446113
+chongqing_wgs	PRJNA1186998	shotgun	fastq_md5	run	90	90	90	285b1d31554f83bc9d277412d48ddaf8;eaa3333 | c992ee8530bdeb1205b30c92766de54f;0414111 | 1387d1a8816cb3bedf34e54ebd30ef65;ae79ce0 | 2337d3456849d9edb3002d342f63af3d;9760c43 | a34d8aeff8afabdf6e695dd57f8223d4;37edb95 | df1a563deb26ef1746b42226d31f7812;ab24b93
+chongqing_wgs	PRJNA1186998	shotgun	fastq_ftp	run	90	90	90	ftp.sra.ebi.ac.uk/vol1/fastq/SRR316/007/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR316/018/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR316/021/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR316/027/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR316/035/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR316/043/
+chongqing_wgs	PRJNA1186998	shotgun	first_public	run	90	90	1	2024-12-11
+chongqing_wgs	PRJNA1186998	shotgun	fuente_runs	run	90	90	1	ENA
+chongqing_wgs	PRJNA1186998	shotgun	bs_title	muestra	90	90	1	Metagenome or environmental sample from
+chongqing_wgs	PRJNA1186998	shotgun	bs_description	muestra	90	90	2	MDD | HC
+chongqing_wgs	PRJNA1186998	shotgun	host	muestra	90	90	1	Homo sapiens
+chongqing_wgs	PRJNA1186998	shotgun	isolation_source	muestra	0	90	0	
+chongqing_wgs	PRJNA1186998	shotgun	collection_date	muestra	90	90	1	2021-12-01
+chongqing_wgs	PRJNA1186998	shotgun	geo_loc_name	muestra	90	90	1	China:Chongqing
+chongqing_wgs	PRJNA1186998	shotgun	lat_lon	muestra	90	90	90	29.3156 N 106.2970 E | 29.3156 N 106.2960 E | 29.3156 N 106.2957 E | 29.3156 N 106.2952 E | 29.3156 N 106.2944 E | 29.3156 N 106.2937 E
+chongqing_wgs	PRJNA1186998	shotgun	uniqueID	muestra	90	90	90	YF661 | YF538 | YF491 | YF436 | YF312 | YF1001
+chongqing_wgs	PRJNA1186998	shotgun	fuente_muestras	muestra	90	90	1	NCBI BioSample
+rusia_wgs	PRJNA762199	shotgun	run_accession	run	74	74	74	SRR15966641 | SRR15966645 | SRR15966651 | SRR15966658 | SRR15966659 | SRR15966660
+rusia_wgs	PRJNA762199	shotgun	sample_accession	run	74	74	74	SAMN21380299 | SAMN21380295 | SAMN21380315 | SAMN21380309 | SAMN21380308 | SAMN21380307
+rusia_wgs	PRJNA762199	shotgun	secondary_sample_accession	run	74	74	74	SRS10231428 | SRS10231424 | SRS10231418 | SRS10231411 | SRS10231410 | SRS10231409
+rusia_wgs	PRJNA762199	shotgun	experiment_accession	run	74	74	74	SRX12256180 | SRX12256176 | SRX12256170 | SRX12256163 | SRX12256162 | SRX12256161
+rusia_wgs	PRJNA762199	shotgun	study_accession	run	74	74	1	PRJNA762199
+rusia_wgs	PRJNA762199	shotgun	sample_alias	run	74	74	74	PD_11 | PD_7 | HC_12 | HC_6 | HC_5 | HC_4
+rusia_wgs	PRJNA762199	shotgun	sample_title	run	74	74	74	PD_11 | PD_7 | HC_12 | HC_6 | HC_5 | HC_4
+rusia_wgs	PRJNA762199	shotgun	sample_description	run	74	74	54	Metagenome was isolated from feces of a | Metagenome was isolated from feces of a | Metagenome was isolated from feces of a | Metagenome was isolated from feces of a | Metagenome was isolated from feces of a | Metagenome was isolated from feces of a
+rusia_wgs	PRJNA762199	shotgun	library_name	run	74	74	74	PD_11 | PD_7 | HC_12 | HC_6 | HC_5 | HC_4
+rusia_wgs	PRJNA762199	shotgun	instrument_model	run	74	74	1	HiSeq X Ten
+rusia_wgs	PRJNA762199	shotgun	library_strategy	run	74	74	1	WGS
+rusia_wgs	PRJNA762199	shotgun	library_source	run	74	74	1	METAGENOMIC
+rusia_wgs	PRJNA762199	shotgun	library_layout	run	74	74	1	PAIRED
+rusia_wgs	PRJNA762199	shotgun	read_count	run	74	74	74	38758225 | 54999028 | 51712090 | 35956328 | 37020348 | 37588572
+rusia_wgs	PRJNA762199	shotgun	base_count	run	74	74	74	11627467500 | 16499708400 | 15513627000 | 10786898400 | 11106104400 | 11276571600
+rusia_wgs	PRJNA762199	shotgun	fastq_bytes	run	74	74	74	2862649016;3343347298 | 4108529300;4827232030 | 3811235153;4485096122 | 2667736320;3176537497 | 2771090807;3255761175 | 2798068410;3294540529
+rusia_wgs	PRJNA762199	shotgun	fastq_md5	run	74	74	74	ffb6cb3be0e018e6e1f78eb8430d76be;6859491 | 012017e03a08a4a47ec343a079f5d815;08d5778 | f967022c924104059555070558aa6f1e;c049695 | a542b8c399b76799df432b8249128280;a1c3324 | 98b537e4ed7992b18fd7c979adf4b655;f672f67 | c19e478d3cfa5b47d9a54401690b537d;1de4a4f
+rusia_wgs	PRJNA762199	shotgun	fastq_ftp	run	74	74	74	ftp.sra.ebi.ac.uk/vol1/fastq/SRR159/041/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR159/045/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR159/051/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR159/058/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR159/059/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR159/060/
+rusia_wgs	PRJNA762199	shotgun	first_public	run	74	74	3	2021-09-21 | 2021-11-02 | 2021-09-22
+rusia_wgs	PRJNA762199	shotgun	fuente_runs	run	74	74	1	ENA
+rusia_wgs	PRJNA762199	shotgun	bs_title	muestra	74	74	74	PD_11 | PD_7 | HC_12 | HC_6 | HC_5 | HC_4
+rusia_wgs	PRJNA762199	shotgun	bs_description	muestra	74	74	54	Metagenome was isolated from feces of a | Metagenome was isolated from feces of a | Metagenome was isolated from feces of a | Metagenome was isolated from feces of a | Metagenome was isolated from feces of a | Metagenome was isolated from feces of a
+rusia_wgs	PRJNA762199	shotgun	host	muestra	74	74	1	Homo sapiens
+rusia_wgs	PRJNA762199	shotgun	isolation_source	muestra	74	74	1	human gut
+rusia_wgs	PRJNA762199	shotgun	collection_date	muestra	74	74	44	2020-07-03 | 2020-07-14 | 2020-07-30 | 2020-07-20 | 2020-07-10 | 2020-06-09
+rusia_wgs	PRJNA762199	shotgun	geo_loc_name	muestra	74	74	1	Russia: Moscow
+rusia_wgs	PRJNA762199	shotgun	lat_lon	muestra	74	74	1	55.45 N 37.37 E
+rusia_wgs	PRJNA762199	shotgun	samp_size	muestra	74	74	61	287 | 309 | 239 | 240 | 172 | 175
+rusia_wgs	PRJNA762199	shotgun	fuente_muestras	muestra	74	74	1	NCBI BioSample
+wuhan_wgs	PRJNA943232	shotgun	run_accession	run	82	82	82	SRR23851469 | SRR23851470 | SRR23851471 | SRR23851474 | SRR23851475 | SRR23851477
+wuhan_wgs	PRJNA943232	shotgun	sample_accession	run	82	82	82	SAMN33714371 | SAMN33714299 | SAMN33714300 | SAMN33714297 | SAMN33714370 | SAMN33714368
+wuhan_wgs	PRJNA943232	shotgun	secondary_sample_accession	run	82	82	82	SRS17034920 | SRS17034919 | SRS17034918 | SRS17034915 | SRS17034914 | SRS17034912
+wuhan_wgs	PRJNA943232	shotgun	experiment_accession	run	82	82	82	SRX19664475 | SRX19664474 | SRX19664473 | SRX19664470 | SRX19664469 | SRX19664467
+wuhan_wgs	PRJNA943232	shotgun	study_accession	run	82	82	1	PRJNA943232
+wuhan_wgs	PRJNA943232	shotgun	sample_alias	run	82	82	82	MDD41 | HC9 | HC10 | HC7 | MDD40 | MDD38
+wuhan_wgs	PRJNA943232	shotgun	sample_title	run	82	82	82	MDD41 | HC9 | HC10 | HC7 | MDD40 | MDD38
+wuhan_wgs	PRJNA943232	shotgun	sample_description	run	82	82	1	Keywords: GSC:MIxS MIMS:6.0
+wuhan_wgs	PRJNA943232	shotgun	library_name	run	82	82	82	MDD41 | HC9 | HC10 | HC7 | MDD40 | MDD38
+wuhan_wgs	PRJNA943232	shotgun	instrument_model	run	82	82	1	Illumina HiSeq 2500
+wuhan_wgs	PRJNA943232	shotgun	library_strategy	run	82	82	1	WGS
+wuhan_wgs	PRJNA943232	shotgun	library_source	run	82	82	1	METAGENOMIC
+wuhan_wgs	PRJNA943232	shotgun	library_layout	run	82	82	1	PAIRED
+wuhan_wgs	PRJNA943232	shotgun	read_count	run	82	82	82	21946438 | 22367808 | 22461919 | 21767604 | 22233627 | 22827546
+wuhan_wgs	PRJNA943232	shotgun	base_count	run	82	82	82	6583931400 | 6710342400 | 6738575700 | 6530281200 | 6670088100 | 6848263800
+wuhan_wgs	PRJNA943232	shotgun	fastq_bytes	run	82	82	82	1154403034;1155369042 | 1195385438;1197185407 | 1200763887;1202753760 | 1162470052;1163909665 | 1188420145;1188632150 | 1205739100;1207205921
+wuhan_wgs	PRJNA943232	shotgun	fastq_md5	run	82	82	82	21de920dab0ab85f6c4bc7372d623c33;9daa865 | fb95853ad463566174f9e88d04238e93;7cd6f44 | b8bab0ae9e2c107d7e8508dc55ba945a;c77b791 | 47561e95d60522b3d22233740891beca;01777de | 5caf8def07dc18161501f2ffbecd2eb4;6a90254 | da2abf6f064b79fdb120af604ac3c1cc;f917c93
+wuhan_wgs	PRJNA943232	shotgun	fastq_ftp	run	82	82	82	ftp.sra.ebi.ac.uk/vol1/fastq/SRR238/069/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR238/070/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR238/071/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR238/074/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR238/075/ | ftp.sra.ebi.ac.uk/vol1/fastq/SRR238/077/
+wuhan_wgs	PRJNA943232	shotgun	first_public	run	82	82	1	2024-04-28
+wuhan_wgs	PRJNA943232	shotgun	fuente_runs	run	82	82	1	ENA
+wuhan_wgs	PRJNA943232	shotgun	bs_title	muestra	82	82	82	MDD41 | HC9 | HC10 | HC7 | MDD40 | MDD38
+wuhan_wgs	PRJNA943232	shotgun	bs_description	muestra	82	82	1	Keywords: GSC:MIxS;MIMS:6.0
+wuhan_wgs	PRJNA943232	shotgun	collection_date	muestra	82	82	56	2021-03-04 | 2020-11-23 | 2020-11-29 | 2020-11-25 | 2021-02-25 | 2020-12-27
+wuhan_wgs	PRJNA943232	shotgun	env_broad_scale	muestra	0	82	0	
+wuhan_wgs	PRJNA943232	shotgun	env_local_scale	muestra	0	82	0	
+wuhan_wgs	PRJNA943232	shotgun	env_medium	muestra	82	82	1	fecal
+wuhan_wgs	PRJNA943232	shotgun	geo_loc_name	muestra	82	82	1	China:Wuhan
+wuhan_wgs	PRJNA943232	shotgun	host	muestra	82	82	1	Homo sapiens
+wuhan_wgs	PRJNA943232	shotgun	lat_lon	muestra	0	82	0	
+wuhan_wgs	PRJNA943232	shotgun	chem_administration	muestra	82	82	1	without prebiotics, probiotics, or antib
+wuhan_wgs	PRJNA943232	shotgun	ethnicity	muestra	82	82	1	Homo Sapiens
+wuhan_wgs	PRJNA943232	shotgun	gastrointest_disord	muestra	0	82	0	
+wuhan_wgs	PRJNA943232	shotgun	host_age	muestra	82	82	13	26 | 21 | 20 | 23 | 24 | 19
+wuhan_wgs	PRJNA943232	shotgun	host_body_mass_index	muestra	82	82	66	20.8 | 20.57 | 16.3 | 21.34 | 20.32 | 19.2
+wuhan_wgs	PRJNA943232	shotgun	host_body_product	muestra	82	82	1	stool
+wuhan_wgs	PRJNA943232	shotgun	host_body_temp	muestra	0	82	0	
+wuhan_wgs	PRJNA943232	shotgun	host_disease	muestra	82	82	2	Major depressive disorder | Healthy control
+wuhan_wgs	PRJNA943232	shotgun	host_family_relationship	muestra	0	82	0	
+wuhan_wgs	PRJNA943232	shotgun	host_genotype	muestra	0	82	0	
+wuhan_wgs	PRJNA943232	shotgun	host_height	muestra	82	82	25	1.67 | 1.65 | 1.68 | 1.62 | 1.66 | 1.63
+wuhan_wgs	PRJNA943232	shotgun	host_last_meal	muestra	0	82	0	
+wuhan_wgs	PRJNA943232	shotgun	host_phenotype	muestra	0	82	0	
+wuhan_wgs	PRJNA943232	shotgun	host_sex	muestra	82	82	2	female | male
+wuhan_wgs	PRJNA943232	shotgun	host_subject_id	muestra	82	82	82	MDD41 | HC9 | HC10 | HC7 | MDD40 | MDD38
+wuhan_wgs	PRJNA943232	shotgun	samp_collect_device	muestra	82	82	1	fecal DNA storage tubes (cw2654, cw2656,
+wuhan_wgs	PRJNA943232	shotgun	samp_store_temp	muestra	82	82	1	-80℃
+wuhan_wgs	PRJNA943232	shotgun	fuente_muestras	muestra	82	82	1	NCBI BioSample
+espana_wgs	PRJEB76994	shotgun	run_accession	run	119	119	119	ERR13348288 | ERR13348289 | ERR13348293 | ERR13348295 | ERR13348297 | ERR13348300
+espana_wgs	PRJEB76994	shotgun	sample_accession	run	119	119	119	SAMEA115782307 | SAMEA115782315 | SAMEA115782391 | SAMEA115782393 | SAMEA115782395 | SAMEA115782316
+espana_wgs	PRJEB76994	shotgun	secondary_sample_accession	run	119	119	119	ERS20413725 | ERS20413733 | ERS20413816 | ERS20413818 | ERS20413820 | ERS20413734
+espana_wgs	PRJEB76994	shotgun	experiment_accession	run	119	119	119	ERX12719188 | ERX12719189 | ERX12719193 | ERX12719195 | ERX12719197 | ERX12719200
+espana_wgs	PRJEB76994	shotgun	study_accession	run	119	119	1	PRJEB76994
+espana_wgs	PRJEB76994	shotgun	sample_alias	run	119	119	119	1 | 10 | 103 | 105 | 107 | 11
+espana_wgs	PRJEB76994	shotgun	sample_title	run	119	119	119	1 | 10 | 103 | 105 | 107 | 11
+espana_wgs	PRJEB76994	shotgun	sample_description	run	119	119	2	Control | Depression
+espana_wgs	PRJEB76994	shotgun	library_name	run	0	119	0	
+espana_wgs	PRJEB76994	shotgun	instrument_model	run	119	119	1	DNBSEQ-T7
+espana_wgs	PRJEB76994	shotgun	library_strategy	run	119	119	1	WGS
+espana_wgs	PRJEB76994	shotgun	library_source	run	119	119	1	METAGENOMIC
+espana_wgs	PRJEB76994	shotgun	library_layout	run	119	119	1	PAIRED
+espana_wgs	PRJEB76994	shotgun	read_count	run	119	119	118	155722580 | 0 | 128343544 | 137419974 | 163645298 | 160762508
+espana_wgs	PRJEB76994	shotgun	base_count	run	119	119	118	23358387000 | 0 | 19251531600 | 20612996100 | 24546794700 | 24114376200
+espana_wgs	PRJEB76994	shotgun	fastq_bytes	run	117	119	117	8608360688;9424025960 | 7139397073;7936419119 | 7782671634;8389101929 | 9009840812;9822609243 | 9047173158;9798002111 | 7594600574;7772394011
+espana_wgs	PRJEB76994	shotgun	fastq_md5	run	117	119	117	d22bbe4d5608a8d183c5dee588b89523;2729b44 | 1f1cf9cb6da9663bf03da8fde2ca309b;77d0886 | ab9816b803ec46977af6c93c8823b32d;6c7fb67 | dca75faba1beeb173fadef3c2964dd96;1d7f3ac | ab2e9c7af5b01cf0a668b673a2f6d3bf;9eb865d | f87fa6cacc89a5ba9b8014619a32845a;cd378a1
+espana_wgs	PRJEB76994	shotgun	fastq_ftp	run	117	119	117	ftp.sra.ebi.ac.uk/vol1/fastq/ERR133/088/ | ftp.sra.ebi.ac.uk/vol1/fastq/ERR133/093/ | ftp.sra.ebi.ac.uk/vol1/fastq/ERR133/095/ | ftp.sra.ebi.ac.uk/vol1/fastq/ERR133/097/ | ftp.sra.ebi.ac.uk/vol1/fastq/ERR133/000/ | ftp.sra.ebi.ac.uk/vol1/fastq/ERR133/003/
+espana_wgs	PRJEB76994	shotgun	first_public	run	119	119	1	2024-07-05
+espana_wgs	PRJEB76994	shotgun	fuente_runs	run	119	119	1	ENA
+espana_wgs	PRJEB76994	shotgun	bs_title	muestra	119	119	119	1 | 10 | 103 | 105 | 107 | 11
+espana_wgs	PRJEB76994	shotgun	bs_description	muestra	119	119	2	Control | Depression
+espana_wgs	PRJEB76994	shotgun	organism	muestra	119	119	1	Homo sapiens
+espana_wgs	PRJEB76994	shotgun	project name	muestra	119	119	1	PRJEB76994
+espana_wgs	PRJEB76994	shotgun	collection date	muestra	0	119	0	
+espana_wgs	PRJEB76994	shotgun	sex	muestra	117	119	2	hombre | mujer
+espana_wgs	PRJEB76994	shotgun	geographic location (longitude)	muestra	0	119	0	
+espana_wgs	PRJEB76994	shotgun	environmental medium	muestra	119	119	1	gut microbiota from stool
+espana_wgs	PRJEB76994	shotgun	geographic location (latitude)	muestra	0	119	0	
+espana_wgs	PRJEB76994	shotgun	scientific_name	muestra	119	119	1	Homo sapiens
+espana_wgs	PRJEB76994	shotgun	common name	muestra	119	119	1	human
+espana_wgs	PRJEB76994	shotgun	geographic location (country and/or sea)	muestra	119	119	1	Spain
+espana_wgs	PRJEB76994	shotgun	fuente_muestras	muestra	119	119	1	ENA

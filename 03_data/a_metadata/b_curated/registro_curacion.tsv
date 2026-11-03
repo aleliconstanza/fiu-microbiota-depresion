@@ -1,0 +1,4 @@
+fecha_hora	archivo	filas	md5	decision	datasets	commit	comando
+2026-11-03T16:58:40-03:00	metadata_union_completa.tsv	605	1c4400e0d5aa342ddacfc5fa0594f63f	todas	PRJNA1495921_16S,PRJNA1190316_16S,PRJNA1186998_shotgun,PRJNA762199_shotgun,PRJNA943232_shotgun,PRJEB76994_shotgun	8320cd5	04_scripts/0_comun/01_metadata_descargar_unificar.py
+2026-11-03T16:58:40-03:00	catalogo_columnas.tsv	202	128decabec2c62d68e6913909f33486d	todas	PRJNA1495921_16S,PRJNA1190316_16S,PRJNA1186998_shotgun,PRJNA762199_shotgun,PRJNA943232_shotgun,PRJEB76994_shotgun	8320cd5	04_scripts/0_comun/01_metadata_descargar_unificar.py
+2026-11-03T16:58:40-03:00	metadata_seleccion_base.tsv	605	53e7348f78eeeef973b92744a7f98498	base	PRJNA1495921_16S,PRJNA1190316_16S,PRJNA1186998_shotgun,PRJNA762199_shotgun,PRJNA943232_shotgun,PRJEB76994_shotgun	8320cd5	04_scripts/0_comun/01_metadata_descargar_unificar.py

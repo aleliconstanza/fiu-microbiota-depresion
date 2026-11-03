@@ -1,0 +1,7 @@
+fecha_hora	accession	tecnica	id	archivo	filas	md5	accion	fuente	commit
+2026-11-03T16:58:19-03:00	PRJNA1495921	16S	tunez_16s	PRJNA1495921_16S_urls.tsv	150	9010f3ed33cb7a30ba121192f44b44af	nuevo	ENA fastq_ftp / fastq_md5	8320cd5
+2026-11-03T16:58:23-03:00	PRJNA1190316	16S	chongqing_16s	PRJNA1190316_16S_urls.tsv	90	4d0b25e0075875c179b30fd24a3b5618	nuevo	ENA fastq_ftp / fastq_md5	8320cd5
+2026-11-03T16:58:26-03:00	PRJNA1186998	shotgun	chongqing_wgs	PRJNA1186998_shotgun_urls.tsv	90	948f90519c26371b3cd5560e2800649c	nuevo	ENA fastq_ftp / fastq_md5	8320cd5
+2026-11-03T16:58:30-03:00	PRJNA762199	shotgun	rusia_wgs	PRJNA762199_shotgun_urls.tsv	74	bcbae129357f5a6ca2c53b5a6afdc0b4	nuevo	ENA fastq_ftp / fastq_md5	8320cd5
+2026-11-03T16:58:35-03:00	PRJNA943232	shotgun	wuhan_wgs	PRJNA943232_shotgun_urls.tsv	82	ec3a0db49f9d1901ec3badafa1277470	nuevo	ENA fastq_ftp / fastq_md5	8320cd5
+2026-11-03T16:58:40-03:00	PRJEB76994	shotgun	espana_wgs	PRJEB76994_shotgun_urls.tsv	119	cfa89e4824ee3174619d8500ad5dc17d	nuevo	ENA fastq_ftp / fastq_md5	8320cd5
