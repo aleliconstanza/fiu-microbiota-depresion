@@ -188,7 +188,14 @@ def tareas(base: str, sel: list[dict], destino: Path, previo: dict, verificar: b
                  "archivo": f"{u['run_accession']}_{n}.fastq.gz", "url": u[f"url_{n}"],
                  "md5_esperado": u.get(f"md5_{n}", ""), "bytes": int(u.get(f"bytes_{n}") or 0)}
             p = destino / t["archivo"]
-            if p.exists() and not Path(str(p) + ".aria2").exists():
+            ctl = Path(str(p) + ".aria2")
+            # archivo de tamaño completo pero con .aria2: aria2c falló el MD5 y lo dejó así; reanudarlo
+            # no baja nada (0 B/s) y vuelve a fallar. Se borra para bajarlo de cero.
+            if p.exists() and ctl.exists() and t["bytes"] and p.stat().st_size >= t["bytes"]:
+                print(f"  ⚠ {t['archivo']}: completo pero no verificado (MD5 falló antes); se borra y se baja de nuevo")
+                p.unlink()
+                ctl.unlink()
+            if p.exists() and not ctl.exists():
                 pr = previo.get(t["archivo"], {})
                 if not verificar and pr.get("estado") == "ok" and pr.get("md5_esperado") == t["md5_esperado"] \
                         and str(p.stat().st_size) == pr.get("bytes_obtenidos"):
@@ -265,10 +272,19 @@ def main() -> None:
         filas = list(listos)
         for t in pend:
             p = destino / t["archivo"]
-            if p.exists() and not Path(str(p) + ".aria2").exists():
+            ctl = Path(str(p) + ".aria2")
+            # archivo de tamaño completo pero con .aria2: aria2c falló el MD5 y lo dejó así; reanudarlo
+            # no baja nada (0 B/s) y vuelve a fallar. Se borra para bajarlo de cero.
+            if p.exists() and ctl.exists() and t["bytes"] and p.stat().st_size >= t["bytes"]:
+                print(f"  ⚠ {t['archivo']}: completo pero no verificado (MD5 falló antes); se borra y se baja de nuevo")
+                p.unlink()
+                ctl.unlink()
+            if p.exists() and not ctl.exists():
                 m = md5(p)
                 est = "ok" if (not t["md5_esperado"] or m == t["md5_esperado"]) else "md5_distinto"
                 filas.append({**t, "md5_obtenido": m, "bytes_obtenidos": p.stat().st_size, "estado": est})
+                if est == "md5_distinto":
+                    p.unlink()   # un archivo dañado no se deja en disco: el próximo intento lo baja de cero
             else:
                 filas.append({**t, "md5_obtenido": "", "bytes_obtenidos": "", "estado": "incompleto"})
         filas += [{"run_accession": r, "archivo": "", "estado": "sin_url_en_ENA"} for r in sin]
