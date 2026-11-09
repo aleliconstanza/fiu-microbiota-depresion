@@ -5,3 +5,11 @@ fecha_hora	accession	tecnica	id	archivo	filas	md5	accion	fuente	commit
 2026-11-03T16:58:30-03:00	PRJNA762199	shotgun	rusia_wgs	PRJNA762199_shotgun_urls.tsv	74	bcbae129357f5a6ca2c53b5a6afdc0b4	nuevo	ENA fastq_ftp / fastq_md5	8320cd5
 2026-11-03T16:58:35-03:00	PRJNA943232	shotgun	wuhan_wgs	PRJNA943232_shotgun_urls.tsv	82	ec3a0db49f9d1901ec3badafa1277470	nuevo	ENA fastq_ftp / fastq_md5	8320cd5
 2026-11-03T16:58:40-03:00	PRJEB76994	shotgun	espana_wgs	PRJEB76994_shotgun_urls.tsv	119	cfa89e4824ee3174619d8500ad5dc17d	nuevo	ENA fastq_ftp / fastq_md5	8320cd5
+2026-11-03T19:38:10-03:00	PRJNA1186998	shotgun		PRJNA1186998_shotgun_descarga.tsv	24		fastq: 3 runs ok, 13 con problema, seleccion=piloto	ENA (aria2c)	361c965
+2026-11-03T19:39:49-03:00	PRJNA1190316	16S		PRJNA1190316_16S_descarga.tsv	24		fastq: 12 runs ok, 0 con problema, seleccion=piloto	ENA (aria2c)	361c965
+2026-11-06T13:49:08-03:00	PRJNA1186998	shotgun		PRJNA1186998_shotgun_descarga.tsv	24		fastq: 5 runs ok, 10 con problema, seleccion=piloto	ENA (aria2c)	361c965
+2026-11-06T13:49:08-03:00	PRJNA1190316	16S		PRJNA1190316_16S_descarga.tsv	24		fastq: 12 runs ok, 0 con problema, seleccion=piloto	ENA (aria2c)	361c965
+2026-11-06T19:35:53-03:00	PRJNA1186998	shotgun		PRJNA1186998_shotgun_descarga.tsv	24		fastq: 11 runs ok, 1 con problema, seleccion=piloto	ENA (aria2c)	361c965
+2026-11-06T19:35:53-03:00	PRJNA1190316	16S		PRJNA1190316_16S_descarga.tsv	24		fastq: 12 runs ok, 0 con problema, seleccion=piloto	ENA (aria2c)	361c965
+2026-11-09T17:24:07-03:00	PRJNA1186998	shotgun		PRJNA1186998_shotgun_descarga.tsv	24		fastq: 12 runs ok, 0 con problema, seleccion=piloto	ENA (aria2c)	9703adf
+2026-11-09T17:24:07-03:00	PRJNA1190316	16S		PRJNA1190316_16S_descarga.tsv	24		fastq: 12 runs ok, 0 con problema, seleccion=piloto	ENA (aria2c)	9703adf
