@@ -33,7 +33,7 @@ def escribir_tsv(path, filas, columnas):
     path.parent.mkdir(parents=True, exist_ok=True)
     fd, tmp = tempfile.mkstemp(dir=path.parent, suffix=".tmp")
     with os.fdopen(fd, "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=columnas, delimiter="\t", extrasaction="ignore")
+        w = csv.DictWriter(f, fieldnames=columnas, delimiter="\t", extrasaction="ignore", lineterminator="\n")
         w.writeheader()
         for fila in filas:
             w.writerow({c: fila.get(c, "") for c in columnas})
