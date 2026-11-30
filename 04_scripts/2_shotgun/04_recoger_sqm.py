@@ -1,0 +1,140 @@
+#!/usr/bin/env python3
+"""
+04 — Copia al repo los resultados livianos de las muestras terminadas en sqm_pipeline
+(reportes de QC, estadísticas, tablas de calidad de MAGs, tablas de SqueezeMeta) y escribe RUN_INFO.txt.
+
+Uso:
+    python3 04_scripts/2_shotgun/04_recoger_sqm.py chongqing_wgs           # solo muestras no recogidas antes
+    python3 04_scripts/2_shotgun/04_recoger_sqm.py chongqing_wgs --todo    # vuelve a copiar todas
+
+Salida: 05_results/2_shotgun/YYYY-MM-DD_<dataset>_sqm/
+    <RUN>/...                     archivos ≤ 5 MB (sin fasta/fastq/bam); el resto se lista en OMITIDOS.tsv
+    qc_fastp_resumen.tsv          una fila por muestra desde el json de fastp
+    muestras.tsv                  run, grupo, parcela, estado
+    recursos.conf                 copia de la configuración de sqm_pipeline usada
+    RUN_INFO.txt                  fecha, commit del repo, versión/huella de sqm_pipeline
+Los MAGs (.fa) y las lecturas quedan en Leftraru: ver OMITIDOS.tsv para su ubicación.
+"""
+import argparse
+import hashlib
+import json
+import shutil
+import subprocess
+import sys
+from datetime import datetime
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "00_utils"))
+from fiu_utils import REPO, escribir_tsv  # noqa: E402
+from sqm_utils import TERMINADOS, cargar_tabla, sincronizar, sqm_dir  # noqa: E402
+
+MAX_MB = 5
+EXCLUIR = {".fa", ".fna", ".fasta", ".fastq", ".fq", ".gz", ".bam", ".sam", ".bai", ".gfa",
+           ".fastg", ".db", ".dmnd", ".pkl", ".bz2", ".zip", ".tar"}
+# (subcarpeta dentro de out/RUN, recursivo?)
+QUE_COPIAR = [(".", False), ("00_trimming/qc", True), ("01_assembly", False),
+              ("squeezemeta/results", False), ("squeezemeta/results/tables", True), ("xx_metawrap", True)]
+
+
+def md5(p):
+    return hashlib.md5(Path(p).read_bytes()).hexdigest()
+
+
+def fastp_fila(run, js):
+    d = json.loads(js.read_text())
+    a, b = d["summary"]["before_filtering"], d["summary"]["after_filtering"]
+    fr = d.get("filtering_result", {})
+    return {"run_accession": run, "lecturas_antes": a["total_reads"], "lecturas_despues": b["total_reads"],
+            "pct_retenido": round(100 * b["total_reads"] / a["total_reads"], 2),
+            "q30_antes": round(100 * a["q30_rate"], 2), "q30_despues": round(100 * b["q30_rate"], 2),
+            "largo_medio_r1": b.get("read1_mean_length", ""),
+            "pct_baja_calidad": round(100 * fr.get("low_quality_reads", 0) / a["total_reads"], 2),
+            "pct_cortas": round(100 * fr.get("too_short_reads", 0) / a["total_reads"], 2),
+            "pct_baja_complejidad": round(100 * fr.get("low_complexity_reads", 0) / a["total_reads"], 2),
+            "pct_duplicacion": round(100 * d.get("duplication", {}).get("rate", 0), 2),
+            "json": js.name}
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("dataset")
+    ap.add_argument("--todo", action="store_true")
+    a = ap.parse_args()
+
+    sqm = sqm_dir()
+    _, filas, _ = cargar_tabla(a.dataset)
+    sincronizar(a.dataset, sqm, filas)
+    terminadas = [f for f in filas if f["estado"] in TERMINADOS]
+
+    base = REPO / "05_results" / "2_shotgun"
+    ya = {p.name for d in base.glob(f"*_{a.dataset}_sqm") for p in d.iterdir() if p.is_dir()} if base.exists() else set()
+    sel = terminadas if a.todo else [f for f in terminadas if f["run_accession"] not in ya]
+    if not sel:
+        print("No hay muestras terminadas nuevas para recoger.")
+        return
+
+    dest = base / f"{datetime.now():%F}_{a.dataset}_sqm"
+    dest.mkdir(parents=True, exist_ok=True)
+    omitidos, qc = [], []
+    for f in sel:
+        run = f["run_accession"]
+        out = sqm / "out" / run
+        n = 0
+        for sub, rec in QUE_COPIAR:
+            src = out / sub
+            if not src.is_dir():
+                continue
+            for p in (src.rglob("*") if rec else src.iterdir()):
+                if not p.is_file():
+                    continue
+                rel = p.relative_to(out)
+                mb = p.stat().st_size / 1e6
+                if p.suffix.lower() in EXCLUIR or mb > MAX_MB:
+                    omitidos.append({"run_accession": run, "archivo": str(rel), "MB": round(mb, 1),
+                                     "ubicacion_leftraru": str(p)})
+                    continue
+                t = dest / run / rel
+                t.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(p, t)
+                n += 1
+                if p.suffix == ".json" and "00_trimming" in str(rel):
+                    try:
+                        qc.append(fastp_fila(run, p))
+                    except (KeyError, ValueError):
+                        pass
+        print(f"  {run} ({f['grupo']}, {f['estado']}): {n} archivos")
+
+    escribir_tsv(dest / "muestras.tsv", sel, ["run_accession", "grupo", "parcela", "estado", "detalle"])
+    if qc:
+        escribir_tsv(dest / "qc_fastp_resumen.tsv", qc, list(qc[0].keys()))
+    if omitidos:
+        escribir_tsv(dest / "OMITIDOS.tsv", omitidos, ["run_accession", "archivo", "MB", "ubicacion_leftraru"])
+    if (sqm / "recursos.conf").exists():
+        shutil.copy2(sqm / "recursos.conf", dest / "recursos.conf")
+
+    commit = subprocess.run(["git", "-C", str(REPO), "rev-parse", "--short", "HEAD"],
+                            capture_output=True, text=True).stdout.strip() or "sin git"
+    sucio = subprocess.run(["git", "-C", str(REPO), "status", "--porcelain"],
+                           capture_output=True, text=True).stdout.strip()
+    huellas = "\n".join(f"  {p.name}  {md5(p)}" for p in sorted(sqm.glob("*.sh")) + sorted(sqm.glob("*.py")))
+    tars = sorted(sqm.parent.glob("sqm_leftraru*.tar.gz")) + sorted(Path.home().glob("sqm_leftraru*.tar.gz"))
+    tar = tars[-1] if tars else Path("/no/existe")
+    (dest / "RUN_INFO.txt").write_text(f"""fecha: {datetime.now():%F %T}
+dataset: {a.dataset}
+repo_commit: {commit}{' (con cambios sin commit)' if sucio else ''}
+pipeline: sqm_pipeline (SqueezeMeta 1.8.0 parchado) en {sqm}
+instalacion_squeezemeta: {sqm.parent / 'sqm180'}
+paquete: {tar.name + '  md5 ' + md5(tar) if tar.exists() else 'no encontrado'}
+configuracion: recursos.conf (copia en esta carpeta)
+equipo: Leftraru (NLHPC)
+muestras: {len(sel)} (ver muestras.tsv)
+comando_recoleccion: python3 04_scripts/2_shotgun/04_recoger_sqm.py {a.dataset}{' --todo' if a.todo else ''}
+no_incluido: archivos > {MAX_MB} MB y secuencias (ver OMITIDOS.tsv)
+huellas_md5_scripts_sqm_pipeline:
+{huellas}
+""")
+    print(f"\nResultados: {dest.relative_to(REPO)}  ({len(omitidos)} archivos omitidos por tamaño/tipo)")
+
+
+if __name__ == "__main__":
+    main()

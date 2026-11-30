@@ -39,3 +39,6 @@ __pycache__/
 Thumbs.db
 *:Zone.Identifier
 ~$*
+.descarga.lock
+*.md5_malo
+__pycache__/
