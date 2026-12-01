@@ -42,3 +42,4 @@ Thumbs.db
 .descarga.lock
 *.md5_malo
 __pycache__/
+05_results/2_shotgun/1_salida_pipeline/

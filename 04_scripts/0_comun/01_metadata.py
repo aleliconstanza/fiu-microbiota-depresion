@@ -37,7 +37,7 @@ ENA_RUN = ("https://www.ebi.ac.uk/ena/portal/api/filereport?accession={acc}&resu
                "library_name", "library_layout", "library_strategy", "instrument_model",
                "read_count", "base_count", "fastq_ftp", "fastq_md5", "fastq_bytes", "first_public"]))
 ENA_SAMPLE = "https://www.ebi.ac.uk/ena/browser/api/xml/{acc}"
-ESTADO = ["estado", "fecha_estado", "parcela", "detalle"]
+ESTADO = ["estado", "fecha_estado", "lote", "detalle"]
 
 
 def bajar(url, intentos=4):
@@ -124,6 +124,8 @@ def main(dataset):
         fila = {"orden": i, **run, **leer_muestra(f_smp.read_text())}
 
         prev = previas.get(acc, {})  # conservar el estado de descarga
+        if "parcela" in prev and not prev.get("lote"):  # tablas de la versión anterior
+            prev["lote"] = prev["parcela"]
         for c in ESTADO:
             fila[c] = prev.get(c, "")
         fila["estado"] = fila["estado"] or "pendiente"

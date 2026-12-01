@@ -10,7 +10,7 @@ Uso:
 Salida: 05_results/2_shotgun/YYYY-MM-DD_<dataset>_sqm/
     <RUN>/...                     archivos ≤ 5 MB (sin fasta/fastq/bam); el resto se lista en OMITIDOS.tsv
     qc_fastp_resumen.tsv          una fila por muestra desde el json de fastp
-    muestras.tsv                  run, grupo, parcela, estado
+    muestras.tsv                  run, grupo, lote, estado
     recursos.conf                 copia de la configuración de sqm_pipeline usada
     RUN_INFO.txt                  fecha, commit del repo, versión/huella de sqm_pipeline
 Los MAGs (.fa) y las lecturas quedan en Leftraru: ver OMITIDOS.tsv para su ubicación.
@@ -63,8 +63,8 @@ def main():
 
     sqm = sqm_dir()
     _, filas, _ = cargar_tabla(a.dataset)
-    sincronizar(a.dataset, sqm, filas)
-    terminadas = [f for f in filas if f["estado"] in TERMINADOS]
+    sincronizar(sqm, filas)
+    terminadas = [f for f in filas if f["estado"] in TERMINADOS and (sqm / "out" / f["run_accession"]).is_dir()]
 
     base = REPO / "05_results" / "2_shotgun"
     ya = {p.name for d in base.glob(f"*_{a.dataset}_sqm") for p in d.iterdir() if p.is_dir()} if base.exists() else set()
@@ -104,7 +104,7 @@ def main():
                         pass
         print(f"  {run} ({f['grupo']}, {f['estado']}): {n} archivos")
 
-    escribir_tsv(dest / "muestras.tsv", sel, ["run_accession", "grupo", "parcela", "estado", "detalle"])
+    escribir_tsv(dest / "muestras.tsv", sel, ["run_accession", "grupo", "lote", "estado", "detalle"])
     if qc:
         escribir_tsv(dest / "qc_fastp_resumen.tsv", qc, list(qc[0].keys()))
     if omitidos:

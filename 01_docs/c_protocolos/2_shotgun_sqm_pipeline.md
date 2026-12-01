@@ -1,29 +1,27 @@
-# Protocolo — Procesamiento shotgun con sqm_pipeline (Leftraru)
+# Protocolo — Procesamiento shotgun con sqm_pipeline (lotes de 5 HC + 5 MDD)
 
-sqm_pipeline (profesora; ~/microbiota_depresion/sqm/sqm_pipeline, SqueezeMeta 1.8.0 parchado en ~/microbiota_depresion/sqm/sqm180) hace:
-descarga ENA → A: fastp + compuerta QC + metaSPAdes → B: SqueezeMeta + MetaWRAP → MAGs.
-Este repo decide QUÉ se procesa (parcelas HC/MDD), sigue el estado y guarda los resultados livianos.
+Guía completa del pipeline: doc "sqm_pipeline — guía de uso para el proyecto FIU".
+Leftraru procesa; Ubuntu guarda la copia definitiva (05_results/2_shotgun/1_salida_pipeline, fuera de Git).
+La tabla de estado (03_data/b_accessions/<dataset>/<dataset>_runs.tsv) se edita SOLO en Leftraru.
 
-## Configuración (una vez)
-`02_config/paths.ini` en Leftraru:
-```
-[rutas]
-raw_reads = ~/microbiota_depresion/datos/c_raw_reads
-sqm_pipeline = ~/microbiota_depresion/sqm/sqm_pipeline
-```
+## Configuración
+paths.ini en Leftraru:  sqm_pipeline = ~/microbiota_depresion/sqm/sqm_pipeline
+paths.ini en Ubuntu:    leftraru_host = leftraru
+                        sqm_remoto = /home/agalaz/microbiota_depresion/sqm/sqm_pipeline
+                        salida_pipeline = 05_results/2_shotgun/1_salida_pipeline
+~/.ssh/config en Ubuntu: Host leftraru (Port 4603, ControlMaster auto, ControlPersist 8h)
 
-## Ciclo por parcela
-| Paso | Comando | Resultado |
-|---|---|---|
-| 1 | `python3 04_scripts/0_comun/01_metadata.py <dataset>` | metadata ENA + grupo (solo runs nuevos) |
-| 2 | `python3 04_scripts/2_shotgun/02_parcela_sqm.py <dataset> --dry-run` y luego sin `--dry-run` | lista `sqm/sqm_pipeline/listas/<dataset>_parcela_NN.txt` |
-| 3 | detener sesiones y `bash iniciar.sh listas/<lista>` en sqm/sqm_pipeline | descarga y proceso |
-| 4 | `python3 04_scripts/2_shotgun/03_estado_sqm.py <dataset>` | avance; muestras a revisar |
-| 5 | `python3 04_scripts/2_shotgun/04_recoger_sqm.py <dataset>` | `05_results/2_shotgun/<fecha>_<dataset>_sqm/` + RUN_INFO.txt |
-| 6 | commit de tabla, parcelas y resultados; liberar espacio en sqm/sqm_pipeline/out | — |
+## Primer lote (una vez)
+[Leftraru] python3 04_scripts/2_shotgun/02_lote_sqm.py <dataset> --reiniciar
+           cd <sqm_pipeline> && bash iniciar.sh $(cat listas/.ultimo_<dataset>)
 
-Estados: pendiente → enviado → descargado → ensamblado → listo | revisar (motivo en `detalle`).
-La lista de cada parcela repite las muestras aún en curso, para no perderlas al reiniciar iniciar.sh.
+## Cada 2 días
+1. [Ubuntu]   ssh leftraru                                  (abre la conexión; dejar esa terminal abierta)
+2. [Ubuntu]   bash 04_scripts/2_shotgun/05_exportar_sqm.sh --dry-run ; luego sin --dry-run
+3. [Leftraru] bash 04_scripts/2_shotgun/07_ciclo_lote.sh <dataset>
+4. [Ubuntu]   git pull
 
-## Antes del piloto
-Prueba de humo de sqm_pipeline (HUMO=1 en recursos.conf, 1 muestra). Ver guía de sqm_pipeline, sección 7.
+07 hace: detener → estado (03) → resumen liviano al repo (04) → borrar lo exportado (06) → lote nuevo (02) → iniciar.sh → commit/push.
+
+Estados: pendiente → enviado → descargado → ensamblado → listo → exportado  (o revisar).
+Muestras "revisar" quedan en out/ y no se exportan ni se borran: revisar el motivo a mano.

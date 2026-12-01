@@ -1,0 +1,77 @@
+#!/bin/bash
+# 05 — [UBUNTU] Copia desde Leftraru las muestras terminadas (out/<RUN>/LISTO) a la carpeta local,
+# sin lecturas, BAM ni intermedios. Verifica la copia (checksum) y solo entonces marca la muestra
+# como exportada en Leftraru (sqm_pipeline/exportados/<RUN>), lo que autoriza a 06_limpiar_sqm.py a borrarla.
+#
+# Uso (en Ubuntu, desde la raíz del repo, con la conexión maestra abierta: ssh leftraru):
+#   bash 04_scripts/2_shotgun/05_exportar_sqm.sh --dry-run     # qué copiaría y cuánto pesa
+#   bash 04_scripts/2_shotgun/05_exportar_sqm.sh
+#
+# Claves en 02_config/paths.ini (Ubuntu):
+#   leftraru_host   = leftraru                                   alias de ~/.ssh/config
+#   sqm_remoto      = /home/agalaz/microbiota_depresion/sqm/sqm_pipeline
+#   salida_pipeline = 05_results/2_shotgun/1_salida_pipeline     (relativa al repo o absoluta)
+set -euo pipefail
+
+REPO=$(git rev-parse --show-toplevel)
+INI=${PATHS_INI:-$REPO/02_config/paths.ini}
+ini_get() {
+  local v
+  v=$(awk -F'=' -v k="$1" '/^[[:space:]]*[#;]/{next} {key=$1; gsub(/^[ \t]+|[ \t]+$/,"",key)} key==k {l=$0; sub(/^[^=]*=[ \t]*/,"",l); sub(/[ \t]+$/,"",l); print l; exit}' "$INI")
+  [[ -n "$v" ]] || { echo "ERROR: falta '$1' en $INI" >&2; exit 1; }
+  v=${v/#\~/$HOME}
+  [[ "$v" = /* ]] && echo "$v" || echo "$REPO/$v"
+}
+HOST=$(awk -F'=' '/^[[:space:]]*leftraru_host/{gsub(/[ \t]/,"",$2); print $2}' "$INI")
+[[ -n "$HOST" ]] || { echo "ERROR: falta 'leftraru_host' en $INI" >&2; exit 1; }
+SQM_R=$(awk -F'=' '/^[[:space:]]*sqm_remoto/{sub(/^[^=]*=[ \t]*/,""); sub(/[ \t]+$/,""); print}' "$INI")
+[[ -n "$SQM_R" ]] || { echo "ERROR: falta 'sqm_remoto' en $INI" >&2; exit 1; }
+DEST=$(ini_get salida_pipeline)
+DRY=0; [[ "${1:-}" == "--dry-run" ]] && DRY=1
+
+# HOST=local permite probar sin Leftraru (rutas locales)
+if [[ "$HOST" == "local" ]]; then remoto() { bash -c "$1"; }; ORIG="$SQM_R"
+else remoto() { ssh "$HOST" "$1"; }; ORIG="$HOST:$SQM_R"; fi
+
+EXCL=(--exclude '00_trimming/reads/' --exclude 'squeezemeta/data/raw_fastq/'
+      --exclude 'squeezemeta/temp/' --exclude 'squeezemeta/intermediate/'
+      --exclude '01_assembly/K*/' --exclude '01_assembly/tmp/' --exclude '01_assembly/misc/'
+      --exclude '01_assembly/scaffolds*' --exclude '01_assembly/assembly_graph*'
+      --exclude '01_assembly/contigs.fasta' --exclude '01_assembly/contigs.paths'
+      --exclude '*.bam' --exclude '*.bai' --exclude '*.sam'
+      --exclude '*.fastq' --exclude '*.fastq.gz' --exclude '*.fq' --exclude '*.fq.gz'
+      --exclude '*.gfa' --exclude '*.fastg')
+
+echo "Buscando muestras terminadas y no exportadas en $ORIG ..."
+mapfile -t RUNS < <(remoto "cd '$SQM_R' && mkdir -p exportados && for d in out/*/; do r=\$(basename \"\$d\"); case \"\$r\" in *_humo) continue;; esac; [ -e \"out/\$r/LISTO\" ] && [ ! -e \"exportados/\$r\" ] && echo \"\$r\"; done; true")
+if [[ ${#RUNS[@]} -eq 0 ]]; then echo "No hay muestras nuevas para exportar."; exit 0; fi
+echo "Para exportar (${#RUNS[@]}): ${RUNS[*]}"
+mkdir -p "$DEST"
+echo "Espacio libre en destino: $(df -h --output=avail "$DEST" | tail -1 | tr -d ' ')"
+
+if [[ $DRY -eq 1 ]]; then
+  for r in "${RUNS[@]}"; do
+    tam=$(rsync -a --dry-run --stats "${EXCL[@]}" "$ORIG/out/$r/" "$DEST/$r/" | awk -F': ' '/Total transferred file size/{print $2}')
+    echo "  $r: $tam"
+  done
+  exit 0
+fi
+
+ok=0
+for r in "${RUNS[@]}"; do
+  echo "== $r"
+  rsync -a --partial --info=progress2 "${EXCL[@]}" "$ORIG/out/$r/" "$DEST/$r/"
+  # verificación: una segunda pasada por checksum no debe encontrar diferencias
+  dif=$(rsync -a --checksum --dry-run --itemize-changes "${EXCL[@]}" "$ORIG/out/$r/" "$DEST/$r/" | grep -v '^\.d' || true)
+  if [[ -n "$dif" ]]; then
+    echo "  ERROR: la copia de $r no coincide; NO se marca como exportada:"; echo "$dif" | head; continue
+  fi
+  n=$(find "$DEST/$r" -type f | wc -l); tam=$(du -sh "$DEST/$r" | cut -f1)
+  printf 'fecha: %s\norigen: %s/out/%s\narchivos: %s\ntamano: %s\nverificado: checksum rsync\n' \
+    "$(date '+%F %T')" "$ORIG" "$r" "$n" "$tam" > "$DEST/$r/EXPORT_OK.txt"
+  remoto "date '+%F %T' > '$SQM_R/exportados/$r'"
+  echo "  OK: $n archivos, $tam"; ok=$((ok+1))
+done
+echo
+echo "Exportadas y verificadas: $ok de ${#RUNS[@]}  →  $DEST"
+echo "Siguiente (en Leftraru): bash 04_scripts/2_shotgun/07_ciclo_lote.sh <dataset>"

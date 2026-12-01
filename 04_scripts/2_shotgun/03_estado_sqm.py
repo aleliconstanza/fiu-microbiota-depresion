@@ -5,7 +5,7 @@
 Uso:
     python3 04_scripts/2_shotgun/03_estado_sqm.py chongqing_wgs
 
-Estados: pendiente → enviado → descargado → ensamblado → listo | revisar
+Estados: pendiente → enviado → descargado → ensamblado → listo → exportado  (o revisar)
 ("revisar": sqm_pipeline apartó la muestra; la columna detalle trae el motivo).
 """
 import sys
@@ -18,7 +18,7 @@ from sqm_utils import cargar_tabla, escribir_tsv, resumen, sincronizar, sqm_dir 
 def main(dataset):
     sqm = sqm_dir()
     tabla, filas, columnas = cargar_tabla(dataset)
-    cambios = sincronizar(dataset, sqm, filas)
+    cambios = sincronizar(sqm, filas)
     escribir_tsv(tabla, filas, columnas)
     print(f"{dataset}: {cambios} cambios\n{resumen(filas)}")
     for f in filas:
