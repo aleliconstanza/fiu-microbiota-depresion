@@ -3,7 +3,7 @@
 03 — Actualiza la tabla de runs con el avance de cada muestra en sqm_pipeline.
 
 Uso:
-    python3 04_scripts/2_shotgun/03_estado_sqm.py chongqing_wgs
+    python3 04_scripts/2_shotgun/03_estado_sqm.py PRJNA762199
 
 Estados: pendiente → enviado → descargado → ensamblado → listo → exportado  (o revisar)
 ("revisar": sqm_pipeline apartó la muestra; la columna detalle trae el motivo).
@@ -15,12 +15,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "00_utils"))
 from sqm_utils import cargar_tabla, escribir_tsv, resumen, sincronizar, sqm_dir  # noqa: E402
 
 
-def main(dataset):
+def main(proyecto):
     sqm = sqm_dir()
-    tabla, filas, columnas = cargar_tabla(dataset)
+    tabla, filas, columnas = cargar_tabla(proyecto)
     cambios = sincronizar(sqm, filas)
     escribir_tsv(tabla, filas, columnas)
-    print(f"{dataset}: {cambios} cambios\n{resumen(filas)}")
+    print(f"{proyecto}: {cambios} cambios\n{resumen(filas)}")
     for f in filas:
         if f["estado"] == "revisar":
             print(f"  REVISAR {f['run_accession']} ({f['grupo']}): {f['detalle']}")

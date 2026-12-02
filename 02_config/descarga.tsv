@@ -1,3 +1,2 @@
-dataset	columna_grupo	patron_control	patron_caso	n_por_grupo
-chongqing_wgs	auto	hc|healthy.*|control.*	mdd|depress.*	5
-rusia_wgs	auto	hc[_ ]?\d*	pd[_ ]?\d*|mdd[_ ]?\d*	5
+proyecto	columna_grupo	patron_control	patron_caso	n_por_grupo
+default	auto	hc[_ -]?\d*|healthy.*|control.*|ctrl[_ -]?\d*	mdd[_ -]?\d*|pd[_ -]?\d*|depress.*	5

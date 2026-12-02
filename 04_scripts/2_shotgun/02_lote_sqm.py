@@ -2,19 +2,19 @@
 """
 02 — Arma el siguiente lote para sqm_pipeline: los primeros N runs pendientes de HC y los primeros
 N de MDD (orden de runs.txt). La lista para iniciar.sh incluye además las muestras de lotes
-anteriores (de este y de otros datasets) que siguen en curso, para que no se pierdan al reiniciar.
+anteriores (de este y de otros proyectos) que siguen en curso, para que no se pierdan al reiniciar.
 
 Uso (en Leftraru, desde la raíz del repo):
-    python3 04_scripts/2_shotgun/02_lote_sqm.py chongqing_wgs --dry-run
-    python3 04_scripts/2_shotgun/02_lote_sqm.py chongqing_wgs              # N = n_por_grupo de descarga.tsv
-    python3 04_scripts/2_shotgun/02_lote_sqm.py chongqing_wgs --reiniciar  # antes, devuelve a "pendiente"
+    python3 04_scripts/2_shotgun/02_lote_sqm.py PRJNA762199 --dry-run
+    python3 04_scripts/2_shotgun/02_lote_sqm.py PRJNA762199              # N = n_por_grupo de descarga.tsv
+    python3 04_scripts/2_shotgun/02_lote_sqm.py PRJNA762199 --reiniciar  # antes, devuelve a "pendiente"
                                                                            # lo enviado que aún no empezó
 
 Escribe:
-    <sqm_pipeline>/listas/<dataset>_lote_NN.txt          lista para iniciar.sh
-    <sqm_pipeline>/listas/.ultimo_<dataset>              ruta de esa lista (la usa 07_ciclo_lote.sh)
-    03_data/b_accessions/<dataset>/lotes/lote_NN.txt     copia en el repo
-    03_data/b_accessions/<dataset>/<dataset>_runs.tsv    runs nuevos → "enviado", lote NN
+    <sqm_pipeline>/listas/<proyecto>_lote_NN.txt          lista para iniciar.sh
+    <sqm_pipeline>/listas/.ultimo_<proyecto>              ruta de esa lista (la usa 07_ciclo_lote.sh)
+    03_data/b_accessions/<proyecto>/lotes/lote_NN.txt     copia en el repo
+    03_data/b_accessions/<proyecto>/<proyecto>_runs.tsv    runs nuevos → "enviado", lote NN
 """
 import argparse
 import sys
@@ -24,21 +24,21 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "00_utils"))
 from fiu_utils import REPO, config_descarga  # noqa: E402
-from sqm_utils import EN_CURSO, cargar_tabla, datasets, escribir_tsv, resumen, sincronizar, sqm_dir  # noqa: E402
+from sqm_utils import EN_CURSO, cargar_tabla, proyectos, escribir_tsv, resumen, sincronizar, sqm_dir  # noqa: E402
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("dataset")
+    ap.add_argument("proyecto")
     ap.add_argument("--n", type=int, help="runs por grupo (por defecto: n_por_grupo de descarga.tsv)")
     ap.add_argument("--reiniciar", action="store_true",
                     help="devuelve a pendiente los runs enviados que no tienen carpeta en out/")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
 
-    n = a.n or int(config_descarga(a.dataset)["n_por_grupo"])
+    n = a.n or int(config_descarga(a.proyecto)["n_por_grupo"])
     sqm = sqm_dir()
-    tabla, filas, columnas = cargar_tabla(a.dataset)
+    tabla, filas, columnas = cargar_tabla(a.proyecto)
 
     if a.reiniciar:
         vueltos = [f for f in filas if f["estado"] in ("enviado", "descargado")
@@ -50,10 +50,10 @@ def main():
         sincronizar(sqm, filas)
 
     en_curso = [f for f in filas if f["estado"] in EN_CURSO]
-    # muestras en curso de OTROS datasets: también van en la lista, para no perderlas al reiniciar
+    # muestras en curso de OTROS proyectos: también van en la lista, para no perderlas al reiniciar
     otros = {}
-    for d in datasets():
-        if d == a.dataset:
+    for d in proyectos():
+        if d == a.proyecto:
             continue
         t2, f2, c2 = cargar_tabla(d)
         sincronizar(sqm, f2)
@@ -71,7 +71,7 @@ def main():
     gb = sum(int(b) for f in nuevos for b in f.get("fastq_bytes", "").split(";") if b) / 1e9
     print(f"Estado actual:\n{resumen(filas)}\n")
     if not nuevos and not en_curso and not otros_runs:
-        print("No quedan runs pendientes ni en curso. Dataset terminado.")
+        print("No quedan runs pendientes ni en curso. Proyecto terminado.")
         if a.reiniciar and not a.dry_run:
             escribir_tsv(tabla, filas, columnas)
         return
@@ -88,13 +88,13 @@ def main():
         return
 
     lista = otros_runs + [f["run_accession"] for f in en_curso + nuevos]
-    nombre = f"{a.dataset}_lote_{num:02d}.txt"
-    cab = f"# {a.dataset} lote {num:02d} — {datetime.now():%F %T} — generado por 02_lote_sqm.py\n"
+    nombre = f"{a.proyecto}_lote_{num:02d}.txt"
+    cab = f"# {a.proyecto} lote {num:02d} — {datetime.now():%F %T} — generado por 02_lote_sqm.py\n"
     destino_sqm = sqm / "listas" / nombre
-    for destino in (destino_sqm, REPO / "03_data" / "b_accessions" / a.dataset / "lotes" / f"lote_{num:02d}.txt"):
+    for destino in (destino_sqm, REPO / "03_data" / "b_accessions" / a.proyecto / "lotes" / f"lote_{num:02d}.txt"):
         destino.parent.mkdir(parents=True, exist_ok=True)
         destino.write_text(cab + "\n".join(lista) + "\n")
-    (sqm / "listas" / f".ultimo_{a.dataset}").write_text(f"listas/{nombre}\n")
+    (sqm / "listas" / f".ultimo_{a.proyecto}").write_text(f"listas/{nombre}\n")
 
     ahora = f"{datetime.now():%F %T}"
     for f in nuevos:

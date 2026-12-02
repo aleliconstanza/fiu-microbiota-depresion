@@ -40,20 +40,20 @@ def estado_sqm(sqm, run):
     return None, ""
 
 
-def datasets():
-    """Datasets que ya tienen tabla de runs (03_data/b_accessions/<dataset>/<dataset>_runs.tsv)."""
+def proyectos():
+    """Proyectos que ya tienen tabla de runs (03_data/b_accessions/<proyecto>/<proyecto>_runs.tsv)."""
     base = REPO / "03_data" / "b_accessions"
     return sorted(d.name for d in base.iterdir() if (d / f"{d.name}_runs.tsv").exists()) if base.exists() else []
 
 
-def tabla_path(dataset):
-    return REPO / "03_data" / "b_accessions" / dataset / f"{dataset}_runs.tsv"
+def tabla_path(proyecto):
+    return REPO / "03_data" / "b_accessions" / proyecto / f"{proyecto}_runs.tsv"
 
 
-def cargar_tabla(dataset):
-    t = tabla_path(dataset)
+def cargar_tabla(proyecto):
+    t = tabla_path(proyecto)
     if not t.exists():
-        raise SystemExit(f"ERROR: no existe {t}. Corre primero 01_metadata.py {dataset}")
+        raise SystemExit(f"ERROR: no existe {t}. Corre primero 01_metadata.py {proyecto}")
     filas = leer_tsv(t)
     for f in filas:
         if "parcela" in f and not f.get("lote"):  # tablas de la versión anterior
@@ -92,5 +92,5 @@ def resumen(filas):
     return "\n".join(lineas)
 
 
-__all__ = ["datasets", "EN_CURSO", "TERMINADOS", "sqm_dir", "estado_sqm", "cargar_tabla", "sincronizar",
+__all__ = ["proyectos", "EN_CURSO", "TERMINADOS", "sqm_dir", "estado_sqm", "cargar_tabla", "sincronizar",
            "resumen", "escribir_tsv", "tabla_path"]

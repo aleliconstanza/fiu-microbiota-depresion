@@ -2,7 +2,7 @@
 # 08 — [UBUNTU, automático con cron] Mantenimiento diario sin detener el pipeline:
 #   1. git pull (Ubuntu)
 #   2. exporta a Ubuntu las muestras terminadas y verificadas (05_exportar_sqm.sh)
-#   3. en Leftraru: estado + resumen liviano de todos los datasets, borra lo ya exportado
+#   3. en Leftraru: estado + resumen liviano de todos los proyectos, borra lo ya exportado
 #      (libera cuota: el pipeline sigue solo), commit y push
 #   4. git pull (Ubuntu)
 #
@@ -31,13 +31,13 @@ echo "== 2. Exportar";          bash 04_scripts/2_shotgun/05_exportar_sqm.sh 2>&
 echo "== 3. Leftraru: estado, resumen, limpieza, commit"
 ssh -o BatchMode=yes "$HOST" "bash -lc '
   set -e; cd \"$RREPO\"; git pull --ff-only -q
-  for d in \$(python3 -c \"import sys; sys.path.insert(0,\\\"04_scripts/00_utils\\\"); from sqm_utils import datasets; print(\\\" \\\".join(datasets()))\"); do
+  for d in \$(python3 -c \"import sys; sys.path.insert(0,\\\"04_scripts/00_utils\\\"); from sqm_utils import proyectos; print(\\\" \\\".join(proyectos()))\"); do
     python3 04_scripts/2_shotgun/03_estado_sqm.py \$d
     python3 04_scripts/2_shotgun/04_recoger_sqm.py \$d
   done
   python3 04_scripts/2_shotgun/06_limpiar_sqm.py --si
   /usr/lpp/mmfs/bin/mmlsquota -u \$USER --block-size auto gpfs 2>/dev/null | tail -n 1 || true
-  git add 03_data 05_results
+  git add -A 03_data \$([ -d 05_results ] && echo 05_results)
   if git diff --cached --quiet; then echo \"   sin cambios\"; else git commit -qm \"2_shotgun: exportación diaria \$(date +%F)\" && git push -q && echo \"   subido\"; fi
 '"
 

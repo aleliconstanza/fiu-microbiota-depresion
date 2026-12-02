@@ -11,7 +11,7 @@
 #   leftraru_host   = leftraru                                   alias de ~/.ssh/config
 #   sqm_remoto      = /home/agalaz/microbiota_depresion/sqm/sqm_pipeline
 #   salida_pipeline = 05_results/2_shotgun/1_salida_pipeline     (relativa al repo o absoluta)
-# Destino: <salida_pipeline>/<dataset>/<RUN>/ (el dataset se busca en las tablas del repo: git pull antes).
+# Destino: <salida_pipeline>/<proyecto>/<RUN>/ (el proyecto se busca en las tablas del repo: git pull antes).
 set -euo pipefail
 
 REPO=$(git rev-parse --show-toplevel)
@@ -58,7 +58,7 @@ if [[ $DRY -eq 1 ]]; then
   exit 0
 fi
 
-# dataset de cada run, según las tablas del repo (hacer git pull antes)
+# proyecto de cada run, según las tablas del repo (hacer git pull antes)
 dataset_de() {
   local t
   for t in "$REPO"/03_data/b_accessions/*/*_runs.tsv; do

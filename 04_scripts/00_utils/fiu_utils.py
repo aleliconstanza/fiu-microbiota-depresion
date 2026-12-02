@@ -40,12 +40,14 @@ def escribir_tsv(path, filas, columnas):
     os.replace(tmp, path)
 
 
-def config_descarga(dataset):
-    """Fila de 02_config/descarga.tsv para el dataset."""
-    for fila in leer_tsv(REPO / "02_config" / "descarga.tsv"):
-        if fila["dataset"] == dataset:
-            return fila
-    raise SystemExit(f"ERROR: '{dataset}' no está en 02_config/descarga.tsv")
+def config_descarga(proyecto):
+    """Fila de 02_config/descarga.tsv para el proyecto; si no tiene fila propia, la fila 'default'."""
+    filas = {f["proyecto"]: f for f in leer_tsv(REPO / "02_config" / "descarga.tsv")}
+    if proyecto in filas:
+        return filas[proyecto]
+    if "default" in filas:
+        return filas["default"]
+    raise SystemExit("ERROR: 02_config/descarga.tsv no tiene fila 'default' ni fila para " + proyecto)
 
 
 def leer_runs_txt(path):

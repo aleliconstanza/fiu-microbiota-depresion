@@ -1,18 +1,22 @@
 #!/usr/bin/env python3
 """
-01 — Descarga la metadata de los runs listados en 03_data/b_accessions/<dataset>/runs.txt
-y arma la tabla de trabajo con el grupo (HC/MDD) y el estado de procesamiento en sqm_pipeline.
+01 — Paso 0 de cualquier proyecto: a partir de su ID (PRJNA…, PRJEB…) arma la lista de runs,
+descarga la metadata de ENA y crea la tabla de trabajo con el grupo (HC/MDD) y el estado.
 
 Uso (desde cualquier carpeta):
-    python3 04_scripts/0_comun/01_metadata.py chongqing_wgs
+    python3 04_scripts/0_comun/01_metadata.py PRJNA762199
 
 Entradas
-    03_data/b_accessions/<dataset>/runs.txt     un SRR/ERR por línea (se pueden agregar más)
-    02_config/descarga.tsv                      columna del grupo y patrones HC/MDD
+    <proyecto>                                    ID del proyecto en ENA/SRA (lo único que cambia)
+    03_data/b_accessions/<proyecto>/runs.txt     se crea solo la primera vez (corridas pareadas WGS de
+                                                 metagenoma del proyecto); se puede editar a mano
+    02_config/descarga.tsv                       patrones HC/MDD: fila del proyecto si existe, si no "default"
+    03_data/a_metadata/b_curated/<proyecto>_grupos.tsv   OPCIONAL: tabla id<TAB>grupo (HC/MDD) para
+                                                 proyectos sin grupo en ENA; id = run, muestra o alias
 Salidas
-    03_data/a_metadata/a_raw/<dataset>/ena_run/<RUN>.tsv        tal como lo entrega ENA (no se edita)
-    03_data/a_metadata/a_raw/<dataset>/ena_sample/<SAMPLE>.xml  BioSample tal como lo entrega ENA
-    03_data/b_accessions/<dataset>/<dataset>_runs.tsv           tabla de trabajo (grupo + estado)
+    03_data/a_metadata/a_raw/<proyecto>/ena_run/<RUN>.tsv        tal como lo entrega ENA (no se edita)
+    03_data/a_metadata/a_raw/<proyecto>/ena_sample/<SAMPLE>.xml  BioSample tal como lo entrega ENA
+    03_data/b_accessions/<proyecto>/<proyecto>_runs.tsv           tabla de trabajo (grupo + estado)
 
 Es incremental: solo consulta ENA por los runs nuevos y conserva el estado
 de los que ya estaban en la tabla.
@@ -63,6 +67,36 @@ def leer_muestra(xml_txt):
     return d
 
 
+ENA_PROYECTO = ("https://www.ebi.ac.uk/ena/portal/api/filereport?accession={acc}&result=read_run&format=tsv"
+                "&fields=run_accession,library_layout,library_strategy,library_source")
+
+
+def crear_runs_txt(proyecto, destino):
+    """runs.txt con las corridas pareadas WGS de metagenoma del proyecto (orden por accession)."""
+    filas = list(csv.DictReader(io.StringIO(bajar(ENA_PROYECTO.format(acc=proyecto))), delimiter="\t"))
+    if not filas:
+        raise SystemExit(f"ERROR: ENA no devolvió corridas para {proyecto}. ¿Está bien escrito el ID?")
+    ok = [f["run_accession"] for f in filas if f["library_layout"] == "PAIRED"
+          and f["library_strategy"] in ("WGS", "WGA") and f["library_source"] in ("METAGENOMIC", "GENOMIC")]
+    print(f"{proyecto}: {len(filas)} corridas en ENA → {len(ok)} pareadas WGS de metagenoma (las demás se omiten)")
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    destino.write_text(f"# Runs de {proyecto} (generado {datetime.now():%F} desde ENA). Un run por línea; "
+                       "se pueden quitar o agregar.\n" + "\n".join(sorted(ok)) + "\n")
+
+
+def grupos_manual(proyecto):
+    """Tabla opcional id→grupo para proyectos sin grupo en ENA."""
+    p = REPO / "03_data" / "a_metadata" / "b_curated" / f"{proyecto}_grupos.tsv"
+    if not p.exists():
+        return None, p
+    m = {}
+    for linea in p.read_text().splitlines():
+        partes = linea.split("\t")
+        if len(partes) >= 2 and not linea.startswith("#") and partes[0].strip().lower() != "id":
+            m[partes[0].strip()] = partes[1].strip().upper()
+    return m, p
+
+
 def detectar_grupo(filas, cfg):
     """Devuelve la columna cuyo contenido calza con los patrones de control y caso."""
     pc = re.compile(cfg["patron_control"], re.I)
@@ -89,18 +123,20 @@ def detectar_grupo(filas, cfg):
     return mejor
 
 
-def main(dataset):
-    cfg = config_descarga(dataset)
-    acc_dir = REPO / "03_data" / "b_accessions" / dataset
-    raw = REPO / "03_data" / "a_metadata" / "a_raw" / dataset
+def main(proyecto):
+    cfg = config_descarga(proyecto)
+    acc_dir = REPO / "03_data" / "b_accessions" / proyecto
+    raw = REPO / "03_data" / "a_metadata" / "a_raw" / proyecto
     (raw / "ena_run").mkdir(parents=True, exist_ok=True)
     (raw / "ena_sample").mkdir(parents=True, exist_ok=True)
-    tabla = acc_dir / f"{dataset}_runs.tsv"
+    tabla = acc_dir / f"{proyecto}_runs.tsv"
     log = raw / "consultas.log"
 
+    if not (acc_dir / "runs.txt").exists():
+        crear_runs_txt(proyecto, acc_dir / "runs.txt")
     runs = leer_runs_txt(acc_dir / "runs.txt")
     previas = {f["run_accession"]: f for f in leer_tsv(tabla)} if tabla.exists() else {}
-    print(f"{dataset}: {len(runs)} runs en runs.txt ({len(previas)} ya en la tabla)")
+    print(f"{proyecto}: {len(runs)} runs en runs.txt ({len(previas)} ya en la tabla)")
 
     filas = []
     for i, acc in enumerate(runs, 1):
@@ -133,12 +169,27 @@ def main(dataset):
         if i % 10 == 0:
             print(f"  {i}/{len(runs)}")
 
-    col = detectar_grupo(filas, cfg)
-    pc = re.compile(cfg["patron_control"], re.I)
-    pm = re.compile(cfg["patron_caso"], re.I)
-    for f in filas:
-        v = f.get(col, "").strip()
-        f["grupo"] = "HC" if pc.fullmatch(v) else "MDD" if pm.fullmatch(v) else "NA"
+    manual, ruta_manual = grupos_manual(proyecto)
+    if manual is not None:
+        col = f"tabla manual {ruta_manual.name}"
+        for f in filas:
+            ids = [f.get(k, "") for k in ("run_accession", "sample_accession", "sample_alias", "sample_title")]
+            g = next((manual[i] for i in ids if i in manual), "NA")
+            f["grupo"] = g if g in ("HC", "MDD") else "NA"
+    else:
+        try:
+            col = detectar_grupo(filas, cfg)
+        except SystemExit:
+            print(f"\nOpciones: (1) poner columna_grupo y patrones en una fila '{proyecto}' de 02_config/descarga.tsv, o")
+            print(f"          (2) crear {ruta_manual.relative_to(REPO)} con columnas id<TAB>grupo (HC/MDD).")
+            base = ["orden", "run_accession"] + ESTADO
+            escribir_tsv(tabla, filas, base + sorted({c for f in filas for c in f} - set(base)))
+            raise
+        pc = re.compile(cfg["patron_control"], re.I)
+        pm = re.compile(cfg["patron_caso"], re.I)
+        for f in filas:
+            v = f.get(col, "").strip()
+            f["grupo"] = "HC" if pc.fullmatch(v) else "MDD" if pm.fullmatch(v) else "NA"
 
     base = ["orden", "run_accession", "grupo"] + ESTADO
     resto = sorted({c for f in filas for c in f} - set(base))

@@ -4,10 +4,10 @@
 (reportes de QC, estadísticas, tablas de calidad de MAGs, tablas de SqueezeMeta) y escribe RUN_INFO.txt.
 
 Uso:
-    python3 04_scripts/2_shotgun/04_recoger_sqm.py chongqing_wgs           # solo muestras no recogidas antes
-    python3 04_scripts/2_shotgun/04_recoger_sqm.py chongqing_wgs --todo    # vuelve a copiar todas
+    python3 04_scripts/2_shotgun/04_recoger_sqm.py PRJNA762199           # solo muestras no recogidas antes
+    python3 04_scripts/2_shotgun/04_recoger_sqm.py PRJNA762199 --todo    # vuelve a copiar todas
 
-Salida: 05_results/2_shotgun/YYYY-MM-DD_<dataset>_sqm/
+Salida: 05_results/2_shotgun/YYYY-MM-DD_<proyecto>_sqm/
     <RUN>/...                     archivos ≤ 5 MB (sin fasta/fastq/bam); el resto se lista en OMITIDOS.tsv
     qc_fastp_resumen.tsv          una fila por muestra desde el json de fastp
     muestras.tsv                  run, grupo, lote, estado
@@ -57,23 +57,23 @@ def fastp_fila(run, js):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("dataset")
+    ap.add_argument("proyecto")
     ap.add_argument("--todo", action="store_true")
     a = ap.parse_args()
 
     sqm = sqm_dir()
-    _, filas, _ = cargar_tabla(a.dataset)
+    _, filas, _ = cargar_tabla(a.proyecto)
     sincronizar(sqm, filas)
     terminadas = [f for f in filas if f["estado"] in TERMINADOS and (sqm / "out" / f["run_accession"]).is_dir()]
 
     base = REPO / "05_results" / "2_shotgun"
-    ya = {p.name for d in base.glob(f"*_{a.dataset}_sqm") for p in d.iterdir() if p.is_dir()} if base.exists() else set()
+    ya = {p.name for d in base.glob(f"*_{a.proyecto}_sqm") for p in d.iterdir() if p.is_dir()} if base.exists() else set()
     sel = terminadas if a.todo else [f for f in terminadas if f["run_accession"] not in ya]
     if not sel:
         print("No hay muestras terminadas nuevas para recoger.")
         return
 
-    dest = base / f"{datetime.now():%F}_{a.dataset}_sqm"
+    dest = base / f"{datetime.now():%F}_{a.proyecto}_sqm"
     dest.mkdir(parents=True, exist_ok=True)
     omitidos, qc = [], []
     for f in sel:
@@ -120,7 +120,7 @@ def main():
     tars = sorted(sqm.parent.glob("sqm_leftraru*.tar.gz")) + sorted(Path.home().glob("sqm_leftraru*.tar.gz"))
     tar = tars[-1] if tars else Path("/no/existe")
     (dest / "RUN_INFO.txt").write_text(f"""fecha: {datetime.now():%F %T}
-dataset: {a.dataset}
+proyecto: {a.proyecto}
 repo_commit: {commit}{' (con cambios sin commit)' if sucio else ''}
 pipeline: sqm_pipeline (SqueezeMeta 1.8.0 parchado) en {sqm}
 instalacion_squeezemeta: {sqm.parent / 'sqm180'}
@@ -128,7 +128,7 @@ paquete: {tar.name + '  md5 ' + md5(tar) if tar.exists() else 'no encontrado'}
 configuracion: recursos.conf (copia en esta carpeta)
 equipo: Leftraru (NLHPC)
 muestras: {len(sel)} (ver muestras.tsv)
-comando_recoleccion: python3 04_scripts/2_shotgun/04_recoger_sqm.py {a.dataset}{' --todo' if a.todo else ''}
+comando_recoleccion: python3 04_scripts/2_shotgun/04_recoger_sqm.py {a.proyecto}{' --todo' if a.todo else ''}
 no_incluido: archivos > {MAX_MB} MB y secuencias (ver OMITIDOS.tsv)
 huellas_md5_scripts_sqm_pipeline:
 {huellas}
