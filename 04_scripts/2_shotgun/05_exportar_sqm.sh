@@ -11,6 +11,7 @@
 #   leftraru_host   = leftraru                                   alias de ~/.ssh/config
 #   sqm_remoto      = /home/agalaz/microbiota_depresion/sqm/sqm_pipeline
 #   salida_pipeline = 05_results/2_shotgun/1_salida_pipeline     (relativa al repo o absoluta)
+# Destino: <salida_pipeline>/<dataset>/<RUN>/ (el dataset se busca en las tablas del repo: git pull antes).
 set -euo pipefail
 
 REPO=$(git rev-parse --show-toplevel)
@@ -57,21 +58,32 @@ if [[ $DRY -eq 1 ]]; then
   exit 0
 fi
 
+# dataset de cada run, según las tablas del repo (hacer git pull antes)
+dataset_de() {
+  local t
+  for t in "$REPO"/03_data/b_accessions/*/*_runs.tsv; do
+    [[ -f $t ]] || continue
+    awk -F'\t' -v r="$1" 'NR>1 && $2==r {found=1} END{exit !found}' "$t" && { basename "$(dirname "$t")"; return; }
+  done
+  echo "sin_dataset"
+}
+
 ok=0
 for r in "${RUNS[@]}"; do
-  echo "== $r"
-  rsync -a --partial --info=progress2 "${EXCL[@]}" "$ORIG/out/$r/" "$DEST/$r/"
+  ds=$(dataset_de "$r"); D="$DEST/$ds"; mkdir -p "$D"
+  echo "== $r ($ds)"
+  rsync -a --partial --info=progress2 "${EXCL[@]}" "$ORIG/out/$r/" "$D/$r/"
   # verificación: una segunda pasada por checksum no debe encontrar diferencias
-  dif=$(rsync -a --checksum --dry-run --itemize-changes "${EXCL[@]}" "$ORIG/out/$r/" "$DEST/$r/" | grep -v '^\.d' || true)
+  dif=$(rsync -a --checksum --dry-run --itemize-changes "${EXCL[@]}" "$ORIG/out/$r/" "$D/$r/" | grep -v '^\.d' || true)
   if [[ -n "$dif" ]]; then
     echo "  ERROR: la copia de $r no coincide; NO se marca como exportada:"; echo "$dif" | head; continue
   fi
-  n=$(find "$DEST/$r" -type f | wc -l); tam=$(du -sh "$DEST/$r" | cut -f1)
+  n=$(find "$D/$r" -type f | wc -l); tam=$(du -sh "$D/$r" | cut -f1)
   printf 'fecha: %s\norigen: %s/out/%s\narchivos: %s\ntamano: %s\nverificado: checksum rsync\n' \
-    "$(date '+%F %T')" "$ORIG" "$r" "$n" "$tam" > "$DEST/$r/EXPORT_OK.txt"
+    "$(date '+%F %T')" "$ORIG" "$r" "$n" "$tam" > "$D/$r/EXPORT_OK.txt"
   remoto "date '+%F %T' > '$SQM_R/exportados/$r'"
   echo "  OK: $n archivos, $tam"; ok=$((ok+1))
 done
 echo
 echo "Exportadas y verificadas: $ok de ${#RUNS[@]}  →  $DEST"
-echo "Siguiente (en Leftraru): bash 04_scripts/2_shotgun/07_ciclo_lote.sh <dataset>"
+echo "Siguiente: limpieza en Leftraru (08_diario.sh lo hace solo)"

@@ -2,7 +2,7 @@
 """
 02 — Arma el siguiente lote para sqm_pipeline: los primeros N runs pendientes de HC y los primeros
 N de MDD (orden de runs.txt). La lista para iniciar.sh incluye además las muestras de lotes
-anteriores que siguen en curso, para que no se pierdan al reiniciar el pipeline.
+anteriores (de este y de otros datasets) que siguen en curso, para que no se pierdan al reiniciar.
 
 Uso (en Leftraru, desde la raíz del repo):
     python3 04_scripts/2_shotgun/02_lote_sqm.py chongqing_wgs --dry-run
@@ -18,12 +18,13 @@ Escribe:
 """
 import argparse
 import sys
+from itertools import zip_longest
 from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "00_utils"))
 from fiu_utils import REPO, config_descarga  # noqa: E402
-from sqm_utils import EN_CURSO, cargar_tabla, escribir_tsv, resumen, sincronizar, sqm_dir  # noqa: E402
+from sqm_utils import EN_CURSO, cargar_tabla, datasets, escribir_tsv, resumen, sincronizar, sqm_dir  # noqa: E402
 
 
 def main():
@@ -49,15 +50,27 @@ def main():
         sincronizar(sqm, filas)
 
     en_curso = [f for f in filas if f["estado"] in EN_CURSO]
-    nuevos = []
-    for g in ("HC", "MDD"):
-        nuevos += [f for f in filas if f["grupo"] == g and f["estado"] == "pendiente"][:n]
+    # muestras en curso de OTROS datasets: también van en la lista, para no perderlas al reiniciar
+    otros = {}
+    for d in datasets():
+        if d == a.dataset:
+            continue
+        t2, f2, c2 = cargar_tabla(d)
+        sincronizar(sqm, f2)
+        otros[d] = [f["run_accession"] for f in f2 if f["estado"] in EN_CURSO]
+        if not a.dry_run:
+            escribir_tsv(t2, f2, c2)
+    otros_runs = [r for rs in otros.values() for r in rs]
+    # intercalados HC, MDD, HC, MDD...: el pipeline procesa en el orden de la lista, así los grupos
+    # quedan equilibrados aunque el procesamiento se corte a mitad de camino
+    por_grupo = [[f for f in filas if f["grupo"] == g and f["estado"] == "pendiente"][:n] for g in ("HC", "MDD")]
+    nuevos = [f for par in zip_longest(*por_grupo) for f in par if f is not None]
 
     previos = [int(f["lote"]) for f in filas if str(f.get("lote", "")).isdigit()]
     num = max(previos, default=0) + 1
     gb = sum(int(b) for f in nuevos for b in f.get("fastq_bytes", "").split(";") if b) / 1e9
     print(f"Estado actual:\n{resumen(filas)}\n")
-    if not nuevos and not en_curso:
+    if not nuevos and not en_curso and not otros_runs:
         print("No quedan runs pendientes ni en curso. Dataset terminado.")
         if a.reiniciar and not a.dry_run:
             escribir_tsv(tabla, filas, columnas)
@@ -68,10 +81,13 @@ def main():
     if en_curso:
         print(f"+ {len(en_curso)} en curso de lotes anteriores (se repiten en la lista): "
               + " ".join(f["run_accession"] for f in en_curso))
+    for d, rs in otros.items():
+        if rs:
+            print(f"+ {len(rs)} en curso de {d} (se repiten en la lista): " + " ".join(rs))
     if a.dry_run:
         return
 
-    lista = [f["run_accession"] for f in en_curso + nuevos]
+    lista = otros_runs + [f["run_accession"] for f in en_curso + nuevos]
     nombre = f"{a.dataset}_lote_{num:02d}.txt"
     cab = f"# {a.dataset} lote {num:02d} — {datetime.now():%F %T} — generado por 02_lote_sqm.py\n"
     destino_sqm = sqm / "listas" / nombre

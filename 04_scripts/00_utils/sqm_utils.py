@@ -40,6 +40,12 @@ def estado_sqm(sqm, run):
     return None, ""
 
 
+def datasets():
+    """Datasets que ya tienen tabla de runs (03_data/b_accessions/<dataset>/<dataset>_runs.tsv)."""
+    base = REPO / "03_data" / "b_accessions"
+    return sorted(d.name for d in base.iterdir() if (d / f"{d.name}_runs.tsv").exists()) if base.exists() else []
+
+
 def tabla_path(dataset):
     return REPO / "03_data" / "b_accessions" / dataset / f"{dataset}_runs.tsv"
 
@@ -86,5 +92,5 @@ def resumen(filas):
     return "\n".join(lineas)
 
 
-__all__ = ["EN_CURSO", "TERMINADOS", "sqm_dir", "estado_sqm", "cargar_tabla", "sincronizar",
+__all__ = ["datasets", "EN_CURSO", "TERMINADOS", "sqm_dir", "estado_sqm", "cargar_tabla", "sincronizar",
            "resumen", "escribir_tsv", "tabla_path"]

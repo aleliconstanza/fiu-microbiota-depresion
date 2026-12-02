@@ -3,6 +3,7 @@
 #   detener sqm_pipeline → actualizar estado → recoger resumen liviano al repo → limpiar lo ya exportado
 #   → armar el siguiente lote (N HC + N MDD + lo que siga en curso) → iniciar sqm_pipeline → commit y push
 #
+# <dataset> = el dataset del que se arma el lote NUEVO; estado, resumen y limpieza se hacen para todos.
 # Uso (en Leftraru, desde la raíz del repo, DESPUÉS de exportar desde Ubuntu con 05_exportar_sqm.sh):
 #   bash 04_scripts/2_shotgun/07_ciclo_lote.sh chongqing_wgs
 #   bash 04_scripts/2_shotgun/07_ciclo_lote.sh chongqing_wgs --n 3     # otro tamaño por grupo
@@ -34,8 +35,11 @@ tmux kill-session -t lanzador 2>/dev/null || true
 echo "   detenido"
 cd "$REPO"
 
-echo "== 2. Estado";            python3 $S/03_estado_sqm.py "$DS"
-echo "== 3. Resumen liviano";   python3 $S/04_recoger_sqm.py "$DS"
+DSS=$(python3 -c "import sys; sys.path.insert(0,'04_scripts/00_utils'); from sqm_utils import datasets; print(' '.join(datasets()))")
+for d in $DSS; do
+  echo "== 2. Estado ($d)";          python3 $S/03_estado_sqm.py "$d"
+  echo "== 3. Resumen liviano ($d)"; python3 $S/04_recoger_sqm.py "$d"
+done
 echo "== 4. Limpiar exportadas"; python3 $S/06_limpiar_sqm.py --si
 echo "== 5. Siguiente lote";    python3 $S/02_lote_sqm.py "$DS" "$@"
 
