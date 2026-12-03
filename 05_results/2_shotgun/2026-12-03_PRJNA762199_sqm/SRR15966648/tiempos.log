@@ -1,0 +1,9 @@
+2026-12-02_18:21:49 A:INICIO
+2026-12-02_18:21:49 A:fastp_inicio
+2026-12-02_18:25:43 A:fastp_fin
+2026-12-02_18:25:43 A:FRONT=4
+lecturas 88,856,058 -> 70,467,142 (79.3 %); Q30 0.973 -> 0.975; GC despues 45.4 %
+desvio maximo de composicion de bases (desde la pos. 1 de la lectura recortada, FRONT=4): 0.6 puntos (limite 3.0)
+adaptadores residuales (5 adaptadores, 600,000 lecturas): 0.000 % (limite 0.05 %)
+VEREDICTO: REVISAR - pasan solo 79.3 % de las lecturas (< 80 %)
+2026-12-02_18:25:45 A:QC_AUTO: REVISAR
