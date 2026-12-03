@@ -41,7 +41,7 @@ ENA_RUN = ("https://www.ebi.ac.uk/ena/portal/api/filereport?accession={acc}&resu
                "library_name", "library_layout", "library_strategy", "instrument_model",
                "read_count", "base_count", "fastq_ftp", "fastq_md5", "fastq_bytes", "first_public"]))
 ENA_SAMPLE = "https://www.ebi.ac.uk/ena/browser/api/xml/{acc}"
-ESTADO = ["estado", "fecha_estado", "lote", "detalle"]
+ESTADO = ["estado", "fecha_estado", "lote", "detalle", "exportado", "fecha_exportacion", "detalle_exportacion"]
 
 
 def bajar(url, intentos=4):
@@ -165,6 +165,7 @@ def main(proyecto):
         for c in ESTADO:
             fila[c] = prev.get(c, "")
         fila["estado"] = fila["estado"] or "pendiente"
+        fila["exportado"] = fila["exportado"] or "FALSE"
         filas.append(fila)
         if i % 10 == 0:
             print(f"  {i}/{len(runs)}")

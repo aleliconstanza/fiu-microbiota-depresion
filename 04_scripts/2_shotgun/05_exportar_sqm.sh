@@ -68,22 +68,31 @@ dataset_de() {
   echo "sin_dataset"
 }
 
-ok=0
+marcar_fallo() {  # run motivo -> marca en Leftraru (la tabla mostrará exportado=FALLO)
+  remoto "mkdir -p '$SQM_R/exportados_fallidos' && printf '%s\t%s\n' \"\$(date '+%F %T')\" '$2' > '$SQM_R/exportados_fallidos/$1'" || true
+}
+
+ok=0; fallas=0
 for r in "${RUNS[@]}"; do
   ds=$(dataset_de "$r"); D="$DEST/$ds"; mkdir -p "$D"
   echo "== $r ($ds)"
-  rsync -a --partial --info=progress2 "${EXCL[@]}" "$ORIG/out/$r/" "$D/$r/"
+  if ! rsync -a --partial --info=progress2 "${EXCL[@]}" "$ORIG/out/$r/" "$D/$r/"; then
+    echo "  ERROR: rsync falló para $r; NO se marca como exportada"; marcar_fallo "$r" "rsync falló (conexión o espacio)"
+    fallas=$((fallas+1)); continue
+  fi
   # verificación: una segunda pasada por checksum no debe encontrar diferencias
   dif=$(rsync -a --checksum --dry-run --itemize-changes "${EXCL[@]}" "$ORIG/out/$r/" "$D/$r/" | grep -v '^\.d' || true)
   if [[ -n "$dif" ]]; then
-    echo "  ERROR: la copia de $r no coincide; NO se marca como exportada:"; echo "$dif" | head; continue
+    echo "  ERROR: la copia de $r no coincide; NO se marca como exportada:"; echo "$dif" | head
+    marcar_fallo "$r" "verificación por checksum: $(echo "$dif" | wc -l) archivos difieren"
+    fallas=$((fallas+1)); continue
   fi
   n=$(find "$D/$r" -type f | wc -l); tam=$(du -sh "$D/$r" | cut -f1)
   printf 'fecha: %s\norigen: %s/out/%s\narchivos: %s\ntamano: %s\nverificado: checksum rsync\n' \
     "$(date '+%F %T')" "$ORIG" "$r" "$n" "$tam" > "$D/$r/EXPORT_OK.txt"
-  remoto "date '+%F %T' > '$SQM_R/exportados/$r'"
+  remoto "printf '%s\t%s archivos\t%s\t%s\n' \"\$(date '+%F %T')\" '$n' '$tam' '$D/$r' > '$SQM_R/exportados/$r' && rm -f '$SQM_R/exportados_fallidos/$r'"
   echo "  OK: $n archivos, $tam"; ok=$((ok+1))
 done
 echo
-echo "Exportadas y verificadas: $ok de ${#RUNS[@]}  →  $DEST"
-echo "Siguiente: limpieza en Leftraru (08_diario.sh lo hace solo)"
+echo "Exportadas y verificadas: $ok de ${#RUNS[@]}  (fallidas: $fallas)  →  $DEST"
+echo "Siguiente en Leftraru: 03/04 (marcan TRUE/FALLO en la tabla) y 06_limpiar_sqm.py --si"

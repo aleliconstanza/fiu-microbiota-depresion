@@ -5,7 +5,10 @@ Marcas por muestra (RUN):
     out/RUN/A_OK              etapa A terminada (fastp + compuerta QC + metaSPAdes)
     out/RUN/LISTO             etapas B y postproceso terminadas (también estado/RUN.LISTO)
     out/RUN/PARA_REVISAR      la muestra se apartó; el archivo dice el motivo
-    exportados/RUN            marca propia del proyecto: copia verificada en Ubuntu (la escribe 05_exportar_sqm.sh)
+    exportados/RUN            marca propia: copia verificada en Ubuntu (la escribe 05_exportar_sqm.sh)
+    exportados_fallidos/RUN   marca propia: la exportación falló (contiene fecha y motivo)
+
+Columnas de exportación en la tabla: exportado (TRUE/FALSE/FALLO), fecha_exportacion, detalle_exportacion.
 """
 from datetime import datetime
 
@@ -13,6 +16,7 @@ from fiu_utils import REPO, escribir_tsv, leer_tsv, ruta
 
 EN_CURSO = ("enviado", "descargado", "ensamblado")
 TERMINADOS = ("listo", "revisar", "exportado")
+COLS_EXPORT = ["exportado", "fecha_exportacion", "detalle_exportacion"]
 ORDEN = ["pendiente", "enviado", "descargado", "ensamblado", "listo", "exportado", "revisar"]
 
 
@@ -58,20 +62,38 @@ def cargar_tabla(proyecto):
     for f in filas:
         if "parcela" in f and not f.get("lote"):  # tablas de la versión anterior
             f["lote"] = f["parcela"]
-        for c in ("estado", "fecha_estado", "lote", "detalle"):
+        for c in ("estado", "fecha_estado", "lote", "detalle", *COLS_EXPORT):
             f.setdefault(c, "")
         f["estado"] = f["estado"] or "pendiente"
+        f["exportado"] = f["exportado"] or "FALSE"
     filas.sort(key=lambda f: int(f["orden"]))
     quitar = {"parcela", "estado_descarga", "fecha_descarga", "archivos"}
     columnas = list(dict.fromkeys(["orden", "run_accession", "grupo", "estado", "fecha_estado",
-                                   "lote", "detalle"] + list(filas[0].keys())))
+                                   "lote", "detalle", *COLS_EXPORT] + list(filas[0].keys())))
     return t, filas, [c for c in columnas if c not in quitar]
 
 
+def estado_export(sqm, run):
+    """(exportado, fecha, detalle) según las marcas que deja 05_exportar_sqm.sh."""
+    ok, mal = sqm / "exportados" / run, sqm / "exportados_fallidos" / run
+    if ok.exists():
+        partes = ok.read_text(errors="replace").strip().split("\t")
+        return "TRUE", partes[0], " · ".join(partes[1:])
+    if mal.exists():
+        partes = mal.read_text(errors="replace").strip().split("\t")
+        return "FALLO", partes[0], " · ".join(partes[1:])[:200]
+    return "FALSE", "", ""
+
+
 def sincronizar(sqm, filas):
-    """Actualiza el estado de las muestras ya enviadas. Devuelve cuántas cambiaron."""
+    """Actualiza estado y exportación de las muestras ya enviadas. Devuelve cuántas cambiaron."""
     cambios = 0
     for f in filas:
+        if f["estado"] != "pendiente":
+            exp = estado_export(sqm, f["run_accession"])
+            if (f.get("exportado"), f.get("fecha_exportacion"), f.get("detalle_exportacion")) != exp:
+                f["exportado"], f["fecha_exportacion"], f["detalle_exportacion"] = exp
+                cambios += 1
         if f["estado"] == "pendiente":
             continue
         nuevo, detalle = estado_sqm(sqm, f["run_accession"])
@@ -92,5 +114,5 @@ def resumen(filas):
     return "\n".join(lineas)
 
 
-__all__ = ["proyectos", "EN_CURSO", "TERMINADOS", "sqm_dir", "estado_sqm", "cargar_tabla", "sincronizar",
+__all__ = ["COLS_EXPORT", "estado_export", "proyectos", "EN_CURSO", "TERMINADOS", "sqm_dir", "estado_sqm", "cargar_tabla", "sincronizar",
            "resumen", "escribir_tsv", "tabla_path"]

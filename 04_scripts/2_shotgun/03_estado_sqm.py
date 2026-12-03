@@ -21,7 +21,11 @@ def main(proyecto):
     cambios = sincronizar(sqm, filas)
     escribir_tsv(tabla, filas, columnas)
     print(f"{proyecto}: {cambios} cambios\n{resumen(filas)}")
+    exp = {v: sum(f.get("exportado") == v for f in filas) for v in ("TRUE", "FALLO")}
+    print(f"  exportadas: {exp['TRUE']}   exportaciones fallidas: {exp['FALLO']}")
     for f in filas:
+        if f.get("exportado") == "FALLO":
+            print(f"  FALLÓ EXPORTACIÓN {f['run_accession']}: {f['detalle_exportacion']}")
         if f["estado"] == "revisar":
             print(f"  REVISAR {f['run_accession']} ({f['grupo']}): {f['detalle']}")
     aviso = sqm / "AVISO_ESPACIO.txt"
