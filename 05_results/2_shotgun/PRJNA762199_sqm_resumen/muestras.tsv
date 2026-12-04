@@ -1,3 +1,5 @@
 run_accession	grupo	lote	estado	detalle
 SRR15966648	HC	1	revisar	lecturas 88,856,058 -> 70,467,142 (79.3 %); Q30 0.973 -> 0.975; GC despues 45.4 %
 SRR15966649	HC	1	exportado	
+SRR15966651	HC	1	exportado	
+SRR15966650	HC	1	exportado	

@@ -1,2 +1,0 @@
-run_accession	lecturas_antes	lecturas_despues	pct_retenido	q30_antes	q30_despues	largo_medio_r1	pct_baja_calidad	pct_cortas	pct_baja_complejidad	pct_duplicacion	json
-SRR15966651	103424180	88921944	85.98	93.21	93.65	131	1.51	12.51	0.0	13.02	SRR15966651_fastp.json
