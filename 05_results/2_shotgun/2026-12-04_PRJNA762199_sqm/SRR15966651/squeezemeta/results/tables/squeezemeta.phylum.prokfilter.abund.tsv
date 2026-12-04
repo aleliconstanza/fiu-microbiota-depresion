@@ -1,0 +1,41 @@
+	SRR15966651
+k_Archaea;p_Candidatus Thermoplasmatota	151
+k_Archaea;p_Euryarchaeota	215
+k_Bacteria;p_Acidobacteriota	124
+k_Bacteria;p_Actinomycetota	5891266
+k_Bacteria;p_Bacillota	54413982
+k_Bacteria;p_Bacteroidota	15122846
+k_Bacteria;p_Campylobacterota	466
+k_Bacteria;p_Candidatus Melainabacteria	210
+k_Bacteria;p_Candidatus Saccharibacteria	47
+k_Bacteria;p_Chlamydiota	1484
+k_Bacteria;p_Chloroflexota	392
+k_Bacteria;p_Cyanobacteriota	35
+k_Bacteria;p_Fibrobacterota	106
+k_Bacteria;p_Fusobacteriota	245
+k_Bacteria;p_Lentisphaerota	229
+k_Bacteria;p_Mycoplasmatota	44350
+k_Bacteria;p_Myxococcota	55
+k_Bacteria;p_Planctomycetota	73
+k_Bacteria;p_Pseudomonadota	844754
+k_Bacteria;p_Spirochaetota	578
+k_Bacteria;p_Synergistota	102
+k_Bacteria;p_Thermodesulfobacteriota	263552
+k_Bacteria;p_Thermotogota	54
+k_Bacteria;p_Unclassified Bacteria	837352
+k_Bacteria;p_Verrucomicrobiota	646482
+k_Bacteria;p_bacterium 210702-DFI.5.13 (no phylum in NCBI)	738
+k_Bacteria;p_bacterium ADurb.Bin478 (no phylum in NCBI)	18
+k_Eukaryota;p_Chordata	412
+k_Eukaryota;p_Ciliophora	76
+k_Eukaryota;p_Fornicata	111
+k_Eukaryota;p_Unclassified Eukaryota	98
+k_No CDS;p_No CDS	1140429
+k_Unclassified;p_Unclassified	3303821
+k_Unmapped;p_Unmapped	5594266
+k_Viruses;p_Bacteriophage sp. (no phylum in NCBI)	10493
+k_Viruses;p_Firmicutes phage HS11 (no phylum in NCBI)	12
+k_Viruses;p_Hofneiviricota	766
+k_Viruses;p_Phixviricota	911
+k_Viruses;p_Unclassified Viruses	357010
+k_Viruses;p_Uroviricota	443633

@@ -1,3 +1,2 @@
 run_accession	grupo	lote	estado	detalle
-SRR15966647	MDD	1	revisar	lecturas 86,824,812 -> 68,957,890 (79.4 %); Q30 0.930 -> 0.936; GC despues 48.4 %
-SRR15966654	HC	1	revisar	lecturas 70,260,962 -> 54,250,828 (77.2 %); Q30 0.937 -> 0.942; GC despues 45.5 %
+SRR15966651	HC	1	exportado	

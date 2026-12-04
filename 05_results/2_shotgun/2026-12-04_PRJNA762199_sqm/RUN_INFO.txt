@@ -1,12 +1,12 @@
-fecha: 2026-12-04 12:16:11
+fecha: 2026-12-04 12:35:32
 proyecto: PRJNA762199
-repo_commit: f18f47e (con cambios sin commit)
+repo_commit: 13fcf0a (con cambios sin commit)
 pipeline: sqm_pipeline (SqueezeMeta 1.8.0 parchado) en /home/agalaz/microbiota_depresion/sqm/sqm_pipeline
 instalacion_squeezemeta: /home/agalaz/microbiota_depresion/sqm/sqm180
 paquete: sqm_leftraru_v2.tar.gz  md5 8948a7f1bb7e91b1f2772d8fe0cd7140
 configuracion: recursos.conf (copia en esta carpeta)
 equipo: Leftraru (NLHPC)
-muestras: 2 (ver muestras.tsv)
+muestras: 1 (ver muestras.tsv)
 comando_recoleccion: python3 04_scripts/2_shotgun/04_recoger_sqm.py PRJNA762199
 no_incluido: archivos > 5 MB y secuencias (ver OMITIDOS.tsv)
 huellas_md5_scripts_sqm_pipeline:
