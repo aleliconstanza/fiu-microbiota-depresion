@@ -43,9 +43,22 @@ EXCL=(--exclude '00_trimming/reads/' --exclude 'squeezemeta/data/raw_fastq/'
       --exclude '*.fastq' --exclude '*.fastq.gz' --exclude '*.fq' --exclude '*.fq.gz'
       --exclude '*.gfa' --exclude '*.fastg')
 
+# Actualiza la tabla de estado (estado + exportado TRUE/FALSE/FALLO) en Leftraru, la sube a GitHub
+# y la trae a este computador. La tabla se escribe solo en Leftraru (sin conflictos en Git).
+RREPO=$(awk -F'=' '/^[[:space:]]*repo_remoto/{sub(/^[^=]*=[ \t]*/,""); sub(/[ \t]+$/,""); print}' "$INI")
+actualizar_tabla() {
+  [[ -n "$RREPO" ]] || { echo "AVISO: falta 'repo_remoto' en $INI; la tabla no se actualizó"; return 0; }
+  echo "== Actualizando la tabla de estado (Leftraru → GitHub → este computador)"
+  remoto "bash -lc 'cd \"$RREPO\" && git pull -q --ff-only && for p in \$(python3 -c \"import sys; sys.path.insert(0,\\\"04_scripts/00_utils\\\"); from sqm_utils import proyectos; print(\\\" \\\".join(proyectos()))\"); do python3 04_scripts/2_shotgun/03_estado_sqm.py \$p && python3 04_scripts/2_shotgun/04_recoger_sqm.py \$p >/dev/null; done && git add -A 03_data \$([ -d 05_results ] && echo 05_results) && { git diff --cached --quiet || git commit -qm \"2_shotgun: estado tras exportación \$(date +%F)\"; } && git push -q'" \
+    || { echo "AVISO: no se pudo actualizar la tabla en Leftraru (la exportación sí quedó hecha)"; return 0; }
+  if git -C "$REPO" pull -q --ff-only; then
+    for t in "$REPO"/03_data/b_accessions/*/*_runs.tsv; do echo "   tabla local: ${t#$REPO/}"; done
+  else echo "AVISO: git pull falló en este computador (¿cambios locales sin commit?). Revisa: git status"; fi
+}
+
 echo "Buscando muestras terminadas y no exportadas en $ORIG ..."
 mapfile -t RUNS < <(remoto "cd '$SQM_R' && mkdir -p exportados && for d in out/*/; do r=\$(basename \"\$d\"); case \"\$r\" in *_humo) continue;; esac; [ -e \"out/\$r/LISTO\" ] && [ ! -e \"exportados/\$r\" ] && echo \"\$r\"; done; true")
-if [[ ${#RUNS[@]} -eq 0 ]]; then echo "No hay muestras nuevas para exportar."; exit 0; fi
+if [[ ${#RUNS[@]} -eq 0 ]]; then echo "No hay muestras nuevas para exportar."; [[ "${1:-}" == "--dry-run" ]] || actualizar_tabla; exit 0; fi
 echo "Para exportar (${#RUNS[@]}): ${RUNS[*]}"
 mkdir -p "$DEST"
 echo "Espacio libre en destino: $(df -h --output=avail "$DEST" | tail -1 | tr -d ' ')"
@@ -95,4 +108,5 @@ for r in "${RUNS[@]}"; do
 done
 echo
 echo "Exportadas y verificadas: $ok de ${#RUNS[@]}  (fallidas: $fallas)  →  $DEST"
-echo "Siguiente en Leftraru: 03/04 (marcan TRUE/FALLO en la tabla) y 06_limpiar_sqm.py --si"
+actualizar_tabla
+echo "Siguiente en Leftraru: python3 04_scripts/2_shotgun/06_limpiar_sqm.py --si  (libera la cuota)"
