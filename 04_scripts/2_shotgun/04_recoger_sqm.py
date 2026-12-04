@@ -7,12 +7,13 @@ Uso:
     python3 04_scripts/2_shotgun/04_recoger_sqm.py PRJNA762199           # solo muestras no recogidas antes
     python3 04_scripts/2_shotgun/04_recoger_sqm.py PRJNA762199 --todo    # vuelve a copiar todas
 
-Salida: 05_results/2_shotgun/YYYY-MM-DD_<proyecto>_sqm/
+Salida: 05_results/2_shotgun/<proyecto>_sqm_resumen/   (una sola carpeta por proyecto; se va llenando)
     <RUN>/...                     archivos ≤ 5 MB (sin fasta/fastq/bam); el resto se lista en OMITIDOS.tsv
     qc_fastp_resumen.tsv          una fila por muestra desde el json de fastp
     muestras.tsv                  run, grupo, lote, estado
     recursos.conf                 copia de la configuración de sqm_pipeline usada
-    RUN_INFO.txt                  fecha, commit del repo, versión/huella de sqm_pipeline
+    RUN_INFO.txt                  un bloque por cada corrida de este script: fecha, commit, huella de sqm_pipeline
+Las carpetas antiguas YYYY-MM-DD_<proyecto>_sqm se fusionan solas en la carpeta única.
 Los MAGs (.fa) y las lecturas quedan en Leftraru: ver OMITIDOS.tsv para su ubicación.
 """
 import argparse
@@ -25,7 +26,7 @@ from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "00_utils"))
-from fiu_utils import REPO, escribir_tsv  # noqa: E402
+from fiu_utils import REPO, escribir_tsv, leer_tsv  # noqa: E402
 from sqm_utils import TERMINADOS, cargar_tabla, sincronizar, sqm_dir  # noqa: E402
 
 MAX_MB = 5
@@ -55,6 +56,35 @@ def fastp_fila(run, js):
             "json": js.name}
 
 
+def acumular(path, filas_nuevas, columnas, clave=("run_accession",)):
+    """Agrega filas a un TSV existente; una fila nueva reemplaza a la anterior con la misma clave."""
+    viejas = leer_tsv(path) if path.exists() else []
+    k = lambda f: tuple(f.get(c, "") for c in clave)
+    nuevas = {k(f) for f in filas_nuevas}
+    cols = list(dict.fromkeys(columnas + [c for f in viejas for c in f]))
+    escribir_tsv(path, [f for f in viejas if k(f) not in nuevas] + list(filas_nuevas), cols)
+
+
+def migrar_antiguas(base, dest, proyecto):
+    """Fusiona las carpetas antiguas YYYY-MM-DD_<proyecto>_sqm en la carpeta única y las elimina."""
+    for vieja in sorted(base.glob(f"????-??-??_{proyecto}_sqm")):
+        dest.mkdir(parents=True, exist_ok=True)
+        for item in vieja.iterdir():
+            if item.is_dir():
+                if not (dest / item.name).exists():
+                    shutil.move(str(item), dest / item.name)
+            elif item.suffix == ".tsv":
+                acumular(dest / item.name, leer_tsv(item), list(leer_tsv(item)[0].keys()) if leer_tsv(item) else [],
+                         clave=("run_accession", "archivo") if item.name == "OMITIDOS.tsv" else ("run_accession",))
+            elif item.name == "RUN_INFO.txt":
+                with open(dest / "RUN_INFO.txt", "a") as ri:
+                    ri.write(f"=== corrida (de {vieja.name}) ===\n" + item.read_text() + "\n")
+            elif item.name == "recursos.conf" and not (dest / item.name).exists():
+                shutil.copy2(item, dest / item.name)
+        shutil.rmtree(vieja)
+        print(f"  fusionada {vieja.name} → {dest.name}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("proyecto")
@@ -67,13 +97,14 @@ def main():
     terminadas = [f for f in filas if f["estado"] in TERMINADOS and (sqm / "out" / f["run_accession"]).is_dir()]
 
     base = REPO / "05_results" / "2_shotgun"
-    ya = {p.name for d in base.glob(f"*_{a.proyecto}_sqm") for p in d.iterdir() if p.is_dir()} if base.exists() else set()
+    dest = base / f"{a.proyecto}_sqm_resumen"
+    migrar_antiguas(base, dest, a.proyecto)
+    ya = {p.name for p in dest.iterdir() if p.is_dir()} if dest.exists() else set()
     sel = terminadas if a.todo else [f for f in terminadas if f["run_accession"] not in ya]
     if not sel:
         print("No hay muestras terminadas nuevas para recoger.")
         return
 
-    dest = base / f"{datetime.now():%F}_{a.proyecto}_sqm"
     dest.mkdir(parents=True, exist_ok=True)
     omitidos, qc = [], []
     for f in sel:
@@ -104,11 +135,11 @@ def main():
                         pass
         print(f"  {run} ({f['grupo']}, {f['estado']}): {n} archivos")
 
-    escribir_tsv(dest / "muestras.tsv", sel, ["run_accession", "grupo", "lote", "estado", "detalle"])
+    acumular(dest / "muestras.tsv", sel, ["run_accession", "grupo", "lote", "estado", "detalle"])
     if qc:
-        escribir_tsv(dest / "qc_fastp_resumen.tsv", qc, list(qc[0].keys()))
+        acumular(dest / "qc_fastp_resumen.tsv", qc, list(qc[0].keys()))
     if omitidos:
-        escribir_tsv(dest / "OMITIDOS.tsv", omitidos, ["run_accession", "archivo", "MB", "ubicacion_leftraru"])
+        acumular(dest / "OMITIDOS.tsv", omitidos, ["run_accession", "archivo", "MB", "ubicacion_leftraru"], clave=("run_accession", "archivo"))
     if (sqm / "recursos.conf").exists():
         shutil.copy2(sqm / "recursos.conf", dest / "recursos.conf")
 
@@ -119,7 +150,9 @@ def main():
     huellas = "\n".join(f"  {p.name}  {md5(p)}" for p in sorted(sqm.glob("*.sh")) + sorted(sqm.glob("*.py")))
     tars = sorted(sqm.parent.glob("sqm_leftraru*.tar.gz")) + sorted(Path.home().glob("sqm_leftraru*.tar.gz"))
     tar = tars[-1] if tars else Path("/no/existe")
-    (dest / "RUN_INFO.txt").write_text(f"""fecha: {datetime.now():%F %T}
+    with open(dest / "RUN_INFO.txt", "a") as ri:
+        ri.write(f"""=== corrida {datetime.now():%F %T} ===
+fecha: {datetime.now():%F %T}
 proyecto: {a.proyecto}
 repo_commit: {commit}{' (con cambios sin commit)' if sucio else ''}
 pipeline: sqm_pipeline (SqueezeMeta 1.8.0 parchado) en {sqm}
@@ -132,6 +165,7 @@ comando_recoleccion: python3 04_scripts/2_shotgun/04_recoger_sqm.py {a.proyecto}
 no_incluido: archivos > {MAX_MB} MB y secuencias (ver OMITIDOS.tsv)
 huellas_md5_scripts_sqm_pipeline:
 {huellas}
+
 """)
     print(f"\nResultados: {dest.relative_to(REPO)}  ({len(omitidos)} archivos omitidos por tamaño/tipo)")
 
