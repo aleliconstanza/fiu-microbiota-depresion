@@ -56,9 +56,20 @@ actualizar_tabla() {
   else echo "AVISO: git pull falló en este computador (¿cambios locales sin commit?). Revisa: git status"; fi
 }
 
+# Metadata local por proyecto (ENA exacta + columna exportado TRUE/FALSE/vacío), en <salida_pipeline>/<P>/
+FALLIDAS=()
+metadata_local() {
+  local d p
+  for d in "$DEST"/*/; do
+    [[ -d $d ]] || continue; p=$(basename "$d"); [[ $p == sin_dataset ]] && continue
+    python3 "$REPO/04_scripts/2_shotgun/05b_metadata_local.py" "$DEST" "$p" --fallo "${FALLIDAS[@]}" \
+      || echo "AVISO: no se pudo actualizar la metadata local de $p"
+  done
+}
+
 echo "Buscando muestras terminadas y no exportadas en $ORIG ..."
 mapfile -t RUNS < <(remoto "cd '$SQM_R' && mkdir -p exportados && for d in out/*/; do r=\$(basename \"\$d\"); case \"\$r\" in *_humo) continue;; esac; [ -e \"out/\$r/LISTO\" ] && [ ! -e \"exportados/\$r\" ] && echo \"\$r\"; done; true")
-if [[ ${#RUNS[@]} -eq 0 ]]; then echo "No hay muestras nuevas para exportar."; [[ "${1:-}" == "--dry-run" ]] || actualizar_tabla; exit 0; fi
+if [[ ${#RUNS[@]} -eq 0 ]]; then echo "No hay muestras nuevas para exportar."; [[ "${1:-}" == "--dry-run" ]] || { metadata_local; actualizar_tabla; }; exit 0; fi
 echo "Para exportar (${#RUNS[@]}): ${RUNS[*]}"
 mkdir -p "$DEST"
 echo "Espacio libre en destino: $(df -h --output=avail "$DEST" | tail -1 | tr -d ' ')"
@@ -90,14 +101,14 @@ for r in "${RUNS[@]}"; do
   ds=$(dataset_de "$r"); D="$DEST/$ds"; mkdir -p "$D"
   echo "== $r ($ds)"
   if ! rsync -a --partial --info=progress2 "${EXCL[@]}" "$ORIG/out/$r/" "$D/$r/"; then
-    echo "  ERROR: rsync falló para $r; NO se marca como exportada"; marcar_fallo "$r" "rsync falló (conexión o espacio)"
+    echo "  ERROR: rsync falló para $r; NO se marca como exportada"; marcar_fallo "$r" "rsync falló (conexión o espacio)"; FALLIDAS+=("$r")
     fallas=$((fallas+1)); continue
   fi
   # verificación: una segunda pasada por checksum no debe encontrar diferencias
   dif=$(rsync -a --checksum --dry-run --itemize-changes "${EXCL[@]}" "$ORIG/out/$r/" "$D/$r/" | grep -v '^\.d' || true)
   if [[ -n "$dif" ]]; then
     echo "  ERROR: la copia de $r no coincide; NO se marca como exportada:"; echo "$dif" | head
-    marcar_fallo "$r" "verificación por checksum: $(echo "$dif" | wc -l) archivos difieren"
+    marcar_fallo "$r" "verificación por checksum: $(echo "$dif" | wc -l) archivos difieren"; FALLIDAS+=("$r")
     fallas=$((fallas+1)); continue
   fi
   n=$(find "$D/$r" -type f | wc -l); tam=$(du -sh "$D/$r" | cut -f1)
@@ -108,5 +119,6 @@ for r in "${RUNS[@]}"; do
 done
 echo
 echo "Exportadas y verificadas: $ok de ${#RUNS[@]}  (fallidas: $fallas)  →  $DEST"
+metadata_local
 actualizar_tabla
 echo "Siguiente en Leftraru: python3 04_scripts/2_shotgun/06_limpiar_sqm.py --si  (libera la cuota)"
