@@ -31,9 +31,14 @@ libre_gb() {  # cuota libre en GB (mmlsquota en Leftraru; df en otro lado)
   if [[ -x $q ]]; then $q -u "$USER" --block-size 1G gpfs 2>/dev/null | awk 'NR==3{print $5-$4}'
   else df -BG --output=avail . | tail -1 | tr -dc 0-9; fi
 }
-en_espera() {  # descargadas (.done) que el pipeline aún no empezó (sin out/RUN)
-  local n=0 f r
-  for f in reads/*.done; do [[ -e $f ]] || continue; r=$(basename "$f" .done); [[ -d out/$r ]] || n=$((n+1)); done
+en_espera() {  # descargadas con lecturas presentes que el pipeline aún no empezó (sin out/RUN)
+  local n=0 f r     # (las exportadas y limpiadas conservan .done pero ya no tienen lecturas: no cuentan)
+  for f in reads/*.done; do
+    [[ -e $f ]] || continue; r=$(basename "$f" .done)
+    [[ -d out/$r ]] && continue
+    [[ -e reads/${r}_1.fastq.gz ]] || continue
+    n=$((n+1))
+  done
   echo $n
 }
 activa() {  # otro proceso escribiendo esta muestra en los últimos 15 min
@@ -57,7 +62,8 @@ bajar() {  # url_sin_esquema md5 bytes -> 0 ok
 }
 
 [[ -f lista_muestras.txt ]] || { echo "ERROR: no existe $SQM/lista_muestras.txt (corre iniciar.sh primero)"; exit 1; }
-log "inicio: ADELANTE=$ADELANTE MARGEN_GB=$MARGEN_GB CONEX=$CONEX"
+[[ -e PARAR_PREDESCARGA ]] && { rm -f PARAR_PREDESCARGA; log "se quitó un PARAR_PREDESCARGA antiguo"; }
+log "inicio: ADELANTE=$ADELANTE MARGEN_GB=$MARGEN_GB CONEX=$CONEX (en espera ahora: $(en_espera))"
 while :; do
   pendientes=0
   for run in $(grep -v '^#' lista_muestras.txt | awk 'NF{print $1}'); do
@@ -66,6 +72,7 @@ while :; do
     pendientes=$((pendientes+1))
     if activa "$run"; then continue; fi
     while (( $(en_espera) >= ADELANTE )); do [[ -e PARAR_PREDESCARGA ]] && break; sleep 120; done
+    [[ -e PARAR_PREDESCARGA ]] && { log "detenido por archivo PARAR_PREDESCARGA"; exit 0; }
     info=$(curl -s --max-time 60 "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=$run&result=read_run&fields=fastq_ftp,fastq_md5,fastq_bytes&format=tsv" | awk -F'\t' 'NR==2')
     [[ -n "$info" ]] || { log "$run: ENA no responde; se reintenta en la próxima vuelta"; continue; }
     paste <(echo "$info" | cut -f2 | tr ';' '\n') <(echo "$info" | cut -f3 | tr ';' '\n') <(echo "$info" | cut -f4 | tr ';' '\n') \
