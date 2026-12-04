@@ -1,0 +1,123 @@
+Command line: /home/agalaz/sqm180/micromamba_root/envs/SqueezeMeta180/bin/metaspades.py	-1	/home/agalaz/sqm_pipeline/out/SRR15966645/00_trimming/reads/SRR15966645_1.fastq.gz	-2	/home/agalaz/sqm_pipeline/out/SRR15966645/00_trimming/reads/SRR15966645_2.fastq.gz	-o	/home/agalaz/sqm_pipeline/out/SRR15966645/01_assembly/spades	-k	21,33,55,77	-t	16	-m	57	
+
+System information:
+  SPAdes version: 4.2.0
+  Python version: 3.12.11
+  OS: Linux-6.12.0-211.16.1.el10_2.0.1.x86_64-x86_64-with-glibc2.39
+
+Output dir: /home/agalaz/sqm_pipeline/out/SRR15966645/01_assembly/spades
+Mode: read error correction and assembling
+Debug mode is turned OFF
+
+Dataset parameters:
+  Metagenomic mode
+  Reads:
+    Library number: 1, library type: paired-end
+      orientation: fr
+      left reads: ['/home/agalaz/sqm_pipeline/out/SRR15966645/00_trimming/reads/SRR15966645_1.fastq.gz']
+      right reads: ['/home/agalaz/sqm_pipeline/out/SRR15966645/00_trimming/reads/SRR15966645_2.fastq.gz']
+      interlaced reads: not specified
+      single reads: not specified
+      merged reads: not specified
+Read error correction parameters:
+  Iterations: 1
+  PHRED offset will be auto-detected
+  Corrected reads will be compressed
+Assembly parameters:
+  k: [21, 33, 55, 77]
+  Repeat resolution is enabled
+  Mismatch careful mode is turned OFF
+  MismatchCorrector will be SKIPPED
+  Coverage cutoff is turned OFF
+  Assembly graph output will use GFA v1.2 format
+Other parameters:
+  Dir for temp files: /home/agalaz/sqm_pipeline/out/SRR15966645/01_assembly/spades/tmp
+  Threads: 16
+  Memory limit (in Gb): 57
+
+
+======= SPAdes pipeline started. Log can be found here: /home/agalaz/sqm_pipeline/out/SRR15966645/01_assembly/spades/spades.log
+
+/home/agalaz/sqm_pipeline/out/SRR15966645/00_trimming/reads/SRR15966645_1.fastq.gz: max reads length: 135
+/home/agalaz/sqm_pipeline/out/SRR15966645/00_trimming/reads/SRR15966645_2.fastq.gz: max reads length: 135
+
+Reads length: 135
+
+
+===== Before start started. 
+
+
+===== Read error correction started. 
+
+
+===== Read error correction started. 
+
+
+== Running: /home/agalaz/microbiota_depresion/sqm/sqm180/micromamba_root/envs/SqueezeMeta180/bin/spades-hammer /home/agalaz/sqm_pipeline/out/SRR15966645/01_assembly/spades/corrected/configs/config.info
+
+  0:00:00.000     1M / 47M   INFO    General                 (main.cpp                  :  76)   Starting BayesHammer, built from N/A, git revision N/A
+  0:00:00.004     1M / 47M   INFO    General                 (main.cpp                  :  77)   Loading config from "/home/agalaz/sqm_pipeline/out/SRR15966645/01_assembly/spades/corrected/configs/config.info"
+  0:00:00.008     1M / 47M   INFO    General                 (main.cpp                  :  79)   Maximum # of threads to use (adjusted due to OMP capabilities): 16
+  0:00:00.009     1M / 47M   INFO    General                 (memory_limit.cpp          :  55)   Memory limit set to 57 Gb
+  0:00:00.009     1M / 47M   INFO    General                 (main.cpp                  :  87)   Trying to determine PHRED offset
+  0:00:00.018     1M / 47M   INFO    General                 (main.cpp                  :  93)   Determined value is 33
+  0:00:00.019     1M / 47M   INFO    General                 (hammer_tools.cpp          :  40)   Hamming graph threshold tau=1, k=21, subkmer positions = [ 0 10 ]
+  0:00:00.019     1M / 47M   INFO    General                 (main.cpp                  : 114)   Size of aux. kmer data 24 bytes
+     === ITERATION 0 begins ===
+  0:00:00.019     1M / 47M   INFO   K-mer Counting           (kmer_data.cpp             : 284)   Estimating k-mer count
+  0:00:00.061   257M / 273M  INFO   K-mer Counting           (kmer_data.cpp             : 289)   Processing "/home/agalaz/sqm_pipeline/out/SRR15966645/00_trimming/reads/SRR15966645_1.fastq.gz"
+  0:02:22.965   257M / 289M  INFO   K-mer Counting           (kmer_data.cpp             : 298)   Processed 48555195 reads
+  0:02:22.968   257M / 289M  INFO   K-mer Counting           (kmer_data.cpp             : 289)   Processing "/home/agalaz/sqm_pipeline/out/SRR15966645/00_trimming/reads/SRR15966645_2.fastq.gz"
+  0:04:38.746   257M / 293M  INFO   K-mer Counting           (kmer_data.cpp             : 298)   Processed 97110390 reads
+  0:04:38.746   257M / 293M  INFO   K-mer Counting           (kmer_data.cpp             : 303)   Total 97110390 reads processed
+  0:04:39.024   257M / 293M  INFO   K-mer Counting           (kmer_data.cpp             : 306)   Estimated 1754135667 distinct kmers
+  0:04:39.025     1M / 293M  INFO   K-mer Counting           (kmer_data.cpp             : 310)   Filtering singleton k-mers
+  0:04:39.677  5193M / 5253M INFO   K-mer Counting           (kmer_data.cpp             : 316)   Processing "/home/agalaz/sqm_pipeline/out/SRR15966645/00_trimming/reads/SRR15966645_1.fastq.gz"
+  0:26:45.512  5193M / 5267M INFO   K-mer Counting           (kmer_data.cpp             : 325)   Processed 48555195 reads
+  0:26:45.513  5193M / 5267M INFO   K-mer Counting           (kmer_data.cpp             : 316)   Processing "/home/agalaz/sqm_pipeline/out/SRR15966645/00_trimming/reads/SRR15966645_2.fastq.gz"
+  0:47:57.708  5193M / 5269M INFO   K-mer Counting           (kmer_data.cpp             : 325)   Processed 97110390 reads
+  0:47:57.708  5193M / 5269M INFO   K-mer Counting           (kmer_data.cpp             : 330)   Total 97110390 reads processed
+  0:47:57.735  5193M / 5269M INFO    General                 (kmer_index_builder.hpp    : 308)   Splitting kmer instances into 16 files using 16 threads. This might take a while.
+  0:47:57.743  5193M / 5269M INFO    General                 (file_limit.hpp            :  43)   Open file limit set to 131072
+  0:47:57.743  5193M / 5269M INFO    General                 (kmer_splitter.hpp         :  96)   Memory available for splitting buffers: 1.08185 Gb
+  0:47:57.743  5193M / 5269M INFO    General                 (kmer_splitter.hpp         : 104)   Using cell size of 4194304
+  0:47:57.797    15G / 15G   INFO   K-mer Splitting          (kmer_data.cpp             :  98)   Processing "/home/agalaz/sqm_pipeline/out/SRR15966645/00_trimming/reads/SRR15966645_1.fastq.gz"
+  0:48:12.721    15G / 19G   INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 3990181 reads
+  0:48:28.067    15G / 19G   INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 8099570 reads
+  0:48:44.035    15G / 19G   INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 12171735 reads
+  0:49:00.548    15G / 19G   INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 16231261 reads
+  0:49:16.102    15G / 20G   INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 20246010 reads
+  0:49:32.683    15G / 20G   INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 24330285 reads
+  0:49:48.488    15G / 20G   INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 28495292 reads
+  0:50:04.219    15G / 20G   INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 32431835 reads
+  0:50:19.967    15G / 20G   INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 36426122 reads
+  0:50:36.175    15G / 20G   INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 40644579 reads
+  0:50:52.623    15G / 20G   INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 44680553 reads
+  0:51:07.933    15G / 20G   INFO   K-mer Splitting          (kmer_data.cpp             :  98)   Processing "/home/agalaz/sqm_pipeline/out/SRR15966645/00_trimming/reads/SRR15966645_2.fastq.gz"
+  0:52:37.874    15G / 20G   INFO   K-mer Splitting          (kmer_data.cpp             : 108)   Processed 70040798 reads
+  0:53:28.422    15G / 20G   ERROR   General                 (kmer_splitter.hpp         : 153)   I/O error! Incomplete write! Reason: Disk quota exceeded. Error code: 122
+=== Stack Trace ===
+/home/agalaz/microbiota_depresion/sqm/sqm180/micromamba_root/envs/SqueezeMeta180/bin/spades-hammer(+0x1e009) [0x55d85e404009]
+/home/agalaz/microbiota_depresion/sqm/sqm180/micromamba_root/envs/SqueezeMeta180/bin/spades-hammer(+0x6673a) [0x55d85e44c73a]
+/home/agalaz/microbiota_depresion/sqm/sqm180/micromamba_root/envs/SqueezeMeta180/bin/../lib/libgomp.so.1(+0xab0b6) [0x1509e100f0b6]
+/home/agalaz/microbiota_depresion/sqm/sqm180/micromamba_root/envs/SqueezeMeta180/bin/../lib/libgomp.so.1(__kmp_invoke_microtask+0x99) [0x1509e102d679]
+/home/agalaz/microbiota_depresion/sqm/sqm180/micromamba_root/envs/SqueezeMeta180/bin/../lib/libgomp.so.1(+0x41214) [0x1509e0fa5214]
+/home/agalaz/microbiota_depresion/sqm/sqm180/micromamba_root/envs/SqueezeMeta180/bin/../lib/libgomp.so.1(+0x43fa0) [0x1509e0fa7fa0]
+/home/agalaz/microbiota_depresion/sqm/sqm180/micromamba_root/envs/SqueezeMeta180/bin/../lib/libgomp.so.1(+0xa6ea2) [0x1509e100aea2]
+/lib64/libc.so.6(+0x958ff) [0x1509e0ab18ff]
+/lib64/libc.so.6(+0x10663c) [0x1509e0b2263c]
+
+
+== Error ==  system call for: "['/home/agalaz/microbiota_depresion/sqm/sqm180/micromamba_root/envs/SqueezeMeta180/bin/spades-hammer', '/home/agalaz/sqm_pipeline/out/SRR15966645/01_assembly/spades/corrected/configs/config.info']" finished abnormally, OS return value: 122
+None
+
+In case you have troubles running SPAdes, you can report an issue on our GitHub repository github.com/ablab/spades
+Please provide us with params.txt and spades.log files from the output directory.
+
+SPAdes log can be found here: /home/agalaz/sqm_pipeline/out/SRR15966645/01_assembly/spades/spades.log
+
+Thank you for using metaSPAdes! If you use it in your research, please cite:
+
+  Nurk, S., Meleshko, D., Korobeynikov, A. and Pevzner, P.A., 2017. metaSPAdes: a new versatile metagenomic assembler. Genome research, 27(5), pp.824-834.
+  doi.org/10.1101/gr.213959.116
+

@@ -1,0 +1,47 @@
+	SRR15966642
+k_Archaea;p_Candidatus Thermoplasmatota	11828
+k_Archaea;p_Euryarchaeota	2084878
+k_Archaea;p_Unclassified Archaea	18
+k_Bacteria;p_Acidobacteriota	79
+k_Bacteria;p_Actinomycetota	4431961
+k_Bacteria;p_Armatimonadota	15
+k_Bacteria;p_Atribacterota	18
+k_Bacteria;p_Bacillota	31926621
+k_Bacteria;p_Bacteroidota	10851875
+k_Bacteria;p_Campylobacterota	394
+k_Bacteria;p_Candidatus Calescamantes	102
+k_Bacteria;p_Candidatus Cloacimonadota	42
+k_Bacteria;p_Candidatus Melainabacteria	472
+k_Bacteria;p_Candidatus Omnitrophota	105
+k_Bacteria;p_Candidatus Saccharibacteria	34
+k_Bacteria;p_Candidatus Ventrenecus (no phylum in NCBI)	64
+k_Bacteria;p_Chlamydiota	172
+k_Bacteria;p_Chloroflexota	428
+k_Bacteria;p_Deinococcota	60
+k_Bacteria;p_Deltaproteobacteria (no phylum in NCBI)	59
+k_Bacteria;p_Elusimicrobiota	22
+k_Bacteria;p_Gemmatimonadota	55
+k_Bacteria;p_Ignavibacteriota	40
+k_Bacteria;p_Kiritimatiellota	140
+k_Bacteria;p_Lentisphaerota	254433
+k_Bacteria;p_Mycoplasmatota	658
+k_Bacteria;p_Planctomycetota	203
+k_Bacteria;p_Pseudomonadota	7035
+k_Bacteria;p_Spirochaetota	254
+k_Bacteria;p_Synergistota	215
+k_Bacteria;p_Thermodesulfobacteriota	297335
+k_Bacteria;p_Unclassified Bacteria	502161
+k_Bacteria;p_Verrucomicrobiota	5121647
+k_Bacteria;p_bacterium 210702-DFI.5.13 (no phylum in NCBI)	34
+k_Bacteria;p_bacterium 210820-DFI.6.38 (no phylum in NCBI)	50
+k_Eukaryota;p_Chordata	24
+k_Eukaryota;p_Fornicata	82
+k_Eukaryota;p_Nematoda	29
+k_No CDS;p_No CDS	1604192
+k_Unclassified;p_Unclassified	1073998
+k_Unmapped;p_Unmapped	5288416
+k_Viruses;p_Bacteriophage sp. (no phylum in NCBI)	372504
+k_Viruses;p_Hofneiviricota	99
+k_Viruses;p_Phixviricota	535
+k_Viruses;p_Unclassified Viruses	289975
+k_Viruses;p_Uroviricota	511057

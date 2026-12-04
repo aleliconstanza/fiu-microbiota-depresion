@@ -1,0 +1,20 @@
+2026-12-04_06:19:39 A:INICIO
+2026-12-04_06:19:39 A:fastp_inicio
+2026-12-04_06:25:04 A:fastp_fin
+2026-12-04_06:25:04 A:FRONT=15
+lecturas 93,636,924 -> 80,684,948 (86.2 %); Q30 0.930 -> 0.935; GC despues 48.3 %
+desvio maximo de composicion de bases (desde la pos. 1 de la lectura recortada, FRONT=15): 0.8 puntos (limite 3.0)
+adaptadores residuales (5 adaptadores, 600,000 lecturas): 0.000 % (limite 0.05 %)
+VEREDICTO: OK
+2026-12-04_06:25:06 A:QC_AUTO: OK
+2026-12-04_06:25:06 A:spades_inicio
+2026-12-04_07:29:50 A:INICIO
+2026-12-04_07:29:50 A:fastp_inicio
+2026-12-04_07:35:17 A:fastp_fin
+2026-12-04_07:35:17 A:FRONT=15
+lecturas 93,636,924 -> 80,684,948 (86.2 %); Q30 0.930 -> 0.935; GC despues 48.3 %
+desvio maximo de composicion de bases (desde la pos. 1 de la lectura recortada, FRONT=15): 0.8 puntos (limite 3.0)
+adaptadores residuales (5 adaptadores, 600,000 lecturas): 0.000 % (limite 0.05 %)
+VEREDICTO: OK
+2026-12-04_07:35:19 A:QC_AUTO: OK
+2026-12-04_07:35:19 A:spades_inicio

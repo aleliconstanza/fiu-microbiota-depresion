@@ -1,0 +1,38 @@
+	SRR15966643
+k_Archaea;p_Candidatus Thermoplasmatota	32
+k_Archaea;p_Euryarchaeota	172
+k_Archaea;p_Unclassified Archaea	88
+k_Bacteria;p_Actinomycetota	1797104
+k_Bacteria;p_Bacillota	22608870
+k_Bacteria;p_Bacteroidota	22582173
+k_Bacteria;p_Balneolota	16
+k_Bacteria;p_Campylobacterota	556
+k_Bacteria;p_Candidatus Adamsella (no phylum in NCBI)	43
+k_Bacteria;p_Candidatus Avigastranaerophilus (no phylum in NCBI)	34
+k_Bacteria;p_Candidatus Galligastranaerophilus (no phylum in NCBI)	74
+k_Bacteria;p_Candidatus Hydrogenedentota	14
+k_Bacteria;p_Candidatus Melainabacteria	724
+k_Bacteria;p_Candidatus Parcubacteria	32
+k_Bacteria;p_Cyanobacteriota	109
+k_Bacteria;p_Deltaproteobacteria (no phylum in NCBI)	80
+k_Bacteria;p_Fusobacteriota	24
+k_Bacteria;p_Mycoplasmatota	407
+k_Bacteria;p_Planctomycetota	78
+k_Bacteria;p_Pseudomonadota	1058963
+k_Bacteria;p_Spirochaetota	98
+k_Bacteria;p_Synergistota	25
+k_Bacteria;p_Thermodesulfobacteriota	320810
+k_Bacteria;p_Unclassified Bacteria	235279
+k_Bacteria;p_Verrucomicrobiota	1542884
+k_Eukaryota;p_Ascomycota	34
+k_Eukaryota;p_Chordata	63
+k_No CDS;p_No CDS	1112222
+k_Unclassified;p_Unclassified	773737
+k_Unmapped;p_Unmapped	4010600
+k_Viruses;p_Bacteriophage sp. (no phylum in NCBI)	471914
+k_Viruses;p_Clostridium phage Amboise (no phylum in NCBI)	47
+k_Viruses;p_Clostridium phage phiCs5676-1 (no phylum in NCBI)	1100
+k_Viruses;p_Hofneiviricota	1673
+k_Viruses;p_Phixviricota	5146
+k_Viruses;p_Unclassified Viruses	54939
+k_Viruses;p_Uroviricota	90608
