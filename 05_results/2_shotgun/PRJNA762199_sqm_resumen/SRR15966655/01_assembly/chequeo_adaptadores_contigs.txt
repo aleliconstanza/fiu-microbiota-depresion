@@ -1,0 +1,3 @@
+contigs: 130,119; con algun adaptador (20 pb, ambas orientaciones): 102 = 0.078 %
+top: [('27F', 44), ('27F_rc', 43), ('V2f_rc', 17), ('V2f', 14), ('NGB00755.1_TruSeq_DNA_HT_and_RNA_HT_i7_D701_rc_rc', 6)]
+VEREDICTO: OK (< 0,1 %)

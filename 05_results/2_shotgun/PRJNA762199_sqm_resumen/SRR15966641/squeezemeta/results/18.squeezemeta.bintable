@@ -1,0 +1,51 @@
+# Created by /home/agalaz/microbiota_depresion/sqm/sqm180/micromamba_root/envs/SqueezeMeta180/SqueezeMeta/scripts/18.getbins.pl, Fri Dec  4 20:41:38 2026
+Bin ID	Method	Tax	Tax 16S	Length	GC perc	Num contigs	Disparity	Completeness	Contamination	Strain het	Coverage SRR15966641	TPM SRR15966641
+squeezemeta.metawrap.4	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Ruminococcus;		2168224	40.51	19	0.000	99.99	0.95		270.055	147209.915
+squeezemeta.metawrap.17	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Clostridiaceae;g_Hungatella;		6603089	48.12	113	0.000	99.99	8.3		29.591	16156.804
+squeezemeta.metawrap.41	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Ruminococcus;s_Ruminococcus sp.;		2600255	39.61	69	0.048	99.97	1.81		41.658	22715.383
+squeezemeta.metawrap.1	metaWRAP	k_Bacteria;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Barnesiellaceae;g_Barnesiella;		3151868	43.27	29	0.000	99.97	0.03		28.197	15385.933
+squeezemeta.metawrap.30	metaWRAP	k_Bacteria;p_Bacillota;		4147645	43.95	90	0.000	99.96	1.68		24.473	13369.154
+squeezemeta.metawrap.15	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;		1952775	53.53	14	0.000	99.84	0.08		31.097	16980.138
+squeezemeta.metawrap.6	metaWRAP	k_Bacteria;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Rikenellaceae;g_Alistipes;		2358508	54.61	58	0.000	99.78	0.55		58.621	31961.421
+squeezemeta.metawrap.42	metaWRAP	k_Archaea;p_Euryarchaeota;c_Methanobacteria;o_Methanobacteriales;f_Methanobacteriaceae;g_Methanobrevibacter;s_Methanobrevibacter smithii;		1905395	30.36	25	0.000	99.39	0.3		81.695	44489.581
+squeezemeta.metawrap.33	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;		2425703	56.26	248	0.000	99.17	0.07		33.353	18186.643
+squeezemeta.metawrap.29	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;		2931881	58.85	188	0.000	98.58	0.78		33.696	18364.311
+squeezemeta.metawrap.28	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae	2193248	51.34	25	0.000	98.16	0.47		34.633	18889.273
+squeezemeta.metawrap.12	metaWRAP	k_Bacteria;p_Bacillota;c_Negativicutes;o_Acidaminococcales;f_Acidaminococcaceae;g_Phascolarctobacterium;		2267577	43.72	92	0.013	98.14	2.13		15.469	8445.444
+squeezemeta.metawrap.22	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;		2388463	58.47	65	0.000	98.01	0.06		25.590	13969.693
+squeezemeta.metawrap.11	metaWRAP	k_Bacteria;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Tannerellaceae;g_Parabacteroides;		3349845	45.90	279	0.044	97.76	1.45		13.705	7484.903
+squeezemeta.metawrap.14	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;		6812228	46.93	93	0.000	97.59	7.02		34.571	18870.839
+squeezemeta.metawrap.35	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;	superkingdom:Bacteria	2138738	49.34	41	0.000	97.27	0.52		91.173	49707.431
+squeezemeta.metawrap.45	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;		2669149	41.72	119	0.101	97.26	0.47		110.926	60487.661
+squeezemeta.metawrap.10	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;		1922763	53.12	51	0.000	95.87	0.19		23.425	12772.798
+squeezemeta.metawrap.20	metaWRAP	k_Bacteria;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Bacteroidaceae;		4242726	42.31	159	0.000	95.1	0.27		71.945	39271.032
+squeezemeta.metawrap.40	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;		2175897	59.34	324	0.000	94.78	0.55		68.754	37467.995
+squeezemeta.metawrap.21	metaWRAP	k_Bacteria;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales;f_Turicibacteraceae;g_Turicibacter;s_Turicibacter sanguinis;		2775665	34.25	226	0.000	94.18	0.4		15.253	8314.899
+squeezemeta.metawrap.36	metaWRAP	k_Bacteria;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Bacteroidaceae;g_Bacteroides;s_Bacteroides fragilis;		4479988	43.40	65	0.000	94.15	0.31		144.033	78619.194
+squeezemeta.metawrap.16	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;		1878496	61.09	50	0.000	93.83	0.05		42.164	23035.059
+squeezemeta.metawrap.37	metaWRAP	k_Bacteria;p_Bacillota;		2180713	61.43	128	0.008	93.37	0.01		20.370	11121.198
+squeezemeta.metawrap.24	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;		1648229	54.03	299	0.013	93.27	0.83		12.704	6946.107
+squeezemeta.metawrap.25	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;		2527285	37.59	141	0.014	91.81	3.24		15.821	8648.184
+squeezemeta.metawrap.31	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Agathobacter;		2405156	42.35	428	0.000	90.66	1.11		29.290	16008.280
+squeezemeta.metawrap.13	metaWRAP	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Enterobacterales;f_Enterobacteriaceae;g_Escherichia;s_Escherichia coli;		4165755	51.28	263	0.000	90.51	0.1		81.298	44336.145
+squeezemeta.metawrap.46	metaWRAP	k_Bacteria;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Bacteroidaceae;g_Bacteroides;		4532597	41.97	78	0.065	90.12	0.14		33.393	18232.473
+squeezemeta.metawrap.49	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;		5752191	48.23	140	0.000	86.44	6.47		18.582	10144.109
+squeezemeta.metawrap.9	metaWRAP	k_Bacteria;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Bacteroidaceae;g_Bacteroides;		3354879	47.33	207	0.000	83.46	0.84		16.201	8854.015
+squeezemeta.metawrap.39	metaWRAP	k_Bacteria;p_Actinomycetota;c_Actinomycetes;o_Bifidobacteriales;f_Bifidobacteriaceae;g_Bifidobacterium;		1918905	59.91	136	0.000	82.38	4.7		24.570	13389.373
+squeezemeta.metawrap.26	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Faecalibacterium;		1974762	58.26	56	0.000	81.39	0.08		32.785	17889.127
+squeezemeta.metawrap.34	metaWRAP	k_Bacteria;p_Actinomycetota;c_Actinomycetes;o_Bifidobacteriales;f_Bifidobacteriaceae;g_Bifidobacterium;s_Bifidobacterium longum;		1567378	60.54	143	0.000	79.19	0.02		37.321	20351.219
+squeezemeta.metawrap.5	metaWRAP	k_Bacteria;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Odoribacteraceae;g_Odoribacter;		2954123	43.59	630	0.057	78.48	0.9		11.834	6456.684
+squeezemeta.metawrap.2	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Faecalibacterium;		1698107	60.73	477	0.002	78.03	7.63		31.748	17333.017
+squeezemeta.metawrap.38	metaWRAP	k_Bacteria;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Rikenellaceae;g_Alistipes;		2067899	57.66	724	0.003	75.1	3.41		9.031	4930.985
+squeezemeta.metawrap.44	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;		1495348	53.15	687	0.011	72.92	3.51		7.899	4307.077
+squeezemeta.metawrap.19	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Clostridiaceae;g_Clostridium;		2734106	28.11	145	0.202	70.94	3.87		33.656	18334.610
+squeezemeta.metawrap.7	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Anaerobutyricum;		2144809	38.55	398	0.072	68.75	4.38		11.893	6490.348
+squeezemeta.metawrap.27	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;		1372674	63.57	172	0.000	65.49	0.16		15.294	8364.793
+squeezemeta.metawrap.8	metaWRAP	k_Bacteria;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Odoribacteraceae;g_Butyricimonas;		2248886	43.62	1463	0.045	59.38	2.28		8.950	4881.049
+squeezemeta.metawrap.23	metaWRAP	k_Bacteria;p_Thermodesulfobacteriota;c_Desulfovibrionia;o_Desulfovibrionales;f_Desulfovibrionaceae;g_Desulfovibrio;		1932446	58.34	1053	0.007	57.76	1.87		7.068	3849.896
+squeezemeta.metawrap.48	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;		1428609	45.57	756	0.003	56.82	1.2		7.531	4116.953
+squeezemeta.metawrap.32	metaWRAP	k_Bacteria;p_Bacillota;	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales	1129530	47.52	652	0.002	50.85	0.23		7.182	3917.284
+squeezemeta.metawrap.18	metaWRAP	k_Bacteria;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Rikenellaceae;g_Alistipes;		1296643	51.50	284	0.000	50.07	1.96		9.152	4996.117
+squeezemeta.metawrap.3	metaWRAP	k_Bacteria;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Tannerellaceae;g_Parabacteroides;		2081055	46.62	1167	0.047	47.33	0.04		7.108	3883.554
+squeezemeta.metawrap.43	metaWRAP	k_Bacteria;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales;f_Erysipelotrichaceae;		1034866	44.66	587	0.003	45.41	1.05		6.827	3726.149
+squeezemeta.metawrap.50	metaWRAP	k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales;		1217036	61.53	269	0.000	45.16	0.84		11.611	6335.749

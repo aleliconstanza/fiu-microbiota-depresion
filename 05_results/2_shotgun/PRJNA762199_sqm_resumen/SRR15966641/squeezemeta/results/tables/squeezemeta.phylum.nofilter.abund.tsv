@@ -1,0 +1,42 @@
+	SRR15966641
+k_Archaea;p_Euryarchaeota	1171324
+k_Archaea;p_Nitrososphaerota	108
+k_Bacteria;p_Actinomycetota	1813181
+k_Bacteria;p_Bacillota	34471191
+k_Bacteria;p_Bacteroidota	15978364
+k_Bacteria;p_Campylobacterota	67
+k_Bacteria;p_Candidatus Hydrogenedentota	36
+k_Bacteria;p_Candidatus Melainabacteria	684
+k_Bacteria;p_Candidatus Paceibacterota	114
+k_Bacteria;p_Candidatus Riflebacteria	19
+k_Bacteria;p_Candidatus Saccharibacteria	38
+k_Bacteria;p_Candidatus Scatousia (no phylum in NCBI)	115
+k_Bacteria;p_Candidatus Spyradomonas (no phylum in NCBI)	19777
+k_Bacteria;p_Chloroflexota	542
+k_Bacteria;p_Cyanobacteriota	57
+k_Bacteria;p_Deltaproteobacteria (no phylum in NCBI)	300
+k_Bacteria;p_Elusimicrobiota	62
+k_Bacteria;p_Fibrobacterota	25
+k_Bacteria;p_Fusobacteriota	1108
+k_Bacteria;p_Kiritimatiellota	48
+k_Bacteria;p_Lentisphaerota	6187
+k_Bacteria;p_Mycoplasmatota	1996
+k_Bacteria;p_Planctomycetota	242
+k_Bacteria;p_Pseudomonadota	3180938
+k_Bacteria;p_Spirochaetota	191
+k_Bacteria;p_Synergistota	837
+k_Bacteria;p_Thermodesulfobacteriota	163222
+k_Bacteria;p_Unclassified Bacteria	452385
+k_Bacteria;p_Verrucomicrobiota	47
+k_Bacteria;p_bacterium 210702-DFI.5.13 (no phylum in NCBI)	52
+k_Bacteria;p_bacterium TM462 (no phylum in NCBI)	12
+k_Eukaryota;p_Chordata	165
+k_Eukaryota;p_Mucoromycota	28
+k_No CDS;p_No CDS	1320966
+k_Unclassified;p_Unclassified	1043290
+k_Unmapped;p_Unmapped	5801441
+k_Viruses;p_Bacteriophage sp. (no phylum in NCBI)	35659
+k_Viruses;p_Hofneiviricota	719
+k_Viruses;p_Phixviricota	271
+k_Viruses;p_Unclassified Viruses	39064
+k_Viruses;p_Uroviricota	140080
