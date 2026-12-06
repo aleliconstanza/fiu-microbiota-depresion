@@ -1,0 +1,52 @@
+	SRR15966660
+k_Archaea;p_Candidatus Thermoplasmatota;c_Thermoplasmata	12
+k_Archaea;p_Euryarchaeota;c_Methanobacteria	48
+k_Archaea;p_Euryarchaeota;c_Methanomicrobia	21
+k_Bacteria;p_Acidobacteriota;c_Terriglobia	14
+k_Bacteria;p_Acidobacteriota;c_Vicinamibacteria	13
+k_Bacteria;p_Actinomycetota;c_Actinomycetes	119363
+k_Bacteria;p_Actinomycetota;c_Coriobacteriia	2330302
+k_Bacteria;p_Actinomycetota;c_Unclassified Actinomycetota	3674
+k_Bacteria;p_Armatimonadota;c_Unclassified Armatimonadota	34
+k_Bacteria;p_Bacillota;c_Bacilli	8149
+k_Bacteria;p_Bacillota;c_Bacillota bacterium (no class in NCBI)	6192
+k_Bacteria;p_Bacillota;c_Clostridia	33721791
+k_Bacteria;p_Bacillota;c_Erysipelotrichia	990399
+k_Bacteria;p_Bacillota;c_Firmicutes bacterium (no class in NCBI)	4367
+k_Bacteria;p_Bacillota;c_Negativicutes	5738561
+k_Bacteria;p_Bacillota;c_Tissierellia	212
+k_Bacteria;p_Bacillota;c_Unclassified Bacillota	2077494
+k_Bacteria;p_Bacteroidota;c_Bacteroidia	14750499
+k_Bacteria;p_Bacteroidota;c_Flavobacteriia	55
+k_Bacteria;p_Bacteroidota;c_Unclassified Bacteroidota	1877
+k_Bacteria;p_Campylobacterota;c_Epsilonproteobacteria	7309
+k_Bacteria;p_Campylobacterota;c_Unclassified Campylobacterota	33
+k_Bacteria;p_Candidatus Melainabacteria;c_Candidatus Melainabacteria bacterium (no class in NCBI)	15
+k_Bacteria;p_Cyanobacteriota;c_Cyanophyceae	38
+k_Bacteria;p_Elusimicrobiota;c_Elusimicrobiota bacterium (no class in NCBI)	17
+k_Bacteria;p_Kiritimatiellota;c_Kiritimatiellia	13
+k_Bacteria;p_Lentisphaerota;c_Lentisphaeria	39
+k_Bacteria;p_Pseudomonadota;c_Alphaproteobacteria	1068
+k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria	150560
+k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria	358962
+k_Bacteria;p_Pseudomonadota;c_Unclassified Pseudomonadota	12508
+k_Bacteria;p_Spirochaetota;c_Spirochaetia	131
+k_Bacteria;p_Synergistota;c_Synergistia	9
+k_Bacteria;p_Thermodesulfobacteriota;c_Desulfovibrionia	703039
+k_Bacteria;p_Unclassified Bacteria;c_Unclassified Bacteria	524116
+k_Bacteria;p_Verrucomicrobiota;c_Verrucomicrobiota bacterium (no class in NCBI)	128
+k_Bacteria;p_bacterium 1XD21-13 (no phylum in NCBI);c_bacterium 1XD21-13 (no class in NCBI)	81
+k_Bacteria;p_bacterium 210820-DFI.6.38 (no phylum in NCBI);c_bacterium 210820-DFI.6.38 (no class in NCBI)	26
+k_Bacteria;p_bacterium 210917-DFI.7.65 (no phylum in NCBI);c_bacterium 210917-DFI.7.65 (no class in NCBI)	293
+k_Bacteria;p_bacterium TM223 (no phylum in NCBI);c_bacterium TM223 (no class in NCBI)	17
+k_Eukaryota;p_Arthropoda;c_Insecta	2418
+k_No CDS;p_No CDS;c_No CDS	1609308
+k_Unclassified;p_Unclassified;c_Unclassified	1014591
+k_Unmapped;p_Unmapped;c_Unmapped	2928740
+k_Viruses;p_Bacteriophage sp. (no phylum in NCBI);c_Bacteriophage sp. (no class in NCBI)	2690
+k_Viruses;p_Hofneiviricota;c_Faserviricetes	566
+k_Viruses;p_Phixviricota;c_Malgrandaviricetes	1578
+k_Viruses;p_Unclassified Viruses;c_Unclassified Viruses	37168
+k_Viruses;p_Uroviricota;c_Caudoviricetes	45505
+k_Viruses;p_virus sp. ctoYX9 (no phylum in NCBI);c_virus sp. ctoYX9 (no class in NCBI)	12
+k_Viruses;p_virus sp. ctyg714 (no phylum in NCBI);c_virus sp. ctyg714 (no class in NCBI)	441

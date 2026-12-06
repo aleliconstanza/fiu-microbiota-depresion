@@ -1,0 +1,495 @@
+Rank	Taxon	Accumulated contig size	SRR15966659 reads	SRR15966659 bases
+k	k_Bacteria	175506996	60296721	7972382780
+n	k_Bacteria;n_Terrabacteria group	151529958	54045369	7146558054
+p	k_Bacteria;n_Terrabacteria group;p_Bacillota	135838623	37988238	5020641263
+c	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia	121745141	35741487	4723620671
+o	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales	43508839	13423314	1774121294
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae	43450932	13411902	1772614836
+o	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales	36941903	7451880	984958487
+n	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group	22385074	5968203	788408115
+n	k_Bacteria;n_FCB group	22385074	5968203	788408115
+p	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota	22385074	5968203	788408115
+c	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia	22371151	5957198	786953904
+o	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales	22363053	5956721	786890730
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae	22244876	5745707	759460026
+p	k_Bacteria;n_Terrabacteria group;p_Actinomycetota	15689040	16057019	2125902152
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Faecalibacterium	14580688	3588419	474206006
+f	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Bacteroidaceae	13239238	4939954	652506209
+c	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes	11969848	14143398	1872703481
+o	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Bifidobacteriales	11763092	14128923	1870790312
+f	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Bifidobacteriales;f_Bifidobacteriaceae	11761922	14127119	1870552800
+g	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Bifidobacteriales;f_Bifidobacteriaceae;g_Bifidobacterium	11750834	14058949	1861516163
+g	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Bacteroidaceae;g_Bacteroides	8036441	1690244	223227902
+n	Unknown	6822995	916913	121178354
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Dorea	5605276	521660	68838548
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Roseburia	5404408	1435410	189676618
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Coprococcus	5121940	483705	63801237
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Ruminococcus	5056739	1907658	252270369
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Anaerostipes	3885556	1138805	150549256
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Bacteroidaceae;g_Bacteroides;s_Bacteroides fragilis	3861340	908151	119916331
+c	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli	3816350	682469	90311197
+o	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales	3775903	678177	89751638
+c	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia	3702218	1905087	252070036
+f	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Rikenellaceae	3471476	333897	44165247
+g	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Rikenellaceae;g_Alistipes	3462917	333565	44121277
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Anaerobutyricum	3084264	660083	87266714
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Agathobacter	2682728	1583921	209231833
+f	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Barnesiellaceae	2609890	178906	23638374
+g	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Barnesiellaceae;g_Barnesiella	2572226	176369	23303582
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Clostridiaceae	2554595	178609	23557616
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Butyricicoccaceae	2399053	131326	17351845
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Clostridiaceae;g_Clostridium	2350717	167967	22154385
+o	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Coriobacteriales	2186162	1808843	239327861
+f	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Coriobacteriales;f_Coriobacteriaceae	2184753	1808765	239317570
+g	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Coriobacteriales;f_Coriobacteriaceae;g_Collinsella	2184753	1808765	239317570
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Bifidobacteriales;f_Bifidobacteriaceae;g_Bifidobacterium;s_Bifidobacterium longum	2170670	1543943	204305966
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Bifidobacteriales;f_Bifidobacteriaceae;g_Bifidobacterium;s_Bifidobacterium bifidum	2063960	2022416	267732409
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales;f_Lactobacillaceae	1993681	558427	73940559
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales;f_Lactobacillaceae;g_Ligilactobacillus	1986421	557017	73754068
+c	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Negativicutes	1902963	334917	44301817
+o	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Negativicutes;o_Veillonellales	1898673	334747	44279353
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Negativicutes;o_Veillonellales;f_Veillonellaceae	1892556	334443	44239190
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales;f_Lactobacillaceae;g_Ligilactobacillus;s_Ligilactobacillus ruminis	1865405	521983	69116496
+c	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Erysipelotrichia	1865387	100146	13133219
+o	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales	1864454	100077	13124010
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales;f_Coprobacillaceae	1839959	97895	12836070
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Bifidobacteriales;f_Bifidobacteriaceae;g_Bifidobacterium;s_Bifidobacterium animalis	1778550	410839	54287411
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales;f_Streptococcaceae	1739703	116891	15432699
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales;f_Streptococcaceae;g_Streptococcus	1728508	116249	15348127
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Negativicutes;o_Veillonellales;f_Veillonellaceae;g_Dialister	1716686	328990	43516829
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Dorea;s_Dorea formicigenerans	1528350	89910	11851213
+f	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Odoribacteraceae	1444204	50923	6733552
+f	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae	1438059	55270	7320847
+o	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales	1438059	55270	7320847
+g	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Odoribacteraceae;g_Odoribacter	1411043	49743	6577241
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales;f_Coprobacillaceae;g_Thomasclavelia	1406179	83376	10909642
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales;f_Coprobacillaceae;g_Thomasclavelia;n_unclassified Thomasclavelia	1404970	83332	10903826
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales;f_Coprobacillaceae;g_Thomasclavelia;n_unclassified Thomasclavelia;s_[Clostridium] sp.	1404148	83277	10896661
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Blautia	1365997	114922	15163702
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Coprococcus;s_Coprococcus catus	1335439	99526	13122873
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales;f_Streptococcaceae;g_Streptococcus;s_Streptococcus thermophilus	1210776	82819	10931802
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Coprococcus;s_Coprococcus comes	1139356	119692	15792969
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Negativicutes;o_Veillonellales;f_Veillonellaceae;g_Dialister;s_Dialister invisus	1005605	193488	25593907
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Faecalibacterium;s_Faecalibacterium prausnitzii	879306	303395	40100654
+g	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae;g_Adlercreutzia	823755	33140	4387539
+k	k_Viruses	820413	140559	18567927
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Agathobacter;s_Agathobacter rectalis	756309	276150	36492139
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Eubacteriaceae	647502	37111	4902426
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Eubacteriaceae;g_Eubacterium	646969	37100	4900941
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Bifidobacteriales;f_Bifidobacteriaceae;g_Bifidobacterium;s_Bifidobacterium adolescentis	644579	1493706	197893783
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Odoribacteraceae;g_Odoribacter;s_Odoribacter splanchnicus	597819	20915	2766561
+p	k_Bacteria;p_Pseudomonadota	592386	27884	3676070
+c	k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria	557011	23023	3034329
+o	k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria;o_Burkholderiales	556499	23009	3032523
+f	k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria;o_Burkholderiales;f_Sutterellaceae	554943	22946	3024104
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Anaerobutyricum;s_Anaerobutyricum hallii	464108	95156	12585349
+g	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae;g_Eggerthella	449575	15369	2038572
+g	k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria;o_Burkholderiales;f_Sutterellaceae;g_Sutterella	380381	15772	2078747
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Dorea;s_Dorea longicatena	337973	35889	4747085
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;n_unclassified Oscillospiraceae	327177	45285	5988616
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;n_unclassified Oscillospiraceae;s_Oscillospiraceae bacterium	327177	45285	5988616
+p	k_Viruses;n_Duplodnaviria;n_Heunggongvirae;p_Uroviricota	323309	28005	3698321
+c	k_Viruses;n_Duplodnaviria;n_Heunggongvirae;p_Uroviricota;c_Caudoviricetes	323309	28005	3698321
+n	k_Viruses;n_Duplodnaviria;n_Heunggongvirae	323309	28005	3698321
+n	k_Viruses;n_Duplodnaviria	323309	28005	3698321
+p	k_Bacteria;p_Thermodesulfobacteriota	282211	8061	1068849
+o	k_Bacteria;p_Thermodesulfobacteriota;c_Desulfovibrionia;o_Desulfovibrionales	281697	8049	1067229
+c	k_Bacteria;p_Thermodesulfobacteriota;c_Desulfovibrionia	281697	8049	1067229
+f	k_Bacteria;p_Thermodesulfobacteriota;c_Desulfovibrionia;o_Desulfovibrionales;f_Desulfovibrionaceae	281107	8027	1064493
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Fusicatenibacter	274083	21900	2891250
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Lachnospira	272626	45497	6002494
+g	k_Bacteria;p_Thermodesulfobacteriota;c_Desulfovibrionia;o_Desulfovibrionales;f_Desulfovibrionaceae;g_Bilophila	269381	7629	1011685
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Roseburia;s_Roseburia inulinivorans	256838	10382	1370604
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Roseburia;s_Roseburia intestinalis	245644	59273	7832495
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_unclassified Eubacteriales	238541	14702	1939685
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Blautia;s_Blautia obeum	238115	15921	2102141
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Eubacteriaceae;g_Eubacterium;s_Eubacterium ramulus	219187	12355	1632304
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Butyricicoccaceae;g_Butyricicoccus	201843	9576	1265385
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Hominilimicola	197267	9493	1256575
+s	k_Viruses;n_Duplodnaviria;n_Heunggongvirae;p_Uroviricota;c_Caudoviricetes;n_unclassified Caudoviricetes;s_Caudoviricetes sp.	192644	21061	2781856
+n	k_Viruses;n_Duplodnaviria;n_Heunggongvirae;p_Uroviricota;c_Caudoviricetes;n_unclassified Caudoviricetes	192644	21061	2781856
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Anaerostipes;s_Anaerostipes hadrus	191569	29530	3899273
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Lachnospira;s_Lachnospira eligens	164650	29388	3877286
+o	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Actinomycetales	160551	5879	777710
+f	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Actinomycetales;f_Actinomycetaceae	160551	5879	777710
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;n_unclassified Bacillota	159440	11052	1463338
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Faecalicatena	154394	5933	784172
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Negativicutes;o_Veillonellales;f_Veillonellaceae;g_Allisonella	153228	4312	571477
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_unclassified Eubacteriales;s_Clostridiales bacterium	152384	8639	1142320
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;n_unclassified Lachnospiraceae;s_Lachnospiraceae bacterium	145275	13470	1778013
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;n_unclassified Lachnospiraceae	145275	13470	1778013
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Negativicutes;o_Veillonellales;f_Veillonellaceae;g_Allisonella;s_Allisonella histaminiformans	143311	4029	533756
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Mediterraneibacter	121050	19450	2569518
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis	108961	14382	1902774
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Barnesiellaceae;g_Barnesiella;s_Barnesiella intestinihominis	107800	7753	1025239
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;n_unclassified Bacillota;s_Firmicutes bacterium	104397	7891	1045683
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;g_Gemmiger	94833	13843	1831862
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Rikenellaceae;g_Alistipes;s_Alistipes communis	84625	2449	324717
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Ruminococcus;n_unclassified Ruminococcus	81440	6935	914018
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Ruminococcus;n_unclassified Ruminococcus;s_Ruminococcus sp.	81440	6935	914018
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_unclassified Eubacteriales;s_Eubacteriales bacterium	80439	5768	758485
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Butyricicoccaceae;g_Butyricicoccus;n_unclassified Butyricicoccus	79649	3478	460268
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Butyricicoccaceae;g_Butyricicoccus;n_unclassified Butyricicoccus;s_Butyricicoccus sp.	79649	3478	460268
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Sellimonas	75359	2383	315118
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Hominilimicola;s_Hominilimicola fabiformis	70996	2989	396329
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Faecalibacterium;n_unclassified Faecalibacterium;s_Faecalibacterium sp.	70274	15986	2108156
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Faecalibacterium;n_unclassified Faecalibacterium	70274	15986	2108156
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Bifidobacteriales;f_Bifidobacteriaceae;g_Bifidobacterium;s_Bifidobacterium angulatum	67342	85575	11322388
+s	k_Bacteria;p_Thermodesulfobacteriota;c_Desulfovibrionia;o_Desulfovibrionales;f_Desulfovibrionaceae;g_Bilophila;s_Bilophila wadsworthia	62868	1728	229560
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Fusicatenibacter;s_Fusicatenibacter faecihominis	59534	3593	472074
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Butyricicoccaceae;g_Agathobaculum	56476	2616	344977
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;n_unclassified Bacillota;s_Bacillota bacterium	55043	3161	417655
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Sellimonas;s_Sellimonas intestinalis	48633	1515	200165
+s	k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria;o_Burkholderiales;f_Sutterellaceae;g_Sutterella;s_Sutterella wadsworthensis	44797	2259	298126
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Anthropogastromicrobium	44666	4811	635745
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Blautia;s_Blautia wexlerae	41821	4108	542602
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Blautia;n_unclassified Blautia	40677	2382	313792
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Blautia;n_unclassified Blautia;s_Blautia sp.	40677	2382	313792
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Roseburia;s_Roseburia faecis	37969	38999	5161901
+n	k_Viruses;n_unclassified bacterial viruses	35593	1955	259082
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae;g_Eggerthella;s_Eggerthella lenta	34568	1080	143390
+o	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Peptostreptococcales	30793	6656	879577
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Gallintestinimicrobium	30331	2412	319170
+g	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae;g_Enteroscipio	30048	737	98007
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Rikenellaceae;g_Alistipes;s_Alistipes onderdonkii	29880	953	125921
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Eubacteriaceae;g_Eubacterium;n_unclassified Eubacterium (in;s_Eubacterium sp.	29586	2543	335856
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Eubacteriaceae;g_Eubacterium;n_unclassified Eubacterium (in	29586	2543	335856
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae;g_Enteroscipio;s_Enteroscipio rubneri	29434	721	95847
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Peptostreptococcales;f_Peptostreptococcaceae	29284	6487	857552
+g	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Bacteroidaceae;g_Phocaeicola	28778	19396	2562410
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;g_Gemmiger;s_Gemmiger formicilis	28611	3484	461257
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae;g_Adlercreutzia;s_Adlercreutzia equolifaciens	28459	1140	150572
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales;f_Enterococcaceae	28272	1837	243331
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales;f_Enterococcaceae;g_Enterococcus	28272	1837	243331
+c	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria	27377	3514	464753
+s	k_Viruses;n_unclassified bacterial viruses;s_Bacteriophage sp.	26550	1321	174854
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Anthropogastromicrobium;s_Anthropogastromicrobium aceti	25358	3122	412436
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Hominenteromicrobium	23404	1225	161653
+f	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Pasteurellales;f_Pasteurellaceae	21838	611	81093
+o	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Pasteurellales	21838	611	81093
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Blautia;s_Blautia faecis	21547	895	118266
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Anaerotignaceae	21460	651	85503
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Anaerotignaceae;g_Anaerotignum	21460	651	85503
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Mediterraneibacter;s_Mediterraneibacter faecis	19841	3618	478078
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;n_unclassified Clostridia;s_Clostridia bacterium	19749	803	106601
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;n_unclassified Clostridia	19749	803	106601
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Butyricicoccaceae;g_Agathobaculum;s_Agathobaculum butyriciproducens	19666	913	120166
+g	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Pasteurellales;f_Pasteurellaceae;g_Haemophilus	18954	477	63332
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Clostridiaceae;g_Clostridium;s_Clostridium fessum	18919	1183	155944
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Clostridiaceae;n_unclassified Clostridiaceae;s_Clostridiaceae bacterium	18900	674	89134
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Clostridiaceae;n_unclassified Clostridiaceae	18900	674	89134
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Peptostreptococcales;f_Peptostreptococcaceae;g_Clostridioides;s_Clostridioides difficile	17291	6123	808948
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Peptostreptococcales;f_Peptostreptococcaceae;g_Clostridioides	17291	6123	808948
+n	k_Bacteria;n_unclassified Bacteria	17083	729	96528
+o	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Tissierellia;o_Tissierellales	17039	3948	522510
+c	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Tissierellia	17039	3948	522510
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Anaerobutyricum;s_Anaerobutyricum soehngenii	16891	665	88362
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales;f_Enterococcaceae;g_Enterococcus;s_Enterococcus faecalis	16165	433	58087
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Lachnospira;n_unclassified Lachnospira	15310	673	89134
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Lachnospira;n_unclassified Lachnospira;s_Lachnospira sp.	15310	673	89134
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales;f_Coprobacillaceae;g_Faecalibacillus	15227	665	88245
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Tissierellia;o_Tissierellales;f_Peptoniphilaceae	14822	2849	377737
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Roseburia;n_unclassified Roseburia	14460	4170	552190
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Roseburia;n_unclassified Roseburia;s_Roseburia sp.	14460	4170	552190
+g	k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria;o_Burkholderiales;f_Sutterellaceae;g_Duodenibacillus	14442	1876	246721
+s	k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria;o_Burkholderiales;f_Sutterellaceae;g_Sutterella;s_Sutterella seckii	13808	1208	158779
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Tissierellia;o_Tissierellales;f_Peptoniphilaceae;g_Finegoldia	13796	2807	372119
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Faecalicatena;s_Faecalicatena fissicatena	13691	490	64987
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Neglectibacter	13389	547	72527
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Bacillales;n_Bacillales incertae sedis;g_Candidatus Enterosoma	13028	808	105141
+o	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Bacillales	13028	808	105141
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Bacillales;n_Bacillales incertae sedis	13028	808	105141
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales;f_Coprobacillaceae;g_Coprobacillus	12808	347	45987
+f	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Micrococcales;f_Micrococcaceae	12306	451	59947
+o	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Micrococcales	12306	451	59947
+g	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Micrococcales;f_Micrococcaceae;g_Rothia	12306	451	59947
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Rikenellaceae;g_Alistipes;s_Alistipes putredinis	12276	1453	192525
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Rikenellaceae;g_Alistipes;s_Alistipes dispar	11523	413	54564
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Mediterraneibacter;s_Mediterraneibacter butyricigenes	11495	3429	454106
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Subdoligranulum	10686	729	96807
+s	k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria;o_Burkholderiales;f_Sutterellaceae;g_Duodenibacillus;s_Duodenibacillus massiliensis	10434	1624	213448
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Butyricicoccaceae;g_Butyricicoccus;s_Butyricicoccus faecihominis	10287	512	67253
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Dorea;n_unclassified Dorea;s_Dorea sp.	10189	379	50258
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Dorea;n_unclassified Dorea	10189	379	50258
+s	k_Bacteria;n_unclassified Bacteria;s_bacterium 210702-DFI.5.13	9821	495	65424
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Neglectibacter;n_unclassified Neglectibacter;s_Neglectibacter sp.	9717	380	50293
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Neglectibacter;n_unclassified Neglectibacter	9717	380	50293
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales;f_Coprobacillaceae;g_Coprobacillus;n_unclassified Coprobacillus	9259	242	31982
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales;f_Coprobacillaceae;g_Coprobacillus;n_unclassified Coprobacillus;s_Coprobacillus sp.	9259	242	31982
+s	k_Viruses;n_unclassified bacterial viruses;s_virus sp. ctJLD79	9043	634	84228
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Oscillibacter	8795	358	47196
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales;f_Erysipelotrichaceae	8574	1517	200424
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Coprococcus;n_unclassified Coprococcus	8559	572	75679
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Coprococcus;n_unclassified Coprococcus;s_Coprococcus sp.	8559	572	75679
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Hominenteromicrobium;s_Hominenteromicrobium mulieris	8462	582	76758
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Hominiventricola	7879	214	28480
+s	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Pasteurellales;f_Pasteurellaceae;g_Haemophilus;s_Haemophilus parainfluenzae	7713	191	25420
+s	k_Bacteria;n_unclassified Bacteria;s_bacterium 210820-DFI.6.38	7262	234	31104
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Rikenellaceae;g_Alistipes;s_Alistipes finegoldii	7013	196	25914
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Flavonifractor	6966	627	82546
+f	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Tannerellaceae	6871	1433	189764
+g	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Actinomycetales;f_Actinomycetaceae;g_Schaalia	6835	200	26470
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae;g_Adlercreutzia;s_Adlercreutzia rubneri	6778	205	27200
+g	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae;g_Gordonibacter	6760	170	22469
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Bacteroidaceae;g_Phocaeicola;s_Phocaeicola dorei	6565	5073	669874
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Gallintestinimicrobium;s_Gallintestinimicrobium propionicum	6407	414	54708
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Anaerotignaceae;g_Anaerotignum;n_unclassified Anaerotignum;s_Anaerotignum sp.	6400	186	24366
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Anaerotignaceae;g_Anaerotignum;n_unclassified Anaerotignum	6400	186	24366
+s	k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria;o_Burkholderiales;f_Sutterellaceae;g_Sutterella;n_unclassified Sutterella;s_Sutterella sp.	6367	222	29436
+n	k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria;o_Burkholderiales;f_Sutterellaceae;g_Sutterella;n_unclassified Sutterella	6367	222	29436
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;f_Eubacteriales Family XIII. Incertae Sedis	5743	147	19524
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Actinomycetales;f_Actinomycetaceae;g_Schaalia;s_Schaalia odontolytica	5726	134	17786
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_unclassified Eubacteriales;s_butyrate-producing bacterium	5718	295	38880
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Mediterraneibacter;s_Mediterraneibacter gnavus	5697	247	32693
+o	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Christensenellales	5274	148	19837
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;f_Eubacteriales Family XIII. Incertae Sedis;g_Lentihominibacter	5240	127	16892
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales;f_Erysipelotrichaceae;g_Solobacterium	5130	368	48682
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Negativicutes;o_Veillonellales;f_Veillonellaceae;g_Veillonella	5029	335	44323
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Blautia;s_Blautia massiliensis	4960	262	34653
+g	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Tannerellaceae;g_Tannerella	4957	149	19595
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Peptostreptococcales;f_Peptostreptococcaceae;g_Romboutsia	4888	179	23831
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Hominiventricola;s_Hominiventricola filiformis	4791	134	17748
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Flavonifractor;s_Flavonifractor plautii	4550	502	66089
+g	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Actinomycetales;f_Actinomycetaceae;g_Actinomyces	4476	118	15731
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;g_Gemmiger;n_unclassified Gemmiger	4474	638	84773
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;g_Gemmiger;n_unclassified Gemmiger;s_Gemmiger sp.	4474	638	84773
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Christensenellales;n_unclassified Christensenellales	4419	113	15123
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Christensenellales;n_unclassified Christensenellales;s_Christensenellales bacterium	4419	113	15123
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Mediterraneibacter;n_unclassified Mediterraneibacter;s_Mediterraneibacter sp.	4328	261	34170
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Mediterraneibacter;n_unclassified Mediterraneibacter	4328	261	34170
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Faecalibacterium;s_Faecalibacterium duncaniae	4105	439	58099
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales;f_Enterococcaceae;g_Enterococcus;s_Enterococcus faecium	4056	169	22218
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Blautia;s_Blautia glucerasea	3879	176	23329
+o	k_Bacteria;p_Campylobacterota;c_Epsilonproteobacteria;o_Campylobacterales	3719	5224	688373
+f	k_Bacteria;p_Campylobacterota;c_Epsilonproteobacteria;o_Campylobacterales;f_Campylobacteraceae	3719	5224	688373
+c	k_Bacteria;p_Campylobacterota;c_Epsilonproteobacteria	3719	5224	688373
+p	k_Bacteria;p_Campylobacterota	3719	5224	688373
+g	k_Bacteria;p_Campylobacterota;c_Epsilonproteobacteria;o_Campylobacterales;f_Campylobacteraceae;g_Campylobacter	3719	5224	688373
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Stomatobaculum;s_Stomatobaculum longum	3647	222	29107
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Stomatobaculum	3647	222	29107
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Anaerostipes;n_unclassified Anaerostipes;s_Anaerostipes sp.	3633	1004	132771
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Anaerostipes;n_unclassified Anaerostipes	3633	1004	132771
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Roseburia;s_Roseburia hominis	3606	147	19361
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;n_Lachnospiraceae incertae sedis	3502	106	14018
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Ruminococcus;s_Ruminococcus bromii	3376	1883	249770
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales;f_Coprobacillaceae;g_Faecalibacillus;s_Faecalibacillus intestinalis	3349	101	13430
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Lachnoclostridium	3318	228	29870
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Bifidobacteriales;f_Bifidobacteriaceae;g_Bifidobacterium;s_Bifidobacterium catenulatum	3111	5578	739715
+n	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Odoribacteraceae;g_Odoribacter;n_unclassified Odoribacter	3074	93	12335
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Odoribacteraceae;g_Odoribacter;n_unclassified Odoribacter;s_Odoribacter sp.	3074	93	12335
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Rikenellaceae;g_Alistipes;n_unclassified Alistipes;s_Alistipes sp.	3008	172	22259
+n	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Rikenellaceae;g_Alistipes;n_unclassified Alistipes	3008	172	22259
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Ruminococcus;s_Ruminococcus bicirculans	2999	218	28965
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Bacteroidaceae;g_Bacteroides;s_Bacteroides uniformis	2989	1809	239035
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;n_Lachnospiraceae incertae sedis;g_Candidatus Choladocola	2978	96	12672
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales;f_Erysipelotrichaceae;g_Holdemanella	2907	1133	149618
+o	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Vibrionales	2889	2744	363038
+g	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Vibrionales;f_Vibrionaceae;g_Vibrio	2889	2744	363038
+f	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Vibrionales;f_Vibrionaceae	2889	2744	363038
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Oscillibacter;n_unclassified Oscillibacter	2852	111	14829
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Oscillibacter;n_unclassified Oscillibacter;s_Oscillibacter sp.	2852	111	14829
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;g_Evtepia	2816	107	13889
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales;f_Lactobacillaceae;g_Leuconostoc	2748	157	20687
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Blautia;s_Blautia luti	2730	76	10044
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Bifidobacteriales;f_Bifidobacteriaceae;g_Bifidobacterium;s_Bifidobacterium ruminantium	2665	1491	198072
+g	k_Bacteria;p_Thermodesulfobacteriota;c_Desulfovibrionia;o_Desulfovibrionales;f_Desulfovibrionaceae;g_Desulfovibrio	2625	61	8113
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;n_unclassified Bacilli	2530	444	57143
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;n_unclassified Bacilli;s_Bacilli bacterium	2530	444	57143
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Laedolimicola	2329	48	6455
+p	k_Bacteria;n_Terrabacteria group;p_Mycoplasmatota	2295	112	14639
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Lachnoclostridium;n_unclassified Lachnoclostridium	2285	101	13168
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Lachnoclostridium;n_unclassified Lachnoclostridium;s_Lachnoclostridium sp.	2285	101	13168
+f	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Prevotellaceae	2222	417	55154
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Bacteroidaceae;g_Phocaeicola;s_Phocaeicola plebeius	2180	153	20141
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;n_unclassified Coriobacteriia;s_Coriobacteriia bacterium	2147	70	9212
+n	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;n_unclassified Coriobacteriia	2147	70	9212
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Butyricicoccaceae;g_Agathobaculum;n_unclassified Agathobaculum;s_Agathobaculum sp.	2092	118	15544
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Butyricicoccaceae;g_Agathobaculum;n_unclassified Agathobaculum	2092	118	15544
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;g_Brotomerdimonas	2083	118	15376
+f	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Enterobacterales;f_Enterobacteriaceae	2079	86	11261
+o	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Enterobacterales	2079	86	11261
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Blautia;s_Blautia fusiformis	2055	104	13671
+g	k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria;o_Burkholderiales;f_Sutterellaceae;g_Parasutterella	2013	124	16407
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Butyribacter;s_Butyribacter intestini	1980	1480	193381
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Butyribacter	1980	1480	193381
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Hominisplanchenecus	1979	69	8954
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Hominisplanchenecus;s_Hominisplanchenecus faecis	1979	69	8954
+g	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Tannerellaceae;g_Parabacteroides	1914	1284	170169
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Fusicatenibacter;s_Fusicatenibacter saccharivorans	1898	94	12362
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae;g_Eggerthella;n_unclassified Eggerthella;s_Eggerthella sp.	1867	55	7320
+n	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae;g_Eggerthella;n_unclassified Eggerthella	1867	55	7320
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Peptostreptococcales;f_Peptostreptococcaceae;g_Intestinibacter;s_Intestinibacter bartlettii	1861	66	8841
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Peptostreptococcales;f_Peptostreptococcaceae;g_Intestinibacter	1861	66	8841
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Clostridiaceae;g_Hungatella	1818	51	6783
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Micrococcales;f_Micrococcaceae;g_Rothia;s_Rothia aeria	1808	73	9715
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Qingrenia;s_Qingrenia yutianensis	1778	67	8969
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Qingrenia	1778	67	8969
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Enterocloster	1710	61	8040
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Eubacteriaceae;g_Eubacterium;s_Candidatus Eubacterium avistercoris	1706	26	3505
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Anaerocolumna	1688	122	15936
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae;g_Gordonibacter;s_Gordonibacter urolithinfaciens	1680	47	6237
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Subdoligranulum;s_Subdoligranulum variabile	1661	67	8873
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Negativicutes;o_Veillonellales;f_Veillonellaceae;g_Veillonella;n_unclassified Veillonella;s_Veillonella sp.	1656	271	35917
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Negativicutes;o_Veillonellales;f_Veillonellaceae;g_Veillonella;n_unclassified Veillonella	1656	271	35917
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales;f_Lactobacillaceae;g_Limosilactobacillus	1615	50	6596
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales;f_Lactobacillaceae;g_Limosilactobacillus;s_Limosilactobacillus fermentum	1615	50	6596
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Tissierellia;o_Tissierellales;f_Tissierellaceae;g_Soehngenia;s_Soehngenia saccharolytica	1584	896	118096
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Tissierellia;o_Tissierellales;f_Tissierellaceae	1584	896	118096
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Tissierellia;o_Tissierellales;f_Tissierellaceae;g_Soehngenia	1584	896	118096
+g	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Dysgonomonadaceae;g_Dysgonomonas	1572	28	3712
+f	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Dysgonomonadaceae	1572	28	3712
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Tannerellaceae;g_Tannerella;n_unclassified Tannerella;s_Tannerella sp.	1558	54	7114
+n	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Tannerellaceae;g_Tannerella;n_unclassified Tannerella	1558	54	7114
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Actinomycetales;f_Actinomycetaceae;g_Actinomyces;s_Actinomyces bouchesdurhonensis	1555	42	5670
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Barnesiellaceae;g_Barnesiella;s_Barnesiella viscericola	1547	87	11677
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Bilifractor	1501	241	31652
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Bilifractor;n_unclassified Bilifractor;s_Bilifractor sp.	1501	241	31652
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Bilifractor;n_unclassified Bilifractor	1501	241	31652
+g	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Prevotellaceae;g_Prevotella	1484	119	15442
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Prevotellaceae;g_Prevotella;n_unclassified Prevotella;s_Prevotella sp.	1484	119	15442
+n	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Prevotellaceae;g_Prevotella;n_unclassified Prevotella	1484	119	15442
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Faecalicatena;n_unclassified Faecalicatena;s_Faecalicatena sp.	1475	43	5769
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Faecalicatena;n_unclassified Faecalicatena	1475	43	5769
+k	k_Archaea	1441	48	6339
+p	k_Archaea;p_Euryarchaeota	1441	48	6339
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Ruminococcus;s_Ruminococcus callidus	1393	32	4308
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Bacillales;n_Bacillales incertae sedis;g_Candidatus Enterosoma;n_unclassified Candidatus Enterosoma	1362	60	7680
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Bacillales;n_Bacillales incertae sedis;g_Candidatus Enterosoma;n_unclassified Candidatus Enterosoma;s_Candidatus Enterosoma sp.	1362	60	7680
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Ruminococcus;s_Ruminococcus intestinalis	1357	1013	133671
+g	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Barnesiellaceae;g_Coprobacter	1305	30	4050
+s	k_Viruses;n_Duplodnaviria;n_Heunggongvirae;p_Uroviricota;c_Caudoviricetes;f_Herelleviridae;n_unclassified Herelleviridae;s_Herelleviridae sp.	1303	42	5630
+f	k_Viruses;n_Duplodnaviria;n_Heunggongvirae;p_Uroviricota;c_Caudoviricetes;f_Herelleviridae	1303	42	5630
+n	k_Viruses;n_Duplodnaviria;n_Heunggongvirae;p_Uroviricota;c_Caudoviricetes;f_Herelleviridae;n_unclassified Herelleviridae	1303	42	5630
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales;f_Coprobacillaceae;g_Faecalibacillus;s_Faecalibacillus faecis	1287	41	5217
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Actinomycetales;f_Actinomycetaceae;g_Actinomyces;n_unclassified Actinomyces;s_Actinomyces sp.	1275	26	3474
+n	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Actinomycetales;f_Actinomycetaceae;g_Actinomyces;n_unclassified Actinomyces	1275	26	3474
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;g_Intestinimonas	1268	57	7429
+g	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Pasteurellales;f_Pasteurellaceae;g_Bibersteinia	1266	73	9652
+c	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Flavobacteriia	1235	47	6211
+o	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Flavobacteriia;o_Flavobacteriales	1235	47	6211
+f	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Flavobacteriia;o_Flavobacteriales;f_Flavobacteriaceae	1235	47	6211
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Dysosmobacter	1187	52	6944
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Agathobacter;n_unclassified Agathobacter	1178	531	69990
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Agathobacter;n_unclassified Agathobacter;s_Agathobacter sp.	1178	531	69990
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales;f_Streptococcaceae;g_Streptococcus;s_Streptococcus suis	1155	40	5350
+c	k_Bacteria;n_Terrabacteria group;p_Mycoplasmatota;c_Mollicutes	1138	57	7467
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Subdoligranulum;n_unclassified Subdoligranulum;s_Subdoligranulum sp.	1134	159	21112
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Subdoligranulum;n_unclassified Subdoligranulum	1134	159	21112
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Lacrimispora;s_Lacrimispora amygdalina	1114	32	4168
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Lacrimispora	1114	32	4168
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;n_Bacillota incertae sedis;g_Candidatus Alloenteromonas	1094	83	10619
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;n_Bacillota incertae sedis	1094	83	10619
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;f_Eubacteriales Family XIII. Incertae Sedis;g_Lentihominibacter;s_Lentihominibacter faecis	1091	32	4177
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Anaerotignaceae;g_Anaerotignum;s_Anaerotignum faecicola	1082	30	3978
+n	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;n_unclassified Bacteroidales	1081	53	6943
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;n_unclassified Bacteroidales;s_Bacteroidales bacterium	1081	53	6943
+n	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae;g_Slackia;n_unclassified Slackia	1045	33	4455
+g	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae;g_Slackia	1045	33	4455
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae;g_Slackia;n_unclassified Slackia;s_Slackia sp.	1045	33	4455
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Parablautia	1029	56	7256
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Mageeibacillus	989	86	11430
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Porphyromonadaceae;g_Porphyromonas;s_Porphyromonas gingivalis	951	91	11953
+f	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Porphyromonadaceae	951	91	11953
+g	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Porphyromonadaceae;g_Porphyromonas	951	91	11953
+o	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Negativicutes;o_Selenomonadales	882	46	6050
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Negativicutes;o_Selenomonadales;f_Selenomonadaceae	882	46	6050
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;g_Candidatus Copromonas	862	40	5384
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;g_Candidatus Copromonas;n_unclassified Candidatus Copromonas	862	40	5384
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;g_Candidatus Copromonas;n_unclassified Candidatus Copromonas;s_Candidatus Copromonas sp.	862	40	5384
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Christensenellales;f_Christensenellaceae	855	35	4714
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Christensenellales;f_Christensenellaceae;n_unclassified Christensenellaceae	855	35	4714
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Christensenellales;f_Christensenellaceae;n_unclassified Christensenellaceae;s_Christensenellaceae bacterium	855	35	4714
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Butyrivibrio	847	73	9756
+o	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Mycobacteriales	845	21	2779
+f	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Mycobacteriales;f_Mycobacteriaceae	845	21	2779
+g	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Actinomycetes;o_Mycobacteriales;f_Mycobacteriaceae;g_Mycobacteroides	845	21	2779
+g	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Enterobacterales;f_Enterobacteriaceae;g_Escherichia	838	39	5101
+s	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Enterobacterales;f_Enterobacteriaceae;g_Escherichia;s_Escherichia coli	838	39	5101
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales;f_Coprobacillaceae;g_Thomasclavelia;n_unclassified Thomasclavelia;s_Thomasclavelia sp.	822	55	7165
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Claveliimonas	819	34	4462
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;n_Bacilli incertae sedis	779	15	2025
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;n_Bacilli incertae sedis;g_Candidatus Faecimonas	779	15	2025
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales;f_Streptococcaceae;g_Streptococcus;s_Streptococcus ilei	776	24	3203
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Eisenbergiella	752	17	2245
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae;g_Gordonibacter;n_unclassified Gordonibacter;s_Gordonibacter sp.	743	19	2499
+n	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae;g_Gordonibacter;n_unclassified Gordonibacter	743	19	2499
+g	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Prevotellaceae;g_Segatella	738	298	39712
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Prevotellaceae;g_Segatella;s_Segatella copri	738	298	39712
+g	k_Bacteria;p_Thermodesulfobacteriota;c_Desulfovibrionia;o_Desulfovibrionales;f_Desulfovibrionaceae;g_Mailhella	734	16	2114
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;g_Candidatus Faecousia;n_unclassified Candidatus Faecousia	734	36	4720
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;g_Candidatus Faecousia	734	36	4720
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales;f_Eggerthellaceae;g_Adlercreutzia;s_Adlercreutzia hattorii	734	26	3504
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;g_Candidatus Faecousia;n_unclassified Candidatus Faecousia;s_Candidatus Faecousia sp.	734	36	4720
+s	k_Bacteria;p_Thermodesulfobacteriota;c_Desulfovibrionia;o_Desulfovibrionales;f_Desulfovibrionaceae;g_Mailhella;s_Candidatus Mailhella merdigallinarum	734	16	2114
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Lachnospira;s_Lachnospira pectinoschiza	732	1544	203936
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Peptostreptococcales;f_Peptostreptococcaceae;g_Romboutsia;s_Romboutsia timonensis	728	17	2235
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Bacteroidaceae;g_Bacteroides;s_Bacteroides hominis	722	952	124751
+n	k_Eukaryota;n_Viridiplantae;p_Streptophyta;n_Streptophytina;n_Embryophyta;n_Tracheophyta;n_Euphyllophyta;n_Spermatophyta	704	772	102549
+k	k_Eukaryota	704	772	102549
+n	k_Eukaryota;n_Viridiplantae;p_Streptophyta;n_Streptophytina;n_Embryophyta	704	772	102549
+n	k_Eukaryota;n_Viridiplantae;p_Streptophyta;n_Streptophytina;n_Embryophyta;n_Tracheophyta;n_Euphyllophyta	704	772	102549
+p	k_Eukaryota;n_Viridiplantae;p_Streptophyta	704	772	102549
+n	k_Eukaryota;n_Viridiplantae;p_Streptophyta;n_Streptophytina;n_Embryophyta;n_Tracheophyta	704	772	102549
+c	k_Eukaryota;n_Viridiplantae;p_Streptophyta;n_Streptophytina;n_Embryophyta;n_Tracheophyta;n_Euphyllophyta;n_Spermatophyta;c_Magnoliopsida	704	772	102549
+n	k_Eukaryota;n_Viridiplantae;p_Streptophyta;n_Streptophytina	704	772	102549
+n	k_Eukaryota;n_Viridiplantae	704	772	102549
+n	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Barnesiellaceae;g_Barnesiella;n_unclassified Barnesiella	703	36	4662
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Barnesiellaceae;g_Barnesiella;n_unclassified Barnesiella;s_Barnesiella sp.	703	36	4662
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Kineothrix;n_unclassified Kineothrix	675	65	8383
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Kineothrix;n_unclassified Kineothrix;s_Kineothrix sp.	675	65	8383
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Kineothrix	675	65	8383
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Bacteroidaceae;g_Phocaeicola;s_Phocaeicola vulgatus	674	351	46257
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;n_Lachnospiraceae incertae sedis;g_Candidatus Choladocola;n_unclassified Candidatus Choladocola	666	22	2750
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;n_Lachnospiraceae incertae sedis;g_Candidatus Choladocola;n_unclassified Candidatus Choladocola;s_Candidatus Choladocola sp.	666	22	2750
+s	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Coriobacteriales;f_Coriobacteriaceae;g_Collinsella;n_unclassified Collinsella;s_Collinsella sp.	662	445	58791
+n	k_Bacteria;n_Terrabacteria group;p_Actinomycetota;c_Coriobacteriia;o_Coriobacteriales;f_Coriobacteriaceae;g_Collinsella;n_unclassified Collinsella	662	445	58791
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Rikenellaceae;g_Alistipes;s_Alistipes timonensis	636	26	3478
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Tissierellia;o_Tissierellales;f_Sporanaerobacteraceae	633	203	26677
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Tissierellia;o_Tissierellales;f_Sporanaerobacteraceae;g_Anaerosalibacter;s_Anaerosalibacter bizertensis	633	203	26677
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Tissierellia;o_Tissierellales;f_Sporanaerobacteraceae;g_Anaerosalibacter	633	203	26677
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Konateibacter	630	32	4214
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales;f_Coprobacillaceae;g_Thomasclavelia;s_Thomasclavelia ramosa	626	18	2410
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;g_Levyella	622	34	4590
+n	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Flavobacteriia;o_Flavobacteriales;f_Flavobacteriaceae;n_unclassified Flavobacteriaceae	619	28	3780
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Flavobacteriia;o_Flavobacteriales;f_Flavobacteriaceae;n_unclassified Flavobacteriaceae;s_[Bacillus atrophaeus]	619	28	3780
+g	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Flavobacteriia;o_Flavobacteriales;f_Flavobacteriaceae;g_Capnocytophaga	616	19	2431
+g	k_Bacteria;n_Bacteria incertae sedis;g_Candidatus Avacholeplasma	605	34	4412
+n	k_Bacteria;n_Bacteria incertae sedis	605	34	4412
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Dysosmobacter;n_unclassified Dysosmobacter	604	16	2160
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Dysosmobacter;n_unclassified Dysosmobacter;s_Dysosmobacter sp.	604	16	2160
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Barnesiellaceae;g_Coprobacter;s_Coprobacter fastidiosus	602	16	2160
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales;f_Streptococcaceae;g_Streptococcus;s_Streptococcus salivarius	593	12	1584
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;g_Intestinimonas;s_Intestinimonas butyriciproducens	583	21	2709
+s	k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria;o_Burkholderiales;f_Sutterellaceae;g_Duodenibacillus;s_Candidatus Duodenibacillus intestinigallinarum	582	16	2160
+o	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Pseudomonadales	571	73	9361
+s	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Pseudomonadales;f_Pseudomonadaceae;g_Pseudomonas;s_Pseudomonas donghuensis	571	73	9361
+f	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Pseudomonadales;f_Pseudomonadaceae	571	73	9361
+g	k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Pseudomonadales;f_Pseudomonadaceae;g_Pseudomonas	571	73	9361
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Faecalibacterium;s_Faecalibacterium hattorii	570	22	2970
+s	k_Bacteria;p_Thermodesulfobacteriota;c_Desulfovibrionia;o_Desulfovibrionales;f_Desulfovibrionaceae;g_Desulfovibrio;s_Desulfovibrio porci	569	13	1717
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Bacillales;n_Bacillales incertae sedis;g_Candidatus Enterosoma;s_Candidatus Enterosoma merdigallinarum	568	52	6811
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Jutongia	565	20	2700
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Jutongia;s_Jutongia hominis	565	20	2700
+n	k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria;o_Burkholderiales;f_Sutterellaceae;g_Duodenibacillus;n_unclassified Duodenibacillus	553	12	1615
+s	k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria;o_Burkholderiales;f_Sutterellaceae;g_Duodenibacillus;n_unclassified Duodenibacillus;s_Duodenibacillus sp.	553	12	1615
+f	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Desulfotomaculaceae	550	22	2882
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Desulfotomaculaceae;g_Desulfotomaculum	550	22	2882
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Blautia;s_Blautia difficilis	539	16	2160
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Hoministercoradaptatus	538	344	45942
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Eubacteriaceae;g_Anaerofustis	533	11	1485
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Eubacteriaceae;g_Anaerofustis;s_Anaerofustis stercorihominis	533	11	1485
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;g_Gemmiger;s_Candidatus Gemmiger excrementavium	532	24	3194
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Oliverpabstia	532	9	1215
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Drancourtella	527	18	2390
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Drancourtella;n_unclassified Drancourtella;s_Drancourtella sp.	527	18	2390
+n	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Drancourtella;n_unclassified Drancourtella	527	18	2390
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;n_Lachnospiraceae incertae sedis;g_Candidatus Limivivens	524	10	1346
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Eubacteriaceae;g_Eubacterium;s_Eubacterium ventriosum	522	11	1393
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Roseburia;s_Roseburia zhanii	520	36	4446
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;f_Oscillospiraceae;g_Oscillibacter;s_Oscillibacter valericigenes	514	9	1187
+s	k_Bacteria;n_FCB group;n_Bacteroidota/Chlorobiota group;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales;f_Bacteroidaceae;g_Bacteroides;s_Bacteroides faecis	505	10	1350
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Enterocloster;s_Enterocloster bolteae	504	20	2612
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Lachnospirales;f_Lachnospiraceae;g_Lachnospira;s_Lachnospira hominis	504	20	2700
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;f_Eubacteriales Family XIII. Incertae Sedis;g_Zhenpiania;s_Zhenpiania hominis	503	20	2632
+g	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Clostridia;o_Eubacteriales;n_Eubacteriales incertae sedis;f_Eubacteriales Family XIII. Incertae Sedis;g_Zhenpiania	503	20	2632
+s	k_Bacteria;n_Terrabacteria group;p_Bacillota;c_Bacilli;o_Lactobacillales;f_Lactobacillaceae;g_Leuconostoc;s_Leuconostoc lactis	502	10	1308

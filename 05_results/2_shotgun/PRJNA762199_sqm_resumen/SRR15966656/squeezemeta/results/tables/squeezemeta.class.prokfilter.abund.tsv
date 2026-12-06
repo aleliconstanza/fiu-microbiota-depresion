@@ -1,0 +1,44 @@
+	SRR15966656
+k_Archaea;p_Euryarchaeota;c_Methanobacteria	10746
+k_Bacteria;p_Actinomycetota;c_Actinomycetes	1647534
+k_Bacteria;p_Actinomycetota;c_Coriobacteriia	511601
+k_Bacteria;p_Actinomycetota;c_Thermoleophilia	63
+k_Bacteria;p_Actinomycetota;c_Unclassified Actinomycetota	2500
+k_Bacteria;p_Bacillota;c_Bacilli	451552
+k_Bacteria;p_Bacillota;c_Bacillota bacterium (no class in NCBI)	19251
+k_Bacteria;p_Bacillota;c_Candidatus Avanaerovorax (no class in NCBI)	119
+k_Bacteria;p_Bacillota;c_Clostridia	29332632
+k_Bacteria;p_Bacillota;c_Erysipelotrichia	2173570
+k_Bacteria;p_Bacillota;c_Firmicutes bacterium (no class in NCBI)	5378
+k_Bacteria;p_Bacillota;c_Negativibacillus (no class in NCBI)	55
+k_Bacteria;p_Bacillota;c_Negativicutes	2542896
+k_Bacteria;p_Bacillota;c_Tissierellia	234
+k_Bacteria;p_Bacillota;c_Unclassified Bacillota	1963696
+k_Bacteria;p_Bacteroidota;c_Bacteroidia	17985315
+k_Bacteria;p_Bacteroidota;c_Flavobacteriia	134
+k_Bacteria;p_Bacteroidota;c_Sphingobacteriia	16
+k_Bacteria;p_Bacteroidota;c_Unclassified Bacteroidota	406
+k_Bacteria;p_Campylobacterota;c_Epsilonproteobacteria	2006
+k_Bacteria;p_Campylobacterota;c_Unclassified Campylobacterota	163
+k_Bacteria;p_Candidatus Saccharibacteria;c_Candidatus Saccharibacteria bacterium (no class in NCBI)	44
+k_Bacteria;p_Chlamydiota;c_Chlamydiia	8
+k_Bacteria;p_Deltaproteobacteria (no phylum in NCBI);c_Deltaproteobacteria	25
+k_Bacteria;p_Fibrobacterota;c_Fibrobacteria	8
+k_Bacteria;p_Pseudomonadota;c_Alphaproteobacteria	182
+k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria	226632
+k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria	128926
+k_Bacteria;p_Pseudomonadota;c_Unclassified Pseudomonadota	580
+k_Bacteria;p_Synergistota;c_Synergistia	28
+k_Bacteria;p_Thermodesulfobacteriota;c_Desulfovibrionia	90225
+k_Bacteria;p_Thermodesulfobacteriota;c_Unclassified Thermodesulfobacteriota	77
+k_Bacteria;p_Unclassified Bacteria;c_Unclassified Bacteria	234262
+k_Bacteria;p_Verrucomicrobiota;c_Verrucomicrobiia	154
+k_Eukaryota;p_Ascomycota;c_Saccharomycetes	16
+k_No CDS;p_No CDS;c_No CDS	1018951
+k_Unclassified;p_Unclassified;c_Unclassified	1542995
+k_Unmapped;p_Unmapped;c_Unmapped	3695392
+k_Viruses;p_Bacteriophage sp. (no phylum in NCBI);c_Bacteriophage sp. (no class in NCBI)	133165
+k_Viruses;p_Hofneiviricota;c_Faserviricetes	536
+k_Viruses;p_Phixviricota;c_Malgrandaviricetes	303
+k_Viruses;p_Unclassified Viruses;c_Unclassified Viruses	58751
+k_Viruses;p_Uroviricota;c_Caudoviricetes	316057

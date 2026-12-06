@@ -1,0 +1,3 @@
+contigs: 156,329; con algun adaptador (20 pb, ambas orientaciones): 268 = 0.171 %
+top: [('NGB00755.1_TruSeq_DNA_HT_and_RNA_HT_i7_D701_rc_rc', 77), ('NGB00756.1_TruSeq_DNA_HT_and_RNA_HT_i7_D702_rc_rc', 77), ('NGB00757.1_TruSeq_DNA_HT_and_RNA_HT_i7_D703_rc_rc', 77), ('NGB00758.1_TruSeq_DNA_HT_and_RNA_HT_i7_D704_rc_rc', 77), ('NGB00759.1_TruSeq_DNA_HT_and_RNA_HT_i7_D705_rc_rc', 77)]
+VEREDICTO: REVISAR: hay adaptadores en contigs
