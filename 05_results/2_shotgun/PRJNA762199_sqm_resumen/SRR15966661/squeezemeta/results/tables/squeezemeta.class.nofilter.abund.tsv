@@ -1,0 +1,37 @@
+	SRR15966661
+k_Archaea;p_Euryarchaeota;c_Methanobacteria	19
+k_Bacteria;p_Actinomycetota;c_Actinomycetes	7006396
+k_Bacteria;p_Actinomycetota;c_Coriobacteriia	1137620
+k_Bacteria;p_Actinomycetota;c_Unclassified Actinomycetota	3421
+k_Bacteria;p_Bacillota;c_Bacilli	6165
+k_Bacteria;p_Bacillota;c_Bacillota bacterium (no class in NCBI)	2248
+k_Bacteria;p_Bacillota;c_Clostridia	37768359
+k_Bacteria;p_Bacillota;c_Erysipelotrichia	614733
+k_Bacteria;p_Bacillota;c_Firmicutes bacterium (no class in NCBI)	1867
+k_Bacteria;p_Bacillota;c_Negativicutes	400592
+k_Bacteria;p_Bacillota;c_Unclassified Bacillota	1261241
+k_Bacteria;p_Bacteroidota;c_Bacteroidia	16885687
+k_Bacteria;p_Bacteroidota;c_Unclassified Bacteroidota	2455
+k_Bacteria;p_Campylobacterota;c_Epsilonproteobacteria	555
+k_Bacteria;p_Candidatus Riflebacteria;c_Candidatus Riflebacteria bacterium (no class in NCBI)	69
+k_Bacteria;p_Fusobacteriota;c_Fusobacteriia	8
+k_Bacteria;p_Gemmatimonadota;c_Longimicrobiia	15
+k_Bacteria;p_Ignavibacteriota;c_Ignavibacteria	14
+k_Bacteria;p_Kiritimatiellota;c_Kiritimatiellia	28
+k_Bacteria;p_Pseudomonadota;c_Alphaproteobacteria	3944
+k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria	334008
+k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria	816
+k_Bacteria;p_Pseudomonadota;c_Pseudomonadota bacterium (no class in NCBI)	20
+k_Bacteria;p_Pseudomonadota;c_Unclassified Pseudomonadota	1187
+k_Bacteria;p_Synergistota;c_Synergistia	52
+k_Bacteria;p_Thermodesulfobacteriota;c_Desulfovibrionia	209206
+k_Bacteria;p_Unclassified Bacteria;c_Unclassified Bacteria	334270
+k_Eukaryota;p_Chordata;c_Homo sapiens (no class in NCBI)	27
+k_No CDS;p_No CDS;c_No CDS	2132215
+k_Unclassified;p_Unclassified;c_Unclassified	1002481
+k_Unmapped;p_Unmapped;c_Unmapped	2061332
+k_Viruses;p_Bacteriophage sp. (no phylum in NCBI);c_Bacteriophage sp. (no class in NCBI)	78292
+k_Viruses;p_Hofneiviricota;c_Faserviricetes	95
+k_Viruses;p_Phixviricota;c_Malgrandaviricetes	108
+k_Viruses;p_Unclassified Viruses;c_Unclassified Viruses	16953
+k_Viruses;p_Uroviricota;c_Caudoviricetes	103222

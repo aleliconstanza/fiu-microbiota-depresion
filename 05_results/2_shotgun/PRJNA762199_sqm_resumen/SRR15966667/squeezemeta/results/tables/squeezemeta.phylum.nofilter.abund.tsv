@@ -1,0 +1,43 @@
+	SRR15966667
+k_Archaea;p_Candidatus Bathyarchaeota	161
+k_Archaea;p_Euryarchaeota	2153077
+k_Bacteria;p_Acidobacteriota	14
+k_Bacteria;p_Actinomycetota	4365843
+k_Bacteria;p_Armatimonadota	34
+k_Bacteria;p_Bacillota	34757176
+k_Bacteria;p_Bacteroidota	8794180
+k_Bacteria;p_Campylobacterota	740
+k_Bacteria;p_Candidatus Melainabacteria	16
+k_Bacteria;p_Chlamydiota	119
+k_Bacteria;p_Chloroflexota	235
+k_Bacteria;p_Deltaproteobacteria (no phylum in NCBI)	77
+k_Bacteria;p_Elusimicrobiota	42
+k_Bacteria;p_Fibrobacterota	82
+k_Bacteria;p_Fusobacteriota	34
+k_Bacteria;p_Kiritimatiellota	69
+k_Bacteria;p_Lentisphaerota	51168
+k_Bacteria;p_Myxococcota	26
+k_Bacteria;p_Planctomycetota	530
+k_Bacteria;p_Pseudomonadota	4617416
+k_Bacteria;p_Spirochaetota	1461
+k_Bacteria;p_Synergistota	85
+k_Bacteria;p_Thermodesulfobacteriota	575103
+k_Bacteria;p_Thermotogota	50
+k_Bacteria;p_Unclassified Bacteria	290434
+k_Bacteria;p_Verrucomicrobiota	4304593
+k_Bacteria;p_bacterium 210702-DFI.5.13 (no phylum in NCBI)	29
+k_Bacteria;p_bacterium D16-76 (no phylum in NCBI)	250
+k_Eukaryota;p_Apicomplexa	412
+k_Eukaryota;p_Arthropoda	133
+k_Eukaryota;p_Bigyra (no phylum in NCBI)	449
+k_Eukaryota;p_Chordata	291
+k_Eukaryota;p_Mucoromycota	124
+k_Eukaryota;p_Parabasalia	77
+k_Eukaryota;p_Rotifera	61
+k_Eukaryota;p_Unclassified Eukaryota	322
+k_No CDS;p_No CDS	995493
+k_Unclassified;p_Unclassified	1054651
+k_Unmapped;p_Unmapped	6552943
+k_Viruses;p_Bacteriophage sp. (no phylum in NCBI)	16409
+k_Viruses;p_Unclassified Viruses	74415
+k_Viruses;p_Uroviricota	540204
