@@ -1,0 +1,3 @@
+#-- Created by /home/agalaz/microbiota_depresion/sqm/sqm180/micromamba_root/envs/SqueezeMeta180/SqueezeMeta/scripts/10.mapsamples.pl, Mon Dec  7 00:04:11 2026
+# Sample	Total reads	Mapped reads	Mapping perc	Total bases
+SRR15966668	60757496	56598736	93.16	7955051226

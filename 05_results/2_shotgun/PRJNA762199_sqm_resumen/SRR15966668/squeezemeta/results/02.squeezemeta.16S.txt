@@ -1,0 +1,90 @@
+#-- Created by /home/agalaz/microbiota_depresion/sqm/sqm180/micromamba_root/envs/SqueezeMeta180/SqueezeMeta/scripts/02.rnas.pl, Sun Dec  6 15:52:23 2026
+# ORF	Model	Last tax	Rank	Full tax
+squeezemeta_31_185504-185962	Bacteria	Segatella	genus	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Prevotellaceae;genus:Segatella
+squeezemeta_413_48045-48503	Bacteria	Segatella	genus	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Prevotellaceae;genus:Segatella
+squeezemeta_786_1-304	Bacteria	Phocaeicola	genus	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Bacteroidaceae;genus:Phocaeicola
+squeezemeta_2372_1-304	Bacteria	Phocaeicola	genus	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Bacteroidaceae;genus:Phocaeicola
+squeezemeta_3055_7387-8909	Bacteria	Bacteroides	genus	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Bacteroidaceae;genus:Bacteroides
+squeezemeta_5230_4680-5498	Bacteria	Bacteroides	genus	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Bacteroidaceae;genus:Bacteroides
+squeezemeta_5367_3655-5180	Bacteria	Oscillospiraceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae
+squeezemeta_5903_92-1616	Bacteria	Catenibacterium	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Erysipelotrichia;order:Erysipelotrichales;family:Coprobacillaceae;genus:Catenibacterium
+squeezemeta_5905_6-1549	Bacteria	Streptococcus	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Bacilli;order:Lactobacillales;family:Streptococcaceae;genus:Streptococcus
+squeezemeta_7256_3438-4054	Bacteria	Ruminococcus	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae;genus:Ruminococcus
+squeezemeta_8128_3162-3657	Bacteria	Oscillospiraceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae
+squeezemeta_9939_1-619	Bacteria	Collinsella	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Actinomycetota;class:Coriobacteriia;order:Coriobacteriales;family:Coriobacteriaceae;genus:Collinsella
+squeezemeta_10012_1-719	Bacteria	Alistipes	genus	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Rikenellaceae;genus:Alistipes
+squeezemeta_11620_938-2452	Bacteria	Hydrogeniiclostridium	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Acutalibacteraceae;genus:Hydrogeniiclostridium
+squeezemeta_12532_2344-2537	Bacteria	Barnesiella	genus	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Barnesiellaceae;genus:Barnesiella
+squeezemeta_14006_1-197	Bacteria	Bacillota	phylum	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota
+squeezemeta_15455_1195-2150	Bacteria	Bacillota	phylum	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota
+squeezemeta_15772_1-195	Bacteria	Oscillospiraceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae
+squeezemeta_16357_492-2006	Bacteria	Turicibacter	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Erysipelotrichia;order:Erysipelotrichales;family:Turicibacteraceae;genus:Turicibacter
+squeezemeta_17146_301-1822	Bacteria	Muribaculaceae	family	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Muribaculaceae
+squeezemeta_21204_1119-1683	Bacteria	Phocaeicola	genus	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Bacteroidaceae;genus:Phocaeicola
+squeezemeta_21378_78-1634	Bacteria	Phascolarctobacterium	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Negativicutes;order:Acidaminococcales;family:Acidaminococcaceae;genus:Phascolarctobacterium
+squeezemeta_23720_1-1092	Bacteria	Oscillospiraceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae
+squeezemeta_23767_12-1538	Bacteria	Bifidobacterium	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Actinomycetota;class:Actinomycetes;order:Bifidobacteriales;family:Bifidobacteriaceae;genus:Bifidobacterium
+squeezemeta_25351_1-361	Bacteria	Lachnospiraceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Lachnospirales;family:Lachnospiraceae
+squeezemeta_26099_1095-1438	Bacteria	Ellagibacter	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Actinomycetota;class:Coriobacteriia;order:Eggerthellales;family:Eggerthellaceae;genus:Ellagibacter
+squeezemeta_27318_2-1223	Bacteria	Waltera	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Lachnospirales;family:Lachnospiraceae;genus:Waltera
+squeezemeta_27484_1042-1381	Bacteria	Oscillospiraceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae
+squeezemeta_28054_416-1360	Bacteria	Oscillospiraceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae
+squeezemeta_29974_1-955	Bacteria	Bilophila	genus	superkingdom:Bacteria;phylum:Thermodesulfobacteriota;class:Desulfovibrionia;order:Desulfovibrionales;family:Desulfovibrionaceae;genus:Bilophila
+squeezemeta_31726_2-803	Bacteria	Bacillota	phylum	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota
+squeezemeta_33797_1-359	Bacteria	Alistipes	genus	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Rikenellaceae;genus:Alistipes
+squeezemeta_34664_563-1169	Bacteria	Bacteroides	genus	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Bacteroidaceae;genus:Bacteroides
+squeezemeta_35778_184-1143	Bacteria	Collinsella	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Actinomycetota;class:Coriobacteriia;order:Coriobacteriales;family:Coriobacteriaceae;genus:Collinsella
+squeezemeta_37448_186-1106	Bacteria	Anaerobutyricum	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Lachnospirales;family:Lachnospiraceae;genus:Anaerobutyricum
+squeezemeta_41778_2-561	Bacteria	Oscillospiraceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae
+squeezemeta_41787_1-836	Bacteria	Allisonella	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Negativicutes;order:Veillonellales;family:Veillonellaceae;genus:Allisonella
+squeezemeta_42395_1-1013	Bacteria	Segatella	genus	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Prevotellaceae;genus:Segatella
+squeezemeta_43299_3-375	Bacteria	Eggerthellaceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Actinomycetota;class:Coriobacteriia;order:Eggerthellales;family:Eggerthellaceae
+squeezemeta_43344_2-333	Bacteria	Bacteroidaceae	family	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Bacteroidaceae
+squeezemeta_46012_12-957	Bacteria	Gemmiger	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;no rank:Eubacteriales incertae sedis;genus:Gemmiger
+squeezemeta_47832_2-725	Bacteria	Vescimonas	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae;genus:Vescimonas
+squeezemeta_47978_7-930	Bacteria	Butyricimonas	genus	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Odoribacteraceae;genus:Butyricimonas
+squeezemeta_49047_1-615	Bacteria	Gemmiger	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;no rank:Eubacteriales incertae sedis;genus:Gemmiger
+squeezemeta_49368_2-794	Bacteria	Clostridium sensu stricto	genus	
+squeezemeta_50709_330-894	Bacteria	Alistipes	genus	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Rikenellaceae;genus:Alistipes
+squeezemeta_52150_2-172	Bacteria	Vescimonas	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae;genus:Vescimonas
+squeezemeta_53668_620-844	Bacteria	Lachnospiraceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Lachnospirales;family:Lachnospiraceae
+squeezemeta_55615_2-561	Bacteria	Agathobaculum	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Butyricicoccaceae;genus:Agathobaculum
+squeezemeta_58001_2-172	Bacteria	Vescimonas	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae;genus:Vescimonas
+squeezemeta_59056_1-624	Bacteria	Anaerobutyricum	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Lachnospirales;family:Lachnospiraceae;genus:Anaerobutyricum
+squeezemeta_59379_445-800	Bacteria	Dorea	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Lachnospirales;family:Lachnospiraceae;genus:Dorea
+squeezemeta_59948_1-355	Bacteria	Lachnospira	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Lachnospirales;family:Lachnospiraceae;genus:Lachnospira
+squeezemeta_63534_3-612	Bacteria	Duodenibacillus	genus	superkingdom:Bacteria;phylum:Pseudomonadota;class:Betaproteobacteria;order:Burkholderiales;family:Sutterellaceae;genus:Duodenibacillus
+squeezemeta_67781_9-730	Bacteria	Alistipes	genus	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Rikenellaceae;genus:Alistipes
+squeezemeta_69814_532-715	Bacteria	Prevotellaceae	family	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Prevotellaceae
+squeezemeta_71063_426-704	Bacteria	Roseburia	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Lachnospirales;family:Lachnospiraceae;genus:Roseburia
+squeezemeta_71219_2-705	Bacteria	Dorea	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Lachnospirales;family:Lachnospiraceae;genus:Dorea
+squeezemeta_74344_3-195	Bacteria	Eubacteriales	order	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales
+squeezemeta_76719_2-570	Bacteria	Parabacteroides	genus	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Tannerellaceae;genus:Parabacteroides
+squeezemeta_78032_41-660	Bacteria	Anthropogastromicrobium	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Lachnospirales;family:Lachnospiraceae;genus:Anthropogastromicrobium
+squeezemeta_79062_1-652	Bacteria	Senegalimassilia	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Actinomycetota;class:Coriobacteriia;order:Coriobacteriales;family:Coriobacteriaceae;genus:Senegalimassilia
+squeezemeta_80493_1-645	Bacteria	Faecalibacterium	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae;genus:Faecalibacterium
+squeezemeta_84078_4-174	Bacteria	Bacillota	phylum	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota
+squeezemeta_87252_253-611	Bacteria	Oscillospiraceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae
+squeezemeta_88113_1-606	Bacteria	Dysosmobacter	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae;genus:Dysosmobacter
+squeezemeta_90003_102-598	Bacteria	Oscillospiraceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae
+squeezemeta_90227_1-497	Bacteria	Clostridium sensu stricto	genus	
+squeezemeta_90481_228-596	Bacteria	Oscillospiraceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae
+squeezemeta_91387_2-590	Bacteria	Eggerthellaceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Actinomycetota;class:Coriobacteriia;order:Eggerthellales;family:Eggerthellaceae
+squeezemeta_91841_2-489	Bacteria	Eubacteriales	order	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales
+squeezemeta_92265_158-586	Bacteria	Anaerostipes	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Lachnospirales;family:Lachnospiraceae;genus:Anaerostipes
+squeezemeta_93899_7-198	Bacteria	Anaerotignum	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Lachnospirales;family:Anaerotignaceae;genus:Anaerotignum
+squeezemeta_95096_1-576	Bacteria	Faecalibacterium	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae;genus:Faecalibacterium
+squeezemeta_96504_214-570	Bacteria	Oscillospiraceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae
+squeezemeta_98523_2-562	Bacteria	Ellagibacter	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Actinomycetota;class:Coriobacteriia;order:Eggerthellales;family:Eggerthellaceae;genus:Ellagibacter
+squeezemeta_99053_1-560	Bacteria	Oscillospiraceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae
+squeezemeta_99821_361-557	Bacteria	Agathobaculum	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Butyricicoccaceae;genus:Agathobaculum
+squeezemeta_102481_1-346	Bacteria	Oscillospiraceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae
+squeezemeta_102770_3-403	Bacteria	Blautia	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Lachnospirales;family:Lachnospiraceae;genus:Blautia
+squeezemeta_105006_1-356	Bacteria	Lachnospiraceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Lachnospirales;family:Lachnospiraceae
+squeezemeta_105272_5-504	Bacteria	Intestinibacter	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Peptostreptococcales;family:Peptostreptococcaceae;genus:Intestinibacter
+squeezemeta_106123_1-533	Bacteria	Barnesiella	genus	superkingdom:Bacteria;clade:FCB group;clade:Bacteroidota/Chlorobiota group;phylum:Bacteroidota;class:Bacteroidia;order:Bacteroidales;family:Barnesiellaceae;genus:Barnesiella
+squeezemeta_111856_1-344	Bacteria	Oscillospiraceae	family	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae
+squeezemeta_113092_8-455	Bacteria	Anthropogastromicrobium	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Lachnospirales;family:Lachnospiraceae;genus:Anthropogastromicrobium
+squeezemeta_113441_2-496	Bacteria	Faecalibacterium	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Eubacteriales;family:Oscillospiraceae;genus:Faecalibacterium
+squeezemeta_114093_119-507	Bacteria	Fusicatenibacter	genus	superkingdom:Bacteria;clade:Terrabacteria group;phylum:Bacillota;class:Clostridia;order:Lachnospirales;family:Lachnospiraceae;genus:Fusicatenibacter
+squeezemeta_114129_163-508	Bacteria	Haemophilus	genus	superkingdom:Bacteria;phylum:Pseudomonadota;class:Gammaproteobacteria;order:Pasteurellales;family:Pasteurellaceae;genus:Haemophilus
