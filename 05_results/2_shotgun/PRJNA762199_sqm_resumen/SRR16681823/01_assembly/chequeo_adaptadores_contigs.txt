@@ -1,0 +1,3 @@
+contigs: 204,370; con algun adaptador (20 pb, ambas orientaciones): 163 = 0.080 %
+top: [('27F_rc', 81), ('27F', 59), ('V2f_rc', 35), ('V2f', 21), ('NGB00360.1_TruSeq_Illumina_PCR_Primer', 12)]
+VEREDICTO: OK (< 0,1 %)

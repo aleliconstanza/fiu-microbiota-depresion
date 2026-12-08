@@ -1,0 +1,59 @@
+	SRR16681823
+k_Archaea;p_Euryarchaeota	537566
+k_Bacteria;p_Acidobacteriota	145
+k_Bacteria;p_Actinomycetota	4532577
+k_Bacteria;p_Armatimonadota	31
+k_Bacteria;p_Bacillota	46841216
+k_Bacteria;p_Bacteroidota	8859897
+k_Bacteria;p_Campylobacterota	2831
+k_Bacteria;p_Candidatus Melainabacteria	6776
+k_Bacteria;p_Candidatus Rokuibacteriota	8
+k_Bacteria;p_Candidatus Saccharibacteria	270
+k_Bacteria;p_Candidatus Saganbacteria bacterium (no phylum in NCBI)	48
+k_Bacteria;p_Candidatus Scatousia (no phylum in NCBI)	42
+k_Bacteria;p_Chlamydiota	38
+k_Bacteria;p_Chlorobiota	148
+k_Bacteria;p_Chloroflexota	87
+k_Bacteria;p_Cyanobacteriota	93
+k_Bacteria;p_Deferribacterota	16
+k_Bacteria;p_Deinococcota	73
+k_Bacteria;p_Deltaproteobacteria (no phylum in NCBI)	29
+k_Bacteria;p_Fibrobacterota	137
+k_Bacteria;p_Fusobacteriota	54
+k_Bacteria;p_Gemmatimonadota	26
+k_Bacteria;p_Kiritimatiellota	73
+k_Bacteria;p_Lentisphaerota	81812
+k_Bacteria;p_Mycoplasmatota	81339
+k_Bacteria;p_Myxococcota	42
+k_Bacteria;p_Planctomycetota	78
+k_Bacteria;p_Pseudomonadota	1149481
+k_Bacteria;p_Spirochaetota	120827
+k_Bacteria;p_Synergistota	21
+k_Bacteria;p_Thermodesulfobacteriota	188829
+k_Bacteria;p_Thermotogota	133
+k_Bacteria;p_Unclassified Bacteria	1967305
+k_Bacteria;p_Verrucomicrobiota	87475
+k_Bacteria;p_[Streptomyces] sp. (no phylum in NCBI)	62
+k_Bacteria;p_bacterium 1XD8-76 (no phylum in NCBI)	18
+k_Bacteria;p_bacterium 210702-DFI.5.13 (no phylum in NCBI)	31
+k_Bacteria;p_bacterium 210820-DFI.6.37 (no phylum in NCBI)	10
+k_Bacteria;p_bacterium 210917-SL.2.15 (no phylum in NCBI)	77
+k_Bacteria;p_bacterium D16-50 (no phylum in NCBI)	18
+k_Bacteria;p_bacterium TM473 (no phylum in NCBI)	1320
+k_Eukaryota;p_Bigyra (no phylum in NCBI)	78
+k_Eukaryota;p_Bolidophyceae (no phylum in NCBI)	9
+k_Eukaryota;p_Chordata	82
+k_Eukaryota;p_Ciliophora	52
+k_Eukaryota;p_Nematoda	21
+k_Eukaryota;p_Unclassified Eukaryota	46
+k_No CDS;p_No CDS	714056
+k_Unclassified;p_Unclassified	1702045
+k_Unmapped;p_Unmapped	6736275
+k_Viruses;p_Bacteriophage sp. (no phylum in NCBI)	29932
+k_Viruses;p_Hofneiviricota	376
+k_Viruses;p_Leuconostoc phage 2 HN-2013 (no phylum in NCBI)	53
+k_Viruses;p_Phixviricota	305
+k_Viruses;p_Unclassified Viruses	291213
+k_Viruses;p_Uroviricota	371965
+k_Viruses;p_virus sp. ctmTa7 (no phylum in NCBI)	20
+k_Viruses;p_virus sp. ctyg714 (no phylum in NCBI)	365
