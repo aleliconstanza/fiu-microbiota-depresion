@@ -1,0 +1,23 @@
+FRONT=12
+regla: ultima posicion (de las primeras 20) con desvio > 1.0 en R1 o R2, extendida mientras siga > 0.5; 1000000 lecturas por archivo; referencia = mediana pos. 30-140; ruido de fondo (mediana pos. 21-40) = 0.43
+pos	desvio_R1	desvio_R2
+1	13.88	14.40  <- recortada
+2	8.44	8.09  <- recortada
+3	4.29	4.57  <- recortada
+4	7.08	6.95  <- recortada
+5	5.93	6.04  <- recortada
+6	7.82	7.90  <- recortada
+7	10.69	10.84  <- recortada
+8	4.73	5.09  <- recortada
+9	4.89	4.80  <- recortada
+10	4.18	4.26  <- recortada
+11	5.01	4.98  <- recortada
+12	3.53	3.97  <- recortada
+13	0.16	0.32
+14	0.64	0.68
+15	0.76	0.93
+16	0.51	0.71
+17	0.73	0.60
+18	0.53	0.94
+19	0.65	0.74
+20	0.19	0.45
