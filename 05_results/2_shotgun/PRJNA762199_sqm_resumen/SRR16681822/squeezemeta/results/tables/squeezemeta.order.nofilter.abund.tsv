@@ -1,0 +1,161 @@
+	SRR16681822
+k_Archaea;p_Candidatus Asgardarchaeia (no phylum in NCBI);c_Candidatus Asgardarchaeia;o_Candidatus Asgardarchaeales	20
+k_Archaea;p_Candidatus Marsarchaeota;c_Candidatus Marsarchaeota archaeon (no class in NCBI);o_Candidatus Marsarchaeota archaeon (no order in NCBI)	65
+k_Archaea;p_Euryarchaeota;c_Methanobacteria;o_Methanobacteriales	2438034
+k_Archaea;p_Euryarchaeota;c_Methanomicrobia;o_Methanomicrobiales	403
+k_Bacteria;p_Actinomycetota;c_Actinomycetes;o_Actinobacteria bacterium (no order in NCBI)	125
+k_Bacteria;p_Actinomycetota;c_Actinomycetes;o_Actinomycetales	607
+k_Bacteria;p_Actinomycetota;c_Actinomycetes;o_Bifidobacteriales	10366081
+k_Bacteria;p_Actinomycetota;c_Actinomycetes;o_Kitasatosporales	9
+k_Bacteria;p_Actinomycetota;c_Actinomycetes;o_Micrococcales	198
+k_Bacteria;p_Actinomycetota;c_Actinomycetes;o_Mycobacteriales	67
+k_Bacteria;p_Actinomycetota;c_Actinomycetes;o_Streptosporangiales	10
+k_Bacteria;p_Actinomycetota;c_Actinomycetes;o_Unclassified Actinomycetes	536
+k_Bacteria;p_Actinomycetota;c_Coriobacteriia;o_Candidatus Aphodovivens (no order in NCBI)	20
+k_Bacteria;p_Actinomycetota;c_Coriobacteriia;o_Coriobacteriales	1026806
+k_Bacteria;p_Actinomycetota;c_Coriobacteriia;o_Coriobacteriia bacterium (no order in NCBI)	1436
+k_Bacteria;p_Actinomycetota;c_Coriobacteriia;o_Eggerthellales	388567
+k_Bacteria;p_Actinomycetota;c_Coriobacteriia;o_Unclassified Coriobacteriia	90405
+k_Bacteria;p_Actinomycetota;c_Unclassified Actinomycetota;o_Unclassified Actinomycetota	11107
+k_Bacteria;p_Armatimonadota;c_Armatimonadota bacterium (no class in NCBI);o_Armatimonadota bacterium (no order in NCBI)	15
+k_Bacteria;p_Atribacterota;c_Candidatus Atribacteria bacterium (no class in NCBI);o_Candidatus Atribacteria bacterium (no order in NCBI)	36
+k_Bacteria;p_Atribacterota;c_Unclassified Atribacterota;o_Unclassified Atribacterota	37
+k_Bacteria;p_Bacillota;c_Bacilli;o_Bacillales	2562
+k_Bacteria;p_Bacillota;c_Bacilli;o_Bacilli bacterium (no order in NCBI)	1409
+k_Bacteria;p_Bacillota;c_Bacilli;o_Lactobacillales	68501
+k_Bacteria;p_Bacillota;c_Bacilli;o_Unclassified Bacilli	3093
+k_Bacteria;p_Bacillota;c_Bacillota bacterium (no class in NCBI);o_Bacillota bacterium (no order in NCBI)	230005
+k_Bacteria;p_Bacillota;c_Caldicellulosiruptorales (no class in NCBI);o_Caldicellulosiruptorales	20
+k_Bacteria;p_Bacillota;c_Candidatus Caccosoma (no class in NCBI);o_Candidatus Caccosoma (no order in NCBI)	171
+k_Bacteria;p_Bacillota;c_Clostridia;o_Candidatus Avichristensenella (no order in NCBI)	809
+k_Bacteria;p_Bacillota;c_Clostridia;o_Candidatus Avimonas (no order in NCBI)	49
+k_Bacteria;p_Bacillota;c_Clostridia;o_Candidatus Excrementavichristensenella (no order in NCBI)	2722
+k_Bacteria;p_Bacillota;c_Clostridia;o_Candidatus Faecaligallichristensenella (no order in NCBI)	38
+k_Bacteria;p_Bacillota;c_Clostridia;o_Candidatus Fimenecus (no order in NCBI)	630
+k_Bacteria;p_Bacillota;c_Clostridia;o_Candidatus Gallimonas (no order in NCBI)	38
+k_Bacteria;p_Bacillota;c_Clostridia;o_Candidatus Merdicola (no order in NCBI)	20
+k_Bacteria;p_Bacillota;c_Clostridia;o_Candidatus Ornithocaccomicrobium (no order in NCBI)	19
+k_Bacteria;p_Bacillota;c_Clostridia;o_Candidatus Pullichristensenella (no order in NCBI)	11860
+k_Bacteria;p_Bacillota;c_Clostridia;o_Candidatus Scatosoma (no order in NCBI)	6
+k_Bacteria;p_Bacillota;c_Clostridia;o_Christensenellales	193797
+k_Bacteria;p_Bacillota;c_Clostridia;o_Clostridia bacterium (no order in NCBI)	134615
+k_Bacteria;p_Bacillota;c_Clostridia;o_Eubacteriales	23800583
+k_Bacteria;p_Bacillota;c_Clostridia;o_Lachnospirales	3854408
+k_Bacteria;p_Bacillota;c_Clostridia;o_Monoglobales	126398
+k_Bacteria;p_Bacillota;c_Clostridia;o_Peptostreptococcales	93698
+k_Bacteria;p_Bacillota;c_Clostridia;o_Thermoanaerobacterales	78
+k_Bacteria;p_Bacillota;c_Clostridia;o_Unclassified Clostridia	13622766
+k_Bacteria;p_Bacillota;c_Erysipelotrichia;o_Erysipelotrichales	1013284
+k_Bacteria;p_Bacillota;c_Firmicutes bacterium (no class in NCBI);o_Firmicutes bacterium (no order in NCBI)	107989
+k_Bacteria;p_Bacillota;c_Negativibacillus (no class in NCBI);o_Negativibacillus (no order in NCBI)	38
+k_Bacteria;p_Bacillota;c_Negativicutes;o_Acidaminococcales	732
+k_Bacteria;p_Bacillota;c_Negativicutes;o_Selenomonadales	106
+k_Bacteria;p_Bacillota;c_Negativicutes;o_Unclassified Negativicutes	30
+k_Bacteria;p_Bacillota;c_Negativicutes;o_Veillonellales	672868
+k_Bacteria;p_Bacillota;c_Tissierellia;o_Tissierellales	221
+k_Bacteria;p_Bacillota;c_Tissierellia;o_Unclassified Tissierellia	16
+k_Bacteria;p_Bacillota;c_Unclassified Bacillota;o_Unclassified Bacillota	2847894
+k_Bacteria;p_Bacteroidota;c_Bacteroidia;o_Bacteroidales	6799763
+k_Bacteria;p_Bacteroidota;c_Bacteroidia;o_Bacteroidia bacterium (no order in NCBI)	31
+k_Bacteria;p_Bacteroidota;c_Bacteroidia;o_Marinilabiliales	45
+k_Bacteria;p_Bacteroidota;c_Bacteroidia;o_Unclassified Bacteroidia	291
+k_Bacteria;p_Bacteroidota;c_Cytophagia;o_Cytophagales	21
+k_Bacteria;p_Bacteroidota;c_Flavobacteriia;o_Flavobacteriales	359
+k_Bacteria;p_Bacteroidota;c_Sphingobacteriia;o_Sphingobacteriales	47
+k_Bacteria;p_Bacteroidota;c_Unclassified Bacteroidota;o_Unclassified Bacteroidota	520
+k_Bacteria;p_Campylobacterota;c_Epsilonproteobacteria;o_Campylobacterales	25
+k_Bacteria;p_Candidatus Berkelbacteria;c_Candidatus Berkelbacteria bacterium (no class in NCBI);o_Candidatus Berkelbacteria bacterium (no order in NCBI)	14
+k_Bacteria;p_Candidatus Melainabacteria;c_Candidatus Melainabacteria bacterium (no class in NCBI);o_Candidatus Melainabacteria bacterium (no order in NCBI)	100
+k_Bacteria;p_Candidatus Omnitrophota;c_Candidatus Omnitrophota bacterium (no class in NCBI);o_Candidatus Omnitrophota bacterium (no order in NCBI)	25
+k_Bacteria;p_Candidatus Paceibacterota;c_Candidatus Paceibacterota bacterium (no class in NCBI);o_Candidatus Paceibacterota bacterium (no order in NCBI)	136
+k_Bacteria;p_Candidatus Poribacteria;c_Candidatus Poribacteria bacterium (no class in NCBI);o_Candidatus Poribacteria bacterium (no order in NCBI)	200
+k_Bacteria;p_Candidatus Scatousia (no phylum in NCBI);c_Candidatus Scatousia (no class in NCBI);o_Candidatus Scatousia (no order in NCBI)	197
+k_Bacteria;p_Chlamydiota;c_Chlamydiia;o_Chlamydiales	223
+k_Bacteria;p_Chloroflexota;c_Anaerolineae;o_Anaerolineae bacterium (no order in NCBI)	34
+k_Bacteria;p_Chloroflexota;c_Anaerolineae;o_Anaerolineales	53
+k_Bacteria;p_Chloroflexota;c_Chloroflexota bacterium (no class in NCBI);o_Chloroflexota bacterium (no order in NCBI)	81
+k_Bacteria;p_Chloroflexota;c_Unclassified Chloroflexota;o_Unclassified Chloroflexota	22
+k_Bacteria;p_Cyanobacteriota;c_Cyanophyceae;o_Oscillatoriales	11
+k_Bacteria;p_Cyanobacteriota;c_Cyanophyceae;o_Unclassified Cyanophyceae	22
+k_Bacteria;p_Cyanobacteriota;c_Unclassified Cyanobacteriota;o_Unclassified Cyanobacteriota	12
+k_Bacteria;p_Deinococcota;c_Deinococci;o_Deinococcales	39
+k_Bacteria;p_Deltaproteobacteria (no phylum in NCBI);c_Deltaproteobacteria;o_Deltaproteobacteria bacterium (no order in NCBI)	105
+k_Bacteria;p_Elusimicrobiota;c_Elusimicrobia;o_Elusimicrobiales	49
+k_Bacteria;p_Fibrobacterota;c_Fibrobacteria;o_Fibrobacterales	75
+k_Bacteria;p_Kiritimatiellota;c_Kiritimatiellia;o_Kiritimatiellia bacterium (no order in NCBI)	433
+k_Bacteria;p_Lentisphaerota;c_Lentisphaerae bacterium (no class in NCBI);o_Lentisphaerae bacterium (no order in NCBI)	267
+k_Bacteria;p_Lentisphaerota;c_Lentisphaeria;o_Lentisphaeria bacterium (no order in NCBI)	173947
+k_Bacteria;p_Lentisphaerota;c_Lentisphaeria;o_Unclassified Lentisphaeria	424223
+k_Bacteria;p_Lentisphaerota;c_Lentisphaeria;o_Victivallales	101102
+k_Bacteria;p_Lentisphaerota;c_Lentisphaerota bacterium (no class in NCBI);o_Lentisphaerota bacterium (no order in NCBI)	626
+k_Bacteria;p_Lentisphaerota;c_Unclassified Lentisphaerota;o_Unclassified Lentisphaerota	90875
+k_Bacteria;p_Mycoplasmatota;c_Mollicutes;o_Acholeplasmatales	451
+k_Bacteria;p_Mycoplasmatota;c_Mollicutes;o_Anaeroplasmatales	59
+k_Bacteria;p_Myxococcota;c_Myxococcia;o_Myxococcales	318
+k_Bacteria;p_Planctomycetota;c_Phycisphaerae;o_Phycisphaerae bacterium (no order in NCBI)	313
+k_Bacteria;p_Planctomycetota;c_Phycisphaerae;o_Sedimentisphaerales	53
+k_Bacteria;p_Planctomycetota;c_Planctomycetia;o_Planctomycetales	361
+k_Bacteria;p_Planctomycetota;c_Planctomycetia;o_Unclassified Planctomycetia	34
+k_Bacteria;p_Planctomycetota;c_Unclassified Planctomycetota;o_Unclassified Planctomycetota	283
+k_Bacteria;p_Pseudomonadota;c_Alphaproteobacteria;o_Alphaproteobacteria bacterium (no order in NCBI)	515
+k_Bacteria;p_Pseudomonadota;c_Alphaproteobacteria;o_Rhodospirillales	166
+k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria;o_Burkholderiales	500975
+k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria;o_Casimicrobiaceae (no order in NCBI)	26
+k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria;o_Nitrosomonadales	70
+k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria;o_Unclassified Betaproteobacteria	38
+k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Aeromonadales	2234
+k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Candidatus Competibacteraceae (no order in NCBI)	132
+k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Chromatiales	12
+k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Enterobacterales	1535
+k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Gammaproteobacteria bacterium (no order in NCBI)	2377
+k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Lysobacterales	127
+k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Methylococcales	129
+k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Moraxellales	25
+k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Pasteurellales	99
+k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Pseudomonadales	1298
+k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria;o_Unclassified Gammaproteobacteria	155
+k_Bacteria;p_Pseudomonadota;c_Pseudomonadota bacterium (no class in NCBI);o_Pseudomonadota bacterium (no order in NCBI)	96
+k_Bacteria;p_Pseudomonadota;c_Unclassified Pseudomonadota;o_Unclassified Pseudomonadota	1116
+k_Bacteria;p_Spirochaetota;c_Spirochaetia;o_Brachyspirales	150
+k_Bacteria;p_Spirochaetota;c_Spirochaetia;o_Spirochaetales	643
+k_Bacteria;p_Spirochaetota;c_Spirochaetia;o_Spirochaetia bacterium (no order in NCBI)	37
+k_Bacteria;p_Spirochaetota;c_Unclassified Spirochaetota;o_Unclassified Spirochaetota	35
+k_Bacteria;p_Synergistota;c_Synergistetes bacterium (no class in NCBI);o_Synergistetes bacterium (no order in NCBI)	92
+k_Bacteria;p_Synergistota;c_Synergistia;o_Synergistales	20677
+k_Bacteria;p_Thermodesulfobacteriota;c_Desulfovibrionia;o_Desulfovibrionales	138392
+k_Bacteria;p_Thermodesulfobacteriota;c_Syntrophia;o_Syntrophales	28
+k_Bacteria;p_Thermodesulfobacteriota;c_Unclassified Thermodesulfobacteriota;o_Unclassified Thermodesulfobacteriota	135
+k_Bacteria;p_Thermomicrobiota;c_Thermomicrobia;o_Thermomicrobiales	19
+k_Bacteria;p_Thermotogota;c_Thermotogae;o_Thermotogales	20
+k_Bacteria;p_Unclassified Bacteria;c_Unclassified Bacteria;o_Unclassified Bacteria	1527326
+k_Bacteria;p_Verrucomicrobiota;c_Opitutia;o_Opitutales	832799
+k_Bacteria;p_Verrucomicrobiota;c_Opitutia;o_Puniceicoccales	235439
+k_Bacteria;p_Verrucomicrobiota;c_Opitutia;o_Unclassified Opitutia	8344
+k_Bacteria;p_Verrucomicrobiota;c_Unclassified Verrucomicrobiota;o_Unclassified Verrucomicrobiota	31742
+k_Bacteria;p_Verrucomicrobiota;c_Verrucomicrobia bacterium (no class in NCBI);o_Verrucomicrobia bacterium (no order in NCBI)	3451
+k_Bacteria;p_Verrucomicrobiota;c_Verrucomicrobiia;o_Verrucomicrobiales	2756065
+k_Bacteria;p_Verrucomicrobiota;c_Verrucomicrobiota bacterium (no class in NCBI);o_Verrucomicrobiota bacterium (no order in NCBI)	3461
+k_Bacteria;p_bacterium 1XD21-13 (no phylum in NCBI);c_bacterium 1XD21-13 (no class in NCBI);o_bacterium 1XD21-13 (no order in NCBI)	27
+k_Bacteria;p_bacterium 210702-DFI.5.13 (no phylum in NCBI);c_bacterium 210702-DFI.5.13 (no class in NCBI);o_bacterium 210702-DFI.5.13 (no order in NCBI)	42
+k_Eukaryota;p_Apicomplexa;c_Aconoidasida;o_Haemosporida	648
+k_Eukaryota;p_Chordata;c_Homo sapiens (no class in NCBI);o_Homo sapiens (no order in NCBI)	213
+k_Eukaryota;p_Evosea;c_Mastigamoebida (no class in NCBI);o_Mastigamoebida	262
+k_Eukaryota;p_Mollusca;c_Gastropoda;o_Unclassified Gastropoda	251
+k_Eukaryota;p_Unclassified Eukaryota;c_Unclassified Eukaryota;o_Unclassified Eukaryota	416
+k_No CDS;p_No CDS;c_No CDS;o_No CDS	1219874
+k_Unclassified;p_Unclassified;c_Unclassified;o_Unclassified	4297288
+k_Unmapped;p_Unmapped;c_Unmapped;o_Unmapped	5900463
+k_Viruses;p_Bacteriophage sp. (no phylum in NCBI);c_Bacteriophage sp. (no class in NCBI);o_Bacteriophage sp. (no order in NCBI)	51157
+k_Viruses;p_Hofneiviricota;c_Faserviricetes;o_Tubulavirales	1526
+k_Viruses;p_Phage sp. ctIHi3 (no phylum in NCBI);c_Phage sp. ctIHi3 (no class in NCBI);o_Phage sp. ctIHi3 (no order in NCBI)	48
+k_Viruses;p_Phage sp. ctrsQ3 (no phylum in NCBI);c_Phage sp. ctrsQ3 (no class in NCBI);o_Phage sp. ctrsQ3 (no order in NCBI)	38
+k_Viruses;p_Unclassified Viruses;c_Unclassified Viruses;o_Unclassified Viruses	206696
+k_Viruses;p_Uroviricota;c_Caudoviricetes;o_Ackermannviridae (no order in NCBI)	24
+k_Viruses;p_Uroviricota;c_Caudoviricetes;o_Aliceevansviridae (no order in NCBI)	167
+k_Viruses;p_Uroviricota;c_Caudoviricetes;o_Caudoviricetes sp. (no order in NCBI)	263750
+k_Viruses;p_Uroviricota;c_Caudoviricetes;o_Crassvirales	3763
+k_Viruses;p_Uroviricota;c_Caudoviricetes;o_Herelleviridae (no order in NCBI)	74
+k_Viruses;p_Uroviricota;c_Caudoviricetes;o_Limdunavirus (no order in NCBI)	197
+k_Viruses;p_Uroviricota;c_Caudoviricetes;o_Skunavirus (no order in NCBI)	383
+k_Viruses;p_Uroviricota;c_Caudoviricetes;o_Unclassified Caudoviricetes	51932
+k_Viruses;p_virus sp. ctmTa7 (no phylum in NCBI);c_virus sp. ctmTa7 (no class in NCBI);o_virus sp. ctmTa7 (no order in NCBI)	61

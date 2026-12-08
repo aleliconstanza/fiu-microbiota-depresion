@@ -1,0 +1,2 @@
+file                                                                     format  type  num_seqs      sum_len  min_len  avg_len  max_len   Q1   Q2     Q3  sum_gap    N50  N50_num  Q20(%)  Q30(%)  AvgQual  GC(%)  sum_n
+/home/agalaz/sqm_pipeline/out/SRR16681829/01_assembly/contigs_500.fasta  FASTA   DNA     85,553  185,039,127      500  2,162.9  551,804  624  853  1,410        0  5,830    4,158       0       0        0  44.35      0

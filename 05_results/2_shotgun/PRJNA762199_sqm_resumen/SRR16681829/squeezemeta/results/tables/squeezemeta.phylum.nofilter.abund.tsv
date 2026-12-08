@@ -1,0 +1,26 @@
+	SRR16681829
+k_Archaea;p_Euryarchaeota	119
+k_Bacteria;p_Actinomycetota	598501
+k_Bacteria;p_Bacillota	39922251
+k_Bacteria;p_Bacteroidota	22158205
+k_Bacteria;p_Campylobacterota	2113
+k_Bacteria;p_Candidatus Saccharibacteria	413
+k_Bacteria;p_Candidatus Sumerlaeota	38
+k_Bacteria;p_Chloroflexota	111
+k_Bacteria;p_Myxococcota	45
+k_Bacteria;p_Pseudomonadota	474981
+k_Bacteria;p_Spirochaetota	28
+k_Bacteria;p_Synergistota	41
+k_Bacteria;p_Unclassified Bacteria	331442
+k_Bacteria;p_bacterium 1xD42-87 (no phylum in NCBI)	110
+k_Eukaryota;p_Chordata	95
+k_Eukaryota;p_Mucoromycota	60
+k_Eukaryota;p_Nematoda	65
+k_Eukaryota;p_Rotifera	32
+k_No CDS;p_No CDS	1257865
+k_Unclassified;p_Unclassified	1011343
+k_Unmapped;p_Unmapped	2480336
+k_Viruses;p_Bacteriophage sp. (no phylum in NCBI)	1646
+k_Viruses;p_Hofneiviricota	318
+k_Viruses;p_Unclassified Viruses	208783
+k_Viruses;p_Uroviricota	302407

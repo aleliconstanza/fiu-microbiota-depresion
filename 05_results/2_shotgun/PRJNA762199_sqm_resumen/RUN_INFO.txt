@@ -241,3 +241,30 @@ huellas_md5_scripts_sqm_pipeline:
   qc_gate.py  1a6e8787dcbb4b2d3594ddaf04f8047d
   tiempo_estimado.py  b169bb25373a60c2d883afca7a7fdf8d
 
+=== corrida 2026-12-08 19:54:00 ===
+fecha: 2026-12-08 19:54:00
+proyecto: PRJNA762199
+repo_commit: cc47a7d (con cambios sin commit)
+pipeline: sqm_pipeline (SqueezeMeta 1.8.0 parchado) en /home/agalaz/microbiota_depresion/sqm/sqm_pipeline
+instalacion_squeezemeta: /home/agalaz/microbiota_depresion/sqm/sqm180
+paquete: sqm_leftraru_v2.tar.gz  md5 8948a7f1bb7e91b1f2772d8fe0cd7140
+configuracion: recursos.conf (copia en esta carpeta)
+equipo: Leftraru (NLHPC)
+muestras: 4 (ver muestras.tsv)
+comando_recoleccion: python3 04_scripts/2_shotgun/04_recoger_sqm.py PRJNA762199
+no_incluido: archivos > 5 MB y secuencias (ver OMITIDOS.tsv)
+huellas_md5_scripts_sqm_pipeline:
+  descargar.sh  4096c241482204fd0ad3bc464bcff810
+  etapa_A.sh  ab326def9eed48cb64a5f7e21cf03d97
+  etapa_B.sh  a81f20742de1f4b0dfdf8de8d650344e
+  fastp_trim.sh  fa2c1e4b3fc6fb17524141dba4b15b17
+  iniciar.sh  a297844aa205ede425bd45af32e2f9bc
+  lanzador.sh  61ee686919f68d6d2bc73c996b5349f9
+  postproceso_B.sh  4d74ad5da648b1571355c6fd2f17566a
+  qc_check.sh  4fb225730d51c5243d671a1c0ffdad8e
+  resumen_recursos.sh  f3c03453163ed238f2773fc4d1d425e8
+  front_auto.py  ae7122bf96048b7f94f83f95b7fe50af
+  monitor.py  1ca6656884a6200b80388fe1c926c8f4
+  qc_gate.py  1a6e8787dcbb4b2d3594ddaf04f8047d
+  tiempo_estimado.py  b169bb25373a60c2d883afca7a7fdf8d
+
