@@ -1,0 +1,24 @@
+FRONT=15
+regla: ultima posicion (de las primeras 20) con desvio > 1.0 en R1 o R2, extendida mientras siga > 0.5; 1000000 lecturas por archivo; referencia = mediana pos. 30-140; ruido de fondo (mediana pos. 21-40) = 0.47
+AVISO: el sesgo llega a la posicion 20; se recorta el tope FRONT_MAX=15
+pos	desvio_R1	desvio_R2
+1	12.57	13.21  <- recortada
+2	8.10	7.72  <- recortada
+3	2.15	2.65  <- recortada
+4	8.01	8.02  <- recortada
+5	6.25	6.33  <- recortada
+6	8.36	8.54  <- recortada
+7	11.72	11.72  <- recortada
+8	4.14	4.69  <- recortada
+9	4.14	4.22  <- recortada
+10	4.95	4.87  <- recortada
+11	5.49	5.51  <- recortada
+12	3.77	4.20  <- recortada
+13	0.46	0.63  <- recortada
+14	0.92	0.92  <- recortada
+15	0.64	0.96  <- recortada
+16	0.34	0.73
+17	0.61	0.58
+18	0.60	0.98
+19	0.54	0.81
+20	0.33	0.52
