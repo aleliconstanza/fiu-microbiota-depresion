@@ -1,0 +1,16 @@
+2026-12-10_17:52:26 A:INICIO
+2026-12-10_17:52:26 A:fastp_inicio
+2026-12-10_17:59:40 A:fastp_fin
+2026-12-10_17:59:40 A:FRONT=12
+lecturas 87,113,132 -> 79,640,652 (91.4 %); Q30 0.950 -> 0.955; GC despues 45.0 %
+desvio maximo de composicion de bases (desde la pos. 1 de la lectura recortada, FRONT=12): 1.0 puntos (limite 3.0)
+adaptadores residuales (5 adaptadores, 600,000 lecturas): 0.000 % (limite 0.05 %)
+VEREDICTO: OK
+2026-12-10_17:59:42 A:QC_AUTO: OK
+2026-12-10_17:59:42 A:spades_inicio
+2026-12-10_21:02:59 A:spades_fin
+2026-12-10_21:03:00 A:contigs_filtrados
+contigs: 125,075; con algun adaptador (20 pb, ambas orientaciones): 85 = 0.068 %
+top: [('27F_rc', 44), ('27F', 28), ('V2f_rc', 14), ('V2f', 12), ('NGB00360.1_TruSeq_Illumina_PCR_Primer', 11)]
+VEREDICTO: OK (< 0,1 %)
+2026-12-10_21:04:30 A:FIN
