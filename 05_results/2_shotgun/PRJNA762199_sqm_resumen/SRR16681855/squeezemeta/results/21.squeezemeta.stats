@@ -1,0 +1,70 @@
+# Created by /home/agalaz/microbiota_depresion/sqm/sqm180/micromamba_root/envs/SqueezeMeta180/SqueezeMeta/scripts/21.stats.pl (SqueezeMeta), Sat Dec 12 05:13:29 2026
+# Run started for squeezemeta, Fri Dec 11 15:21:55 2026
+
+# Parameters
+Assembler: megahit
+Min length of contigs: 200
+Max evalue for Diamond search: 
+Min identity for Diamond COG/KEGG search: 
+
+#------------------- Statistics on reads
+#	Assembly	SRR16681855
+Number of reads	72939222	72939222
+Number of bases	9707699100	9707699100
+
+#------------------- Statistics on contigs
+#	Assembly
+Number of contigs	156517
+Total length	345426297
+Longest contig	622594
+Shortest contig	500
+N50	4623
+N90	743
+Contigs at superkingdom (k) rank	150727 (96.3%), in 4 superkingdoms
+Contigs at phylum (p) rank	147377 (94.2%), in 27 phyla
+Contigs at class (c) rank	137268 (87.7%), in 35 classes
+Contigs at order (o) rank	106453 (68.0%), in 49 orders
+Contigs at family (f) rank	83866 (53.6%), in 75 families
+Contigs at genus (g) rank	64258 (41.1%), in 217 genera
+Contigs at species (s) rank	30567 (19.5%), in 376 species
+Congruent	155979 (99.7%)
+Disparity >0	539 (0.3%)
+Disparity >= 0.25	282 (0.2%)
+
+Most abundant taxa	SRR16681855
+superkingdom	Bacteria
+phylum	Bacillota
+class	Clostridia
+order	Bacteroidales
+family	Bacteroidaceae
+genus	Bacteroides
+species	Bacteroides fragilis
+
+#------------------- Statistics on ORFs
+#	Assembly	SRR16681855
+Number of ORFs	430523	430472
+Number of rRNAs	427	427
+Number of tRNAs/tmRNAs	4573	4572
+ORFs by Aragorn	4573	4572
+ORFs by Prodigal	425523	425473
+ORFs by barrnap	427	427
+Orphans (no hits)	15731	15712
+No tax assigned (with hits)	12206	12204
+KEGG annotations	237282	237273
+COG annotations	346046	346028
+Pfam annotations	248452	248451
+
+#------------------- Statistics on bins
+#	metaWRAP
+Number of bins	65
+Complete >= 50%	63
+Complete >= 75%	49
+Complete >= 90%	29
+Contamination < 10%	65
+Contamination >= 50%	0
+Congruent bins	41
+Disparity >0	24
+Disparity >= 0.25	0
+Hi-qual bins (>90% complete,<10% contam)	29
+Good-qual bins (>75% complete,<10% contam)	49
+

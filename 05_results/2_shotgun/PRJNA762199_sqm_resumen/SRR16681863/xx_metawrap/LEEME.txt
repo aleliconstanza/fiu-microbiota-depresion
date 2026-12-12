@@ -1,0 +1,4 @@
+MAGs refinados con MetaWRAP bin_refinement - muestra SRR16681863
+numero de MAGs: 38
+origen (no se borra): /home/agalaz/sqm_pipeline/out/SRR16681863/squeezemeta/intermediate/binners/metawrap
+contenido: metawrap_*_bins/ (fasta de cada MAG), *.stats (completitud/contaminacion), figures/, refiner_used.txt

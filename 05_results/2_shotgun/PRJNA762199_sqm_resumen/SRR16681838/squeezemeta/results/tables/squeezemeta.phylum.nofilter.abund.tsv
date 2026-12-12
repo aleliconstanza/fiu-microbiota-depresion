@@ -1,0 +1,56 @@
+	SRR16681838
+k_Archaea;p_Candidatus Thermoplasmatota	112732
+k_Archaea;p_Euryarchaeota	433589
+k_Archaea;p_Nanoarchaeota	28
+k_Archaea;p_Unclassified Archaea	2906
+k_Bacteria;p_Acidobacteriota	20
+k_Bacteria;p_Actinomycetota	1164987
+k_Bacteria;p_Bacillota	44878927
+k_Bacteria;p_Bacteroidota	17637812
+k_Bacteria;p_Campylobacterota	1783
+k_Bacteria;p_Candidatus Rokuibacteriota	34
+k_Bacteria;p_Candidatus Scatousia (no phylum in NCBI)	195
+k_Bacteria;p_Chlamydiota	2429
+k_Bacteria;p_Chloroflexota	13
+k_Bacteria;p_Cyanobacteriota	35
+k_Bacteria;p_Dictyoglomota	21
+k_Bacteria;p_Fusobacteriota	164
+k_Bacteria;p_Gemmatimonadota	97
+k_Bacteria;p_Lentisphaerota	152
+k_Bacteria;p_Mycoplasmatota	556
+k_Bacteria;p_Myxococcota	60
+k_Bacteria;p_Nitrospinota	48
+k_Bacteria;p_Planctomycetota	21
+k_Bacteria;p_Pseudomonadota	275314
+k_Bacteria;p_Spirochaetota	352
+k_Bacteria;p_Synergistota	182
+k_Bacteria;p_Thermodesulfobacteriota	222286
+k_Bacteria;p_Thermotogota	20
+k_Bacteria;p_Unclassified Bacteria	739504
+k_Bacteria;p_Verrucomicrobiota	186
+k_Bacteria;p_bacterium 210702-DFI.5.13 (no phylum in NCBI)	185
+k_Bacteria;p_bacterium 210820-DFI.6.37 (no phylum in NCBI)	18
+k_Eukaryota;p_Apicomplexa	565
+k_Eukaryota;p_Arthropoda	85
+k_Eukaryota;p_Ascomycota	204
+k_Eukaryota;p_Basidiomycota	29
+k_Eukaryota;p_Bigyra (no phylum in NCBI)	112555
+k_Eukaryota;p_Blastocladiomycota	20
+k_Eukaryota;p_Chordata	646
+k_Eukaryota;p_Dinophyceae (no phylum in NCBI)	46
+k_Eukaryota;p_Euglenozoa	60
+k_Eukaryota;p_Evosea	83
+k_Eukaryota;p_Nematoda	25
+k_Eukaryota;p_Oomycota	325
+k_Eukaryota;p_Streptophyta	137
+k_Eukaryota;p_Unclassified Eukaryota	3689
+k_No CDS;p_No CDS	915587
+k_Unclassified;p_Unclassified	1781490
+k_Unmapped;p_Unmapped	5319919
+k_Viruses;p_Bacteriophage sp. (no phylum in NCBI)	73799
+k_Viruses;p_Hofneiviricota	422
+k_Viruses;p_MELD virus sp. (no phylum in NCBI)	411
+k_Viruses;p_Phixviricota	3039
+k_Viruses;p_Unclassified Viruses	192185
+k_Viruses;p_Uroviricota	224109
+k_Viruses;p_virus sp. ctmTa7 (no phylum in NCBI)	36

@@ -1,0 +1,16 @@
+2026-12-10_17:53:29 A:INICIO
+2026-12-10_17:53:29 A:fastp_inicio
+2026-12-10_18:04:03 A:fastp_fin
+2026-12-10_18:04:03 A:FRONT=12
+lecturas 88,956,244 -> 82,122,478 (92.3 %); Q30 0.945 -> 0.950; GC despues 47.4 %
+desvio maximo de composicion de bases (desde la pos. 1 de la lectura recortada, FRONT=12): 0.9 puntos (limite 3.0)
+adaptadores residuales (5 adaptadores, 600,000 lecturas): 0.000 % (limite 0.05 %)
+VEREDICTO: OK
+2026-12-10_18:04:05 A:QC_AUTO: OK
+2026-12-10_18:04:05 A:spades_inicio
+2026-12-10_21:29:33 A:spades_fin
+2026-12-10_21:29:34 A:contigs_filtrados
+contigs: 96,662; con algun adaptador (20 pb, ambas orientaciones): 71 = 0.073 %
+top: [('27F_rc', 42), ('27F', 21), ('V2f_rc', 11), ('V2f', 9), ('PrefixPE_TruSeq3/2_rc', 3)]
+VEREDICTO: OK (< 0,1 %)
+2026-12-10_21:30:50 A:FIN

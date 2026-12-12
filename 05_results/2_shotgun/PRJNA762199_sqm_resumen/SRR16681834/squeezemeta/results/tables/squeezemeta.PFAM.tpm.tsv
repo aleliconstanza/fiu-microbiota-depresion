@@ -1,0 +1,1688 @@
+	SRR16681834
+PF00004 [ATPase family associated with various cellular activities (AAA)]	2088.217228166911
+PF00005 [ABC transporter]	13086.363739155726
+PF00006 [ATP synthase alpha/beta family, nucleotide-binding domain]	1112.27438013838
+PF00022 [Actin]	5.852494713388866
+PF00023 [Ankyrin repeat]	58.21271174491175
+PF00027 [Cyclic nucleotide-binding domain]	245.26261076358355
+PF00033 [Cytochrome b/b6/petB]	0.8671433646862613
+PF00034 [Cytochrome c]	0.572478740870313
+PF00035 [Double-stranded RNA binding motif]	183.43590502099963
+PF00106 [short chain dehydrogenase]	1559.7075792421394
+PF00107 [Zinc-binding dehydrogenase]	269.67792071235726
+PF00115 [Cytochrome C and Quinol oxidase polypeptide I]	3.061644984564116
+PF00118 [TCP-1/cpn60 chaperonin family]	309.1023144488162
+PF00119 [ATP synthase A chain]	319.09438415601517
+PF00128 [Alpha amylase, catalytic domain]	1382.2312672747323
+PF00135 [Carboxylesterase family]	144.50264261680763
+PF00136 [DNA polymerase family B]	3.0328767665495184
+PF00137 [ATP synthase subunit C]	510.84430190776357
+PF00144 [Beta-lactamase]	405.34340104817204
+PF00145 [C-5 cytosine-specific DNA methylase]	610.5861697627123
+PF00150 [Cellulase (glycosyl hydrolase family 5)]	354.6170104458996
+PF00155 [Aminotransferase class I and II]	2134.976651132763
+PF00166 [Chaperonin 10 Kd subunit]	292.7233242753311
+PF00171 [Aldehyde dehydrogenase family]	382.62662778388955
+PF00173 [Cytochrome b5-like Heme/Steroid binding domain]	0.5914709265863898
+PF00186 [Dihydrofolate reductase]	206.25284718243654
+PF00188 [Cysteine-rich secretory protein family]	102.284088060123
+PF00194 [Eukaryotic-type carbonic anhydrase]	0.6165777283703049
+PF00198 [2-oxoacid dehydrogenases acyltransferase (catalytic domain)]	41.35298596073931
+PF00199 [Catalase]	23.107694672778504
+PF00202 [Aminotransferase class-III]	542.6865056674028
+PF00204 [DNA gyrase B]	459.0738693804146
+PF00207 [Alpha-2-macroglobulin family]	66.25633164597738
+PF00216 [Bacterial DNA-binding protein]	624.7451941165565
+PF00217 [ATP:guanido phosphotransferase, C-terminal catalytic domain]	18.25928364193785
+PF00226 [DnaJ domain]	520.5300423500347
+PF00231 [ATP synthase]	349.4159071967038
+PF00245 [Alkaline phosphatase]	152.27357544005082
+PF00248 [Aldo/keto reductase family]	941.2753729311437
+PF00266 [Aminotransferase class-V]	997.2979491114927
+PF00270 [DEAD/DEAH box helicase]	1626.973612669241
+PF00285 [Citrate synthase, C-terminal domain]	317.46645719085524
+PF00289 [Biotin carboxylase, N-terminal domain]	217.11895059220763
+PF00296 [Luciferase-like monooxygenase]	12.117736391755368
+PF00302 [Chloramphenicol acetyltransferase]	146.89940134438638
+PF00306 [ATP synthase alpha/beta chain, C terminal domain]	291.23248594160833
+PF00308 [Bacterial dnaA  protein]	239.18674532624394
+PF00313 ['Cold-shock' DNA-binding domain]	179.71892088732253
+PF00324 [Amino acid permease]	359.0342136291713
+PF00325 [Bacterial regulatory proteins, crp family]	2.538401227604034
+PF00329 [Respiratory-chain NADH dehydrogenase, 30 Kd subunit]	64.88912215137739
+PF00330 [Aconitase family (aconitate hydratase)]	532.5149528995951
+PF00346 [Respiratory-chain NADH dehydrogenase, 49 Kd subunit]	77.61378197016317
+PF00364 [Biotin-requiring enzyme]	555.6661017793314
+PF00383 [Cytidine and deoxycytidylate deaminase zinc-binding region]	902.2374629014797
+PF00389 [D-isomer specific 2-hydroxyacid dehydrogenase, catalytic domain]	621.4601399681305
+PF00393 [6-phosphogluconate dehydrogenase, C-terminal domain]	67.14592286207885
+PF00401 [ATP synthase, Delta/Epsilon chain, long alpha-helix domain]	205.59418600080144
+PF00404 [Dockerin type I repeat]	81.97458368737846
+PF00406 [Adenylate kinase]	247.50252199005587
+PF00425 [chorismate binding enzyme]	274.6522255956915
+PF00430 [ATP synthase B/B' CF(0)]	325.5484614285129
+PF00441 [Acyl-CoA dehydrogenase, C-terminal domain]	190.26655445298402
+PF00455 [DeoR C terminal sensor domain]	343.13536296247935
+PF00476 [DNA polymerase family A]	291.0473150081753
+PF00490 [Delta-aminolevulinic acid dehydratase]	69.8553979124784
+PF00491 [Arginase family]	99.83819462617006
+PF00501 [AMP-binding enzyme]	1142.4950727222304
+PF00510 [Cytochrome c oxidase subunit III]	2.979829009603267
+PF00514 [Armadillo/beta-catenin-like repeat]	3.226803708891575
+PF00521 [DNA gyrase/topoisomerase IV, subunit A]	584.4466686656419
+PF00528 [Binding-protein-dependent transport system inner membrane component]	4956.500339791782
+PF00529 [HlyD membrane-fusion protein of T1SS]	17.81473637209951
+PF00533 [BRCA1 C Terminus (BRCT) domain]	183.00117266356293
+PF00553 [Cellulose binding domain]	47.65260019833361
+PF00561 [alpha/beta hydrolase fold]	381.6020647353951
+PF00571 [CBS domain]	1041.431710228354
+PF00574 [Clp protease]	470.9672657754037
+PF00578 [AhpC/TSA family]	809.9671804735068
+PF00583 [Acetyltransferase (GNAT) family]	1364.4992117893335
+PF00586 [AIR synthase related protein, N-terminal domain]	373.14216547250885
+PF00596 [Class II Aldolase and Adducin N-terminal domain]	401.0305490109262
+PF00664 [ABC transporter transmembrane region]	2453.686817584568
+PF00668 [Condensation domain]	133.56574310276696
+PF00670 [S-adenosyl-L-homocysteine hydrolase, NAD binding domain]	54.88751038474821
+PF00684 [DnaJ central domain]	198.90971587690572
+PF00686 [Starch binding domain]	55.61616645387254
+PF00689 [Cation transporting ATPase, C-terminus]	252.42679921590235
+PF00690 [Cation transporter/ATPase, N-terminus]	196.39763232371942
+PF00694 [Aconitase C-terminal domain]	324.87458421212966
+PF00696 [Amino acid kinase family]	1055.867994663067
+PF00698 [Acyl transferase domain]	233.20602775925272
+PF00701 [Dihydrodipicolinate synthetase family]	450.27403775732813
+PF00708 [Acylphosphatase]	140.5679656968179
+PF00709 [Adenylosuccinate synthetase]	351.237214691241
+PF00710 [Asparaginase, N-terminal]	216.50908038896222
+PF00712 [DNA polymerase III beta subunit, N-terminal domain]	239.13499766731158
+PF00725 [3-hydroxyacyl-CoA dehydrogenase, C-terminal domain]	93.81297870262422
+PF00731 [AIR carboxylase]	259.04115314733644
+PF00733 [Asparagine synthase]	270.2088309961868
+PF00764 [Arginosuccinate synthase]	224.81668786094528
+PF00772 [DnaB-like helicase N terminal domain]	247.17090140354415
+PF00781 [Diacylglycerol kinase catalytic domain]	309.11225886888695
+PF00782 [Dual specificity phosphatase, catalytic domain]	2.6675910565452114
+PF00793 [DAHP synthetase I family]	413.0287407693833
+PF00795 [Carbon-nitrogen hydrolase]	593.0872590805426
+PF00797 [N-acetyltransferase]	5.6737866067164
+PF00842 [Alanine racemase, C-terminal domain]	242.60266658692808
+PF00871 [Acetokinase family]	326.96038401679965
+PF00873 [AcrB/AcrD/AcrF family]	1545.5342408810834
+PF00885 [6,7-dimethyl-8-ribityllumazine synthase]	185.4632878888298
+PF00908 [dTDP-4-dehydrorhamnose 3,5-epimerase]	295.974101586172
+PF00909 [Ammonium Transporter Family]	263.0632312513478
+PF00926 [3,4-dihydroxy-2-butanone 4-phosphate synthase]	215.66190911972183
+PF00930 [Dipeptidyl peptidase IV (DPP IV) N-terminal region]	333.37882895740313
+PF00936 [BMC domain]	226.46749235707185
+PF00942 [Cellulose binding domain]	1.1197206937291053
+PF00950 [ABC 3 transport family]	181.52754018978274
+PF00962 [Adenosine/AMP deaminase]	50.25920406380615
+PF00963 [Cohesin domain]	5.840494587745014
+PF00986 [DNA gyrase B subunit, carboxyl terminus]	408.32459136437456
+PF00988 [Carbamoyl-phosphate synthase small chain, CPSase domain]	208.94876010793053
+PF01027 [Inhibitor of apoptosis-promoting Bax1]	69.48584532241755
+PF01035 [6-O-methylguanine DNA methyltransferase, DNA binding domain]	339.3996974297623
+PF01037 [Lrp/AsnC ligand binding domain]	370.65363812753196
+PF01039 [Carboxyl transferase domain]	533.9196928240643
+PF01041 [DegT/DnrJ/EryC1/StrS aminotransferase family]	559.4710602401245
+PF01053 [Cys/Met metabolism PLP-dependent enzyme]	649.8843125856725
+PF01061 [ABC-2 type transporter]	349.69936383669824
+PF01062 [Bestrophin, RFP-TM, chloride channel]	3.3272918845993114
+PF01063 [Amino-transferase class IV]	306.1927072418951
+PF01066 [CDP-alcohol phosphatidyltransferase]	385.6570606257327
+PF01068 [ATP dependent DNA ligase domain]	27.86713040389405
+PF01073 [3-beta hydroxysteroid dehydrogenase/isomerase family]	816.8997708278433
+PF01081 [KDPG and KHG aldolase]	158.8141594939282
+PF01094 [Receptor family ligand binding region]	126.4047660980909
+PF01112 [Asparaginase]	32.03882078823747
+PF01113 [Dihydrodipicolinate reductase, N-terminus]	204.76806279416795
+PF01119 [DNA mismatch repair protein, C-terminal domain]	180.25717088602977
+PF01120 [Alpha-L-fucosidase]	420.832414641312
+PF01121 [Dephospho-CoA kinase]	206.97849316723972
+PF01144 [Coenzyme A transferase]	72.20395889564493
+PF01145 [SPFH domain / Band 7 family]	444.8873753393413
+PF01148 [Cytidylyltransferase family]	242.48537615691393
+PF01168 [Alanine racemase, N-terminal domain]	456.93584451294447
+PF01171 [PP-loop family]	465.7940907052016
+PF01177 [Asp/Glu/Hydantoin racemase]	277.1116064111291
+PF01179 [Copper amine oxidase, enzyme domain]	2.2010340813408535
+PF01180 [Dihydroorotate dehydrogenase]	301.44003939085627
+PF01212 [Beta-eliminating lyase]	205.5660286022298
+PF01218 [Coproporphyrinogen III oxidase]	3.4374837517591805
+PF01219 [Prokaryotic diacylglycerol kinase]	116.47733441097651
+PF01220 [Dehydroquinase class II]	139.1767375743601
+PF01256 [Carbohydrate kinase]	215.00548944779962
+PF01257 [Thioredoxin-like [2Fe-2S] ferredoxin]	90.27517512319645
+PF01261 [Xylose isomerase-like TIM barrel]	687.5748719316708
+PF01262 [Alanine dehydrogenase/PNT, C-terminal domain]	74.50986345099962
+PF01263 [Aldose 1-epimerase]	634.7896824464199
+PF01264 [Chorismate synthase]	245.61936854370452
+PF01266 [FAD dependent oxidoreductase]	444.4373103211018
+PF01295 [Adenylate cyclase, class-I]	3.7058691388729663
+PF01311 [Bacterial export proteins, family 1]	66.35625754890357
+PF01312 [FlhB HrpN YscU SpaS Family]	114.29880806380018
+PF01313 [Bacterial export proteins, family 3]	70.40709413737966
+PF01314 [Aldehyde ferredoxin oxidoreductase, domains 2 & 3]	28.000433055691847
+PF01315 [Aldehyde oxidase and xanthine dehydrogenase, a/b hammerhead domain]	159.87183410614188
+PF01316 [Arginine repressor, DNA binding domain]	204.35628058707647
+PF01321 [Creatinase/Prolidase N-terminal domain]	216.98594168798817
+PF01323 [DSBA-like thioredoxin domain]	13.609249264655471
+PF01337 [Barstar (barnase inhibitor)]	13.245749756048502
+PF01339 [CheB methylesterase]	49.59132658404757
+PF01345 [Domain of unknown function DUF11]	78.81167112818447
+PF01367 [5'-3' exonuclease, C-terminal SAM fold]	212.1832364979029
+PF01368 [DHH family]	672.8302817178654
+PF01391 [Collagen triple helix repeat (20 copies)]	49.29047443202174
+PF01400 [Astacin (Peptidase family M12A)]	0.9638472164652925
+PF01425 [Amidase]	166.89733921268083
+PF01442 [Apolipoprotein A1/A4/E domain]	6.80855305066275
+PF01453 [D-mannose binding lectin]	1.1609336326486346
+PF01467 [Cytidylyltransferase-like]	585.415802559927
+PF01473 [Putative cell wall binding repeat]	165.19281144573256
+PF01487 [Type I 3-dehydroquinase]	101.03945740660482
+PF01510 [N-acetylmuramoyl-L-alanine amidase]	427.5335890132263
+PF01512 [Respiratory-chain NADH dehydrogenase 51 Kd subunit]	300.0174019802639
+PF01520 [N-acetylmuramoyl-L-alanine amidase]	652.6952601024623
+PF01526 [Tn3 transposase DDE domain]	7.983915316156948
+PF01544 [CorA-like Mg2+ transporter protein]	231.33154504603448
+PF01545 [Cation efflux family]	290.223285525394
+PF01548 [Transposase]	676.1344732627306
+PF01553 [Acyltransferase]	480.1118505698919
+PF01556 [DnaJ C terminal domain]	338.9148398766652
+PF01578 [Cytochrome C assembly protein]	103.68814979854263
+PF01583 [Adenylylsulphate kinase]	61.988387393879826
+PF01584 [CheW-like domain]	191.94500073296462
+PF01591 [6-phosphofructo-2-kinase]	1.1875609003091345
+PF01593 [Flavin containing amine oxidoreductase]	28.42310205040507
+PF01594 [AI-2E family transporter]	499.387513919048
+PF01595 [Domain of unknown function DUF21]	352.50719946333584
+PF01609 [Transposase DDE domain]	1109.2229088146453
+PF01610 [Transposase]	194.68377364503363
+PF01612 [3'-5' exonuclease]	168.5148414965158
+PF01633 [Choline/ethanolamine kinase]	43.66364405124355
+PF01636 [Phosphotransferase enzyme family]	197.3035932749357
+PF01637 [ATPase domain predominantly from Archaea]	120.82519075805125
+PF01643 [Acyl-ACP thioesterase]	176.65333790740232
+PF01648 [4'-phosphopantetheinyl transferase superfamily]	152.12159629393273
+PF01653 [NAD-dependent DNA ligase adenylation domain]	251.1601821663907
+PF01654 [Cytochrome bd terminal oxidase subunit I]	89.12352393465513
+PF01656 [CobQ/CobB/MinD/ParA nucleotide binding domain]	1516.0375837362271
+PF01678 [Diaminopimelate epimerase]	245.10107732021967
+PF01693 [Caulimovirus viroplasmin]	132.99534872253545
+PF01712 [Deoxynucleoside kinase]	16.346639390273133
+PF01722 [BolA-like protein]	8.522130222391699
+PF01738 [Dienelactone hydrolase family]	9.416497513348009
+PF01739 [CheR methyltransferase, SAM binding domain]	68.85661993759484
+PF01757 [Acyltransferase family]	839.2556970996296
+PF01761 [3-dehydroquinate synthase]	226.01194933199426
+PF01791 [DeoC/LacD family aldolase]	236.73431391164857
+PF01808 [AICARFT/IMPCHase bienzyme]	283.64693876086574
+PF01812 [5-formyltetrahydrofolate cyclo-ligase family]	211.18152859155936
+PF01813 [ATP synthase subunit D ]	143.08440858665642
+PF01817 [Chorismate mutase type II]	263.94427661090435
+PF01820 [D-ala D-ala ligase N-terminus]	231.30316220348175
+PF01842 [ACT domain]	290.2699314886769
+PF01845 [CcdB protein]	10.528823406006484
+PF01861 [Protein of unknown function DUF43]	2.8825529330153055
+PF01864 [CDP-archaeol synthase]	0.38637884058739397
+PF01866 [Putative diphthamide synthesis protein]	0.17060883870092716
+PF01867 [CRISPR associated protein Cas1]	196.5502788115282
+PF01869 [BadF/BadG/BcrA/BcrD ATPase family]	303.39703724176405
+PF01871 [AMMECR1]	10.156453923837802
+PF01874 [ATP:dephospho-CoA triphosphoribosyl transferase ]	13.042871628034147
+PF01880 [Desulfoferrodoxin]	98.07815217219877
+PF01881 [CRISPR associated protein Cas6]	25.364496761841764
+PF01888 [CbiD]	144.0118433605057
+PF01890 [Cobalamin synthesis G C-terminus]	120.67588257977435
+PF01891 [Cobalt uptake substrate-specific transmembrane region]	31.311133335844588
+PF01902 [Diphthamide synthase]	12.828766110078673
+PF01903 [CbiX]	9.256724558101924
+PF01905 [CRISPR-associated negative auto-regulator DevR/Csa2]	15.523046450370934
+PF01916 [Deoxyhypusine synthase]	0.8825159698637214
+PF01923 [Cobalamin adenosyltransferase]	141.9457244798103
+PF01928 [CYTH domain]	93.68481580563558
+PF01930 [Domain of unknown function DUF83]	65.77819835128894
+PF01933 [Uncharacterised protein family UPF0052]	21.059776707622575
+PF01937 [Protein of unknown function DUF89]	4.852619540918361
+PF01941 [S-adenosylmethionine synthetase (AdoMet synthetase)]	0.3374198779102241
+PF01955 [Adenosylcobinamide amidohydrolase]	6.216719578687007
+PF01958 [Domain of unknown function DUF108]	24.139515172682046
+PF01959 [3-dehydroquinate synthase (EC 4.6.1.3)]	2.6207829513368273
+PF01960 [ArgJ family]	186.377693984291
+PF01965 [DJ-1/PfpI family]	285.99568477514765
+PF01976 [Protein of unknown function DUF116]	4.300764475585872
+PF01979 [Amidohydrolase family]	906.1292425490851
+PF01983 [Guanylyl transferase CofC like]	0.24814107762168186
+PF01985 [CRS1 / YhbY (CRM) domain]	151.52619917883789
+PF01987 [Mitochondrial biogenesis AIM24]	85.73346025140154
+PF01989 [Protein of unknown function DUF126]	3.510718086026838
+PF01990 [ATP synthase (F/14-kDa) subunit]	81.73075758133152
+PF02001 [Protein of unknown function  DUF134]	128.6832236508639
+PF02012 [BNR/Asp-box repeat]	13.327932241058313
+PF02018 [Carbohydrate binding domain]	41.737146204109095
+PF02028 [BCCT, betaine/carnitine/choline family transporter]	67.91706499336374
+PF02040 [Arsenical pump membrane protein]	33.5246368047322
+PF02085 [Class III cytochrome C family]	7.842436018745106
+PF02096 [60Kd inner membrane protein]	286.68977019696
+PF02222 [ATP-grasp domain]	243.83871477868814
+PF02224 [Cytidylate kinase]	223.41925410985758
+PF02230 [Phospholipase/Carboxylesterase]	30.360188289023384
+PF02237 [Biotin protein ligase C terminal domain]	18.221786470862156
+PF02261 [Aspartate decarboxylase]	150.9928974402675
+PF02272 [DHHA1 domain]	430.3470788385824
+PF02274 [Amidinotransferase]	25.03009076586424
+PF02275 [Linear amide C-N hydrolases, choloylglycine hydrolase family]	269.954492796506
+PF02277 [Phosphoribosyltransferase]	176.5032396137283
+PF02283 [Cobinamide kinase / cobinamide phosphate guanyltransferase]	197.36312842881864
+PF02293 [AmiS/UreI family transporter]	18.749465753130814
+PF02310 [B12 binding domain]	388.3488857641953
+PF02311 [AraC-like ligand binding domain]	521.4488496372891
+PF02322 [Cytochrome bd terminal oxidase subunit II]	80.48816281040153
+PF02335 [Cytochrome c552]	36.23760002291209
+PF02348 [Cytidylyltransferase]	219.17506414429906
+PF02353 [Mycolic acid cyclopropane synthetase]	38.12083234119212
+PF02361 [Cobalt transport protein]	384.54011745326375
+PF02368 [Bacterial Ig-like domain (group 2)]	507.72806103044365
+PF02369 [Bacterial Ig-like domain (group 1)]	16.27378811130781
+PF02374 [Anion-transporting ATPase]	16.54179740340692
+PF02397 [Bacterial sugar transferase]	767.1930818920745
+PF02413 [Caudovirales tail fibre assembly protein, lambda gpK]	24.070423594314672
+PF02415 [Chlamydia polymorphic membrane protein (Chlamydia_PMP) repeat]	10.996647148097633
+PF02417 [Chromate transporter]	468.5736258543904
+PF02424 [ApbE family]	313.0331113310838
+PF02457 [DisA bacterial checkpoint controller nucleotide-binding]	213.2664404929193
+PF02464 [Competence-damaged protein]	179.8068244706688
+PF02481 [DNA recombination-mediator protein A]	269.5246648600443
+PF02485 [Core-2/I-Branching enzyme]	54.05910377081307
+PF02492 [CobW/HypB/UreG, nucleotide-binding domain]	358.6697002326749
+PF02498 [BRO family, N-terminal domain]	214.2742170906756
+PF02514 [CobN/Magnesium Chelatase]	126.80965442757814
+PF02515 [CoA-transferase family III]	51.85023882146925
+PF02522 [Aminoglycoside 3-N-acetyltransferase]	32.21034861514163
+PF02537 [CrcB-like protein, Camphor Resistance (CrcB)]	174.13706633492905
+PF02543 [Carbamoyltransferase N-terminus]	1.0018377965230478
+PF02550 [Acetyl-CoA hydrolase/transferase N-terminal domain]	138.8861729690671
+PF02551 [Acyl-CoA thioesterase]	14.36411564171607
+PF02553 [Cobalt transport protein component CbiN]	9.463263009699064
+PF02554 [Carbon starvation protein CstA]	301.6289496464453
+PF02558 [Ketopantoate reductase PanE/ApbA]	164.67049940004367
+PF02559 [CarD-like/TRCF domain]	273.15904015755183
+PF02560 [Cyanate lyase C-terminal domain]	4.550137728153729
+PF02570 [Precorrin-8X methylmutase]	156.02827889732546
+PF02571 [Precorrin-6x reductase CbiJ/CobK]	147.68876416977045
+PF02572 [ATP:corrinoid adenosyltransferase BtuR/CobO/CobP]	144.86736909160794
+PF02577 [Bifunctional nuclease]	55.583650575239815
+PF02578 [Multi-copper polyphenol oxidoreductase laccase]	180.55353320022294
+PF02594 [Uncharacterised ACR, YggU family COG1872]	14.792023272090804
+PF02596 [Uncharacterised ArCR, COG2043]	27.410420562112623
+PF02599 [Global regulator protein family]	179.76414904419306
+PF02600 [Disulfide bond formation protein DsbB]	4.473223524295543
+PF02607 [B12 binding domain]	217.72117191014937
+PF02608 [ABC transporter substrate-binding protein PnrA-like]	238.89107628818425
+PF02610 [L-arabinose isomerase]	138.50736656828633
+PF02611 [CDP-diacylglycerol pyrophosphatase]	3.909785886896248
+PF02617 [ATP-dependent Clp protease adaptor protein ClpS]	40.21612120636907
+PF02622 [Uncharacterized ACR, COG1678]	53.858098192433395
+PF02626 [Carboxyltransferase domain, subdomain A and B ]	40.66245474212376
+PF02627 [Carboxymuconolactone decarboxylase family]	236.43004329025825
+PF02629 [CoA binding domain]	207.40298302598904
+PF02632 [BioY family]	196.03575752138659
+PF02633 [Creatinine amidohydrolase]	66.85300248934148
+PF02635 [DsrE/DsrF-like family]	11.168138258722275
+PF02639 [Uncharacterized BCR, YaiI/YqxD family COG1671]	105.8237553956938
+PF02641 [Uncharacterized ACR, COG1993]	1.0438219065481145
+PF02643 [Uncharacterized ACR, COG1430]	13.702742834683
+PF02645 [Uncharacterised protein, DegV family COG1307]	558.862785657047
+PF02653 [Branched-chain amino acid transport system / permease component]	1078.4502190483845
+PF02654 [Cobalamin-5-phosphate synthase]	151.9875596352901
+PF02655 [ATP-grasp domain]	97.40008465628274
+PF02656 [Domain of unknown function (DUF202)]	10.220846549888055
+PF02673 [Bacitracin resistance protein BacA]	272.63809941320403
+PF02674 [Colicin V production protein]	173.6857811404372
+PF02675 [S-adenosylmethionine decarboxylase ]	22.373585919919353
+PF02681 [Divergent PAP2 family]	54.46952325569413
+PF02682 [Carboxyltransferase domain, subdomain C and D]	34.23001116305871
+PF02683 [Cytochrome C biogenesis protein transmembrane region]	65.29139821108326
+PF02698 [DUF218 domain]	158.8842988714695
+PF02727 [Copper amine oxidase, N2 domain]	2.2010340813408535
+PF02728 [Copper amine oxidase, N3 domain]	2.2010340813408535
+PF02730 [Aldehyde ferredoxin oxidoreductase, N-terminal domain]	30.02263546639492
+PF02733 [Dak1 domain]	54.03909214646714
+PF02734 [DAK2 domain]	159.5433298389434
+PF02737 [3-hydroxyacyl-CoA dehydrogenase, NAD binding domain]	94.90266058272006
+PF02739 [5'-3' exonuclease, N-terminal resolvase-like domain]	243.10839596009626
+PF02743 [Cache domain]	174.20112501367547
+PF02754 [Cysteine-rich domain]	92.2125556996196
+PF02767 [DNA polymerase III beta subunit, central domain]	229.9221538354263
+PF02768 [DNA polymerase III beta subunit, C-terminal domain]	231.5944554218601
+PF02769 [AIR synthase related protein, C-terminal domain]	571.9584129681075
+PF02770 [Acyl-CoA dehydrogenase, middle domain]	171.06201979193955
+PF02771 [Acyl-CoA dehydrogenase, N-terminal domain]	178.3853681029539
+PF02785 [Biotin carboxylase C-terminal domain]	182.56989265527608
+PF02786 [Carbamoyl-phosphate synthase L chain, ATP binding domain]	474.72533495539875
+PF02787 [Carbamoyl-phosphate synthetase large chain, oligomerisation domain]	215.31575943219812
+PF02805 [Metal binding domain of Ada]	11.345487773611657
+PF02806 [Alpha amylase, C-terminal all-beta domain]	237.81579033359858
+PF02823 [ATP synthase, Delta/Epsilon chain, beta-sandwich domain]	324.2878641596337
+PF02826 [D-isomer specific 2-hydroxyacid dehydrogenase, NAD binding domain]	669.3519545024901
+PF02829 [3H domain]	118.60955020579762
+PF02833 [DHHA2 domain]	105.4389134815869
+PF02839 [Carbohydrate binding domain]	14.300366152664356
+PF02861 [Clp amino terminal domain, pathogenicity island component]	318.43826086554344
+PF02863 [Arginine repressor, C-terminal domain]	199.955058545262
+PF02872 [5'-nucleotidase, C-terminal domain]	202.06228283476725
+PF02874 [ATP synthase alpha/beta family, beta-barrel domain]	592.9347446841199
+PF02903 [Alpha amylase, N-terminal ig-like domain]	68.75226759689943
+PF02916 [DNA polymerase processivity factor]	0.552301285644443
+PF02922 [Carbohydrate-binding module 48 (Isoamylase N-terminal domain)]	323.10641937661967
+PF02927 [Cellulase N-terminal ig-like domain]	68.20015597655666
+PF02929 [Beta galactosidase small chain]	640.6643264119849
+PF03008 [Archaea bacterial proteins of unknown function]	111.06555838015558
+PF03050 [Transposase IS66 family ]	708.5517633755795
+PF03061 [Thioesterase superfamily]	237.52610721752947
+PF03091 [CutA1 divalent ion tolerance protein]	13.775598821047529
+PF03099 [Biotin/lipoate A/B protein ligase family]	263.61017333366834
+PF03100 [CcmE]	8.056757576236233
+PF03104 [DNA polymerase family B, exonuclease domain]	3.0328767665495184
+PF03109 [ABC1 family]	68.18971341920748
+PF03119 [NAD-dependent DNA ligase C4 zinc finger domain]	35.58190741436019
+PF03120 [NAD-dependent DNA ligase OB-fold domain]	233.3997270641152
+PF03123 [CAT RNA binding domain]	130.70993940212827
+PF03135 [CagE, TrbE, VirB family, component of type IV transporter system]	4.935910789674199
+PF03150 [Di-haem cytochrome c peroxidase]	23.672215988909127
+PF03170 [Bacterial cellulose synthase subunit]	1.4093871880499111
+PF03175 [DNA polymerase type B, organellar and viral]	6.719900795495955
+PF03186 [CobD/Cbib protein]	165.75346227088517
+PF03230 [Antirestriction protein]	12.069509032848718
+PF03235 [Protein of unknown function DUF262]	232.791785178914
+PF03255 [Acetyl co-enzyme A carboxylase carboxyltransferase alpha subunit]	202.90004190128442
+PF03264 [NapC/NirT cytochrome c family, N-terminal region]	44.3621920779708
+PF03306 [Alpha-acetolactate decarboxylase]	2.1065821865432968
+PF03330 [Lytic transglycolase]	20.29476919446851
+PF03352 [Methyladenine glycosylase]	105.88394256093429
+PF03374 [Phage antirepressor protein KilAC domain]	162.1896062549247
+PF03379 [CcmB protein]	7.264498887879704
+PF03382 [Mycoplasma protein of unknown function, DUF285]	53.71583430687187
+PF03390 [2-hydroxycarboxylate transporter family]	19.432113493148496
+PF03400 [IS1 transposase]	77.29610384593074
+PF03417 [Acyl-coenzyme A:6-aminopenicillanic acid acyl-transferase]	44.815439179411776
+PF03422 [Carbohydrate binding module (family 6)]	68.19829475496357
+PF03423 [Carbohydrate binding domain (family 25)]	1.1577466698176229
+PF03425 [Carbohydrate binding domain (family 11)]	15.13712298461411
+PF03437 [BtpA family]	1.8414413529728684
+PF03442 [Carbohydrate binding domain X2]	12.286735379749093
+PF03450 [CO dehydrogenase flavoprotein C-terminal domain]	20.967560142410363
+PF03471 [Transporter associated domain]	409.25325009172275
+PF03472 [Autoinducer binding domain]	2.602846670927942
+PF03477 [ATP cone domain]	561.089771984507
+PF03480 [Bacterial extracellular solute-binding protein, family 7]	273.80115713374613
+PF03483 [B3/4 domain]	268.1760722635767
+PF03484 [tRNA synthetase B5 domain]	199.53017056659763
+PF03485 [Arginyl tRNA synthetase N terminal domain]	138.2755619335884
+PF03496 [ADP-ribosyltransferase exoenzyme]	20.57725579342566
+PF03502 [Nucleoside-specific channel-forming protein, Tsx]	5.851883167441803
+PF03524 [Conjugal transfer protein]	5.979938414293336
+PF03552 [Cellulose synthase]	1.201001497717475
+PF03589 [Antitermination protein]	8.845281188509416
+PF03590 [Aspartate-ammonia ligase]	163.4753974548844
+PF03591 [AzlC protein]	206.0214982712787
+PF03594 [Benzoate membrane transport protein]	2.3793839825968597
+PF03596 [Cadmium resistance transporter]	0.9932763365344224
+PF03598 [CO dehydrogenase/acetyl-CoA synthase complex beta subunit]	25.586893212413017
+PF03599 [CO dehydrogenase/acetyl-CoA synthase delta subunit]	41.27753633242092
+PF03600 [Citrate transporter]	568.2840444184435
+PF03601 [Conserved hypothetical protein 698]	147.28025241058106
+PF03602 [Conserved hypothetical protein 95]	261.09612693383986
+PF03603 [DNA polymerase III psi subunit]	3.3556162351013885
+PF03605 [Anaerobic c4-dicarboxylate membrane transporter]	89.57820101199839
+PF03606 [C4-dicarboxylate anaerobic carrier]	135.7811827723991
+PF03625 [Domain of unknown function DUF302 ]	8.592337406130815
+PF03626 [Prokaryotic Cytochrome C oxidase subunit IV ]	4.209773094945378
+PF03692 [Putative zinc- or iron-chelating domain]	1.5190397244506535
+PF03702 [Anhydro-N-acetylmuramic acid kinase]	22.00857919169697
+PF03703 [Bacterial PH domain]	92.70942307287385
+PF03704 [Bacterial transcriptional activator domain]	24.532129264870818
+PF03705 [CheR methyltransferase, all-alpha domain]	38.7527697859876
+PF03713 [Domain of unknown function (DUF305)]	7.275548648051601
+PF03729 [Short repeat of unknown function (DUF308)]	292.87119781910064
+PF03744 [6-carboxyhexanoate--CoA ligase]	1.9976184387069906
+PF03747 [ADP-ribosylglycohydrolase]	181.40249899772888
+PF03750 [Csm2 Type III-A]	35.24472044804115
+PF03767 [HAD superfamily, subfamily IIIB (Acid phosphatase)]	3.325617877912926
+PF03772 [Competence protein]	230.1714162656481
+PF03773 [Predicted permease]	41.87531558632189
+PF03780 [Asp23 family, cell envelope-related function]	268.1820704232013
+PF03783 [Curli production assembly/transport component CsgG]	2.5635819117390217
+PF03796 [DnaB-like helicase C terminal domain]	393.8716587013918
+PF03797 [Autotransporter beta-domain]	115.33703600443255
+PF03802 [Apo-citrate lyase phosphoribosyl-dephospho-CoA transferase]	12.65654873950276
+PF03806 [AbgT putative transporter family]	60.12113522751618
+PF03861 [ANTAR domain]	126.0719133561857
+PF03880 [DbpA RNA binding domain   ]	154.72823473767266
+PF03885 [Protein of unknown function (DUF327)]	53.05623250308466
+PF03886 [ABC-type transport auxiliary lipoprotein component]	8.188720243349966
+PF03889 [Domain of unknown function]	4.04903853492269
+PF03891 [Domain of unknown function (DUF333)]	6.794938231019684
+PF03899 [ATP synthase I chain]	6.466604006420027
+PF03918 [Cytochrome C biogenesis protein]	11.163818926753608
+PF03924 [CHASE domain]	21.01116720441904
+PF03932 [CutC family]	126.095953001733
+PF03942 [DTW domain]	3.199647952417925
+PF03960 [ArsC family]	91.39380669005672
+PF03969 [AFG1-like ATPase]	3.598666754619823
+PF03975 [CheD chemotactic sensory transduction]	52.324519717447785
+PF03989 [DNA gyrase C-terminal domain, beta-propeller]	355.67086170434635
+PF03992 [Antibiotic biosynthesis monooxygenase]	108.79880300346152
+PF04029 [2-phosphosulpholactate phosphatase]	1.3937236749759565
+PF04076 [Bacterial OB fold (BOF) protein]	20.146964165738524
+PF04077 [DsrH like protein]	4.310538940303114
+PF04122 [Putative cell wall binding repeat 2]	2.970493735968896
+PF04127 [DNA / pantothenate metabolism flavoprotein]	207.31615243642247
+PF04134 [Protein of unknown function, DUF393]	4.428721104611568
+PF04168 [A predicted alpha-helical domain with a conserved ER motif.]	4.344882682091707
+PF04173 [TQO small subunit DoxD]	3.5025213363143815
+PF04174 [A circularly permuted ATPgrasp ]	12.553608384695167
+PF04187 [Haem-binding uptake, Tiki superfamily, ChaN]	9.9183448378784
+PF04199 [Putative cyclase]	37.14091891719661
+PF04223 [Citrate lyase, alpha subunit (CitF)]	28.615334912174326
+PF04234 [CopC domain]	4.1249805021110175
+PF04266 [ASCH domain]	31.600921395128037
+PF04290 [Tripartite ATP-independent periplasmic transporters, DctQ component]	202.04882626189124
+PF04301 [Protein of unknown function (DUF452)]	54.372942574831626
+PF04336 [Acyl carrier protein phosphodiesterase]	16.859274950153882
+PF04342 [Putative member of DMT superfamily (DUF486)]	81.77116409654715
+PF04344 [Chemotaxis phosphatase, CheZ]	3.172890648552413
+PF04345 [Chorismate lyase]	3.8579694474313575
+PF04358 [DsrC like protein]	7.013178434620146
+PF04364 [DNA polymerase III chi subunit, HolC]	5.497655166125883
+PF04365 [Ribonuclease toxin, BrnT, of type II toxin-antitoxin system]	23.47609214754147
+PF04380 [Membrane fusogenic activity]	5.484986221534448
+PF04392 [ABC transporter substrate binding protein]	188.1387158183922
+PF04412 [Protein of unknown function (DUF521)]	7.3894953262339085
+PF04439 [Streptomycin adenylyltransferase]	29.916761656909646
+PF04450 [Peptidase of plants and bacteria]	10.623403102643099
+PF04463 [Protein of unknown function (DUF523)]	56.336261396289665
+PF04505 [Interferon-induced transmembrane protein]	5.159921246910207
+PF04509 [CheC-like family]	98.46600627556678
+PF04513 [Baculovirus polyhedron envelope protein, PEP, C terminus ]	4.564650277471072
+PF04519 [Polymer-forming cytoskeletal]	96.9722257759084
+PF04548 [AIG1 family]	96.61749715430625
+PF04556 [DpnII restriction endonuclease]	14.209278994662938
+PF04587 [ADP-specific Phosphofructokinase/Glucokinase conserved region]	2.211418774985164
+PF04647 [Accessory gene regulator B]	406.2437750684514
+PF04657 [Putative inner membrane exporter, YdcZ ]	83.65358888692019
+PF04679 [ATP dependent DNA ligase C terminal region        ]	1.3265254005834304
+PF04715 [Anthranilate synthase component I, N terminal region]	157.58134222228583
+PF04734 [Neutral/alkaline non-lysosomal ceramidase, N-terminal]	1.3216983510337073
+PF04752 [ChaC-like protein]	2.9406824729224668
+PF04775 [Acyl-CoA thioester hydrolase/BAAT N-terminal region]	0.5971309354532451
+PF04865 [Baseplate J-like protein]	135.78718532565415
+PF04909 [Amidohydrolase]	147.98282306526855
+PF04914 [DltD protein]	1.8163165323612622
+PF04940 [Sensors of blue-light using FAD]	2.6582672955758944
+PF04952 [Succinylglutamate desuccinylase / Aspartoacylase family]	96.98875738079678
+PF04958 [Arginine N-succinyltransferase beta subunit]	3.150947443456907
+PF04972 [BON domain]	11.023955731444527
+PF04976 [DMSO reductase anchor subunit (DmsC)]	10.080507522823178
+PF04977 [Septum formation initiator]	96.3808701092007
+PF04995 [Heme exporter protein D (CcmD)]	7.188420623479245
+PF04996 [Succinylarginine dihydrolase]	2.631774625117037
+PF05035 [2-keto-3-deoxy-galactonokinase]	9.413973989618489
+PF05103 [DivIVA protein]	76.57883008013326
+PF05107 [CRISPR-associated protein Cas7]	100.31737021045934
+PF05145 [Transition state regulatory protein AbrB]	3.040534333222721
+PF05159 [Capsule polysaccharide biosynthesis protein]	8.146353554579187
+PF05170 [AsmA family]	24.606412411281998
+PF05173 [Dihydrodipicolinate reductase, C-terminus]	205.81964529133646
+PF05191 [Adenylate kinase, active site lid]	140.30660831007307
+PF05195 [Aminopeptidase P, N-terminal domain]	71.01461225914689
+PF05221 [S-adenosyl-L-homocysteine hydrolase]	66.32562014175531
+PF05222 [Alanine dehydrogenase/PNT, N-terminal domain]	75.61635878911264
+PF05226 [CHASE2 domain]	17.380671158525722
+PF05228 [CHASE4 domain]	0.5884227759778853
+PF05235 [CHAD domain]	3.481881542608159
+PF05257 [CHAP domain]	104.36052701108758
+PF05258 [Protein of unknown function (DUF721)]	85.36177296006944
+PF05307 [Bundlin]	5.0300424325943105
+PF05358 [DicB protein]	9.644138521010746
+PF05382 [Bacteriophage peptidoglycan hydrolase ]	0.708774005650166
+PF05394 [Avirulence protein]	0.5833812099658349
+PF05420 [Cellulose synthase operon protein C C-terminus (BCSC_C)]	3.094200499298098
+PF05425 [Copper resistance protein D]	3.385793963910153
+PF05426 [Alginate lyase]	33.110165873199804
+PF05437 [Branched-chain amino acid transport protein (AzlD)]	193.47597263086124
+PF05448 [Acetyl xylan esterase (AXE1)]	86.28448948263319
+PF05525 [Branched-chain amino acid transport protein]	49.870094753883485
+PF05532 [CsbD-like]	7.13468514257067
+PF05592 [Bacterial alpha-L-rhamnosidase concanavalin-like domain]	144.57916450751213
+PF05635 [23S rRNA-intervening sequence protein]	48.158743830164184
+PF05651 [Putative sugar diacid recognition]	14.296724107846272
+PF05704 [Capsular polysaccharide synthesis protein]	40.676514295800345
+PF05738 [Cna protein B-type domain]	71.84685667919963
+PF05746 [DALR anticodon binding domain]	193.76335399313115
+PF05848 [Firmicute transcriptional repressor of class III stress genes (CtsR)]	14.75106592705415
+PF05853 [beta-keto acid cleavage enzyme]	18.313437094222024
+PF05869 [DNA N-6-adenine-methyltransferase (Dam)]	20.54647002490688
+PF05899 [Protein of unknown function (DUF861)]	4.9132975978662845
+PF05932 [Tir chaperone protein (CesT) family]	4.6042589049278195
+PF05935 [Arylsulfotransferase (ASST)]	59.92252026218509
+PF05981 [CreA protein]	6.701489720166644
+PF06018 [CodY GAF-like domain]	64.70203929428466
+PF06029 [AlkA N-terminal domain]	4.677161778700967
+PF06044 [Dam-replacing family]	9.892985102515974
+PF06054 [Competence protein CoiA-like family]	2.0590721912180867
+PF06081 [Aromatic acid exporter family member 1]	21.43536771428109
+PF06089 [L-asparaginase II]	4.388863269418897
+PF06123 [Inner membrane protein CreD]	12.567960554854523
+PF06133 [Control of competence regulator ComK, YlbF/YmcA]	91.1294492475581
+PF06144 [DNA polymerase III, delta subunit]	141.26154097208052
+PF06150 [ChaB]	4.350525386873643
+PF06153 [Cyclic-di-AMP receptor]	28.11689650680087
+PF06154 [CbeA_antitoxin, type IV, cytoskeleton bundling-enhancing factor A]	12.829533774958696
+PF06172 [Cupin superfamily (DUF985)]	11.591365217621817
+PF06180 [Cobalt chelatase (CbiK)]	214.55243863629232
+PF06182 [ABC-2 family transporter protein]	5.527895293552319
+PF06183 [DinI-like family]	14.68942101214983
+PF06189 [5'-nucleotidase]	2.182743234826016
+PF06207 [Protein of unknown function (DUF1002)]	66.4469324357963
+PF06210 [Protein of unknown function (DUF1003)]	24.205918846428773
+PF06213 [Cobalamin biosynthesis protein CobT]	1.3099275005792086
+PF06224 [Winged helix DNA-binding domain]	42.15120398790914
+PF06228 [Haem utilisation ChuX/HutX]	4.070404117925499
+PF06245 [Protein of unknown function (DUF1015)]	198.37712682452735
+PF06251 [Capsule biosynthesis GfcC]	6.594979442672507
+PF06259 [Alpha/beta hydrolase]	0.21264734751752257
+PF06279 [Protein of unknown function (DUF1033)]	1.1399772404107407
+PF06288 [Protein of unknown function (DUF1040)]	6.531948955041332
+PF06299 [Protein of unknown function (DUF1045)]	0.5473700241654748
+PF06306 [Beta-1,4-N-acetylgalactosaminyltransferase (CgtA)]	1.05434373658442
+PF06314 [Acetoacetate decarboxylase (ADC)]	6.925954115801353
+PF06315 [Isocitrate dehydrogenase kinase/phosphatase (AceK)]	2.938214222981512
+PF06316 [Enterobacterial Ail/Lom protein]	6.4271835095558965
+PF06353 [Protein of unknown function (DUF1062)]	7.562809715548563
+PF06356 [Protein of unknown function (DUF1064)]	4.585965584280923
+PF06378 [Protein of unknown function (DUF1071)]	47.30402442484247
+PF06381 [Protein of unknown function (DUF1073)]	13.83436965583695
+PF06397 [Desulfoferrodoxin, N-terminal domain]	5.553491790366915
+PF06418 [CTP synthase N-terminus]	253.84545803782567
+PF06434 [Aconitate hydratase 2 N-terminus]	3.1894100946177657
+PF06439 [Domain of Unknown Function (DUF1080)]	130.51104798803848
+PF06440 [DNA polymerase III, theta subunit]	3.7533944514203976
+PF06452 [Carbohydrate family 9 binding domain-like]	13.306858702078232
+PF06472 [ABC transporter transmembrane region 2]	3.5377388930273845
+PF06476 [Protein of unknown function (DUF1090)]	4.939680705883553
+PF06481 [COX Aromatic Rich Motif]	3.1283236191229347
+PF06486 [Protein of unknown function (DUF1093)]	7.642261738667011
+PF06496 [Protein of unknown function (DUF1097)]	11.234435983786511
+PF06537 [Di-haem oxidoreductase, putative peroxidase]	46.58888417883754
+PF06541 [Putative ABC-transporter type IV]	341.0423823799676
+PF06545 [Protein of unknown function (DUF1116)]	9.159021206777936
+PF06551 [Protein of unknown function (DUF1120)]	7.153483554680779
+PF06564 [Cellulose biosynthesis protein BcsQ]	211.4073859768793
+PF06568 [Domain of unknown function (DUF1127)]	3.8813510804460933
+PF06570 [Protein of unknown function (DUF1129)]	1.2902293426757616
+PF06572 [Protein of unknown function (DUF1131)]	4.036853928220376
+PF06610 [L-alanine exporter]	3.962958974958037
+PF06611 [Protein of unknown function (DUF1145)]	4.561416868045622
+PF06612 [Protein of unknown function (DUF1146)]	0.4378960193323797
+PF06616 [BsuBI/PstI restriction endonuclease C-terminus]	11.50730569886807
+PF06619 [Protein of unknown function (DUF1149)]	1.5518842443372796
+PF06620 [Protein of unknown function (DUF1150)]	2.369627193222688
+PF06628 [Catalase-related immune-responsive]	21.271351714515372
+PF06643 [Protein of unknown function (DUF1158)]	3.759047153907477
+PF06649 [Protein of unknown function (DUF1161)]	3.0588324879835356
+PF06662 [D-glucuronyl C5-epimerase C-terminus]	0.4036471686583389
+PF06672 [Protein of unknown function (DUF1175)]	3.2210620652814472
+PF06674 [Protein of unknown function (DUF1176)]	3.0954718607978573
+PF06675 [Protein of unknown function (DUF1177)]	1.364634409276807
+PF06676 [Protein of unknown function (DUF1178)]	1.561018217064502
+PF06691 [Protein of unknown function (DUF1189)]	12.483264285759057
+PF06693 [Protein of unknown function (DUF1190)]	3.3135435391445704
+PF06711 [Protein of unknown function (DUF1198)]	4.284711050090007
+PF06713 [Bacterial PH domain]	44.363952802787246
+PF06717 [Protein of unknown function (DUF1202)]	3.4992583687721424
+PF06719 [AraC-type transcriptional regulator N-terminus]	16.284125490982966
+PF06725 [3D domain]	86.89355606874994
+PF06733 [DEAD_2]	42.44092733761377
+PF06742 [Protein of unknown function (DUF1214)]	15.146140138700044
+PF06745 [KaiC]	178.29962339752416
+PF06750 [Bacterial Peptidase A24 N-terminal domain]	77.44805148719112
+PF06755 [CbtA_toxin of type IV toxin-antitoxin system]	10.336788504160756
+PF06781 [Cell division protein CrgA]	14.758204449018494
+PF06803 [Protein of unknown function (DUF1232)]	27.062631386596617
+PF06806 [Putative excisionase (DUF1233)]	3.6999442139792853
+PF06808 [Tripartite ATP-independent periplasmic transporter, DctM component]	315.4042444292292
+PF06826 [Predicted Permease Membrane Region]	326.9886718050457
+PF06832 [Penicillin-Binding Protein C-terminus Family]	22.032642826141895
+PF06853 [Protein of unknown function (DUF1249)]	3.423974193715948
+PF06857 [Malonate decarboxylase delta subunit (MdcD)]	23.41941276167675
+PF06863 [Protein of unknown function (DUF1254)]	17.310758240764134
+PF06866 [Protein of unknown function (DUF1256)]	50.738146828135754
+PF06889 [Protein of unknown function (DUF1266)]	31.324938427957846
+PF06897 [Protein of unknown function (DUF1269)]	3.1757323924555476
+PF06912 [Protein of unknown function (DUF1275)]	147.7009745527886
+PF06924 [Protein of unknown function (DUF1281)]	8.162721913768632
+PF06932 [Protein of unknown function (DUF1283)]	2.1894800966618986
+PF06935 [Protein of unknown function (DUF1284)]	43.72088334015105
+PF06940 [Domain of unknown function (DUF1287)]	35.87782690692076
+PF06945 [Protein of unknown function (DUF1289)]	2.914745378681153
+PF06947 [Protein of unknown function (DUF1290)]	14.6682866026366
+PF06949 [Protein of unknown function (DUF1292)]	271.8150464022992
+PF06953 [Arsenical resistance operon trans-acting repressor ArsD]	8.74639680719148
+PF06961 [Protein of unknown function (DUF1294)]	102.95488919737872
+PF06964 [Alpha-L-arabinofuranosidase C-terminal domain]	324.5106165482225
+PF06968 [Biotin and Thiamin Synthesis associated domain]	353.37394846397143
+PF06980 [Protein of unknown function (DUF1302)]	0.8908919014003589
+PF06993 [Protein of unknown function (DUF1304)]	0.7871271421883687
+PF06998 [Protein of unknown function (DUF1307)]	2.1752626934368213
+PF07012 [Curlin associated repeat]	5.7257785422572685
+PF07023 [Protein of unknown function (DUF1315)]	3.175949151201875
+PF07027 [Protein of unknown function (DUF1318)]	2.9226546244431773
+PF07041 [Protein of unknown function (DUF1327)]	4.853347547600542
+PF07043 [Protein of unknown function (DUF1328)]	3.709952386010439
+PF07044 [Protein of unknown function (DUF1329)]	1.8634810480643522
+PF07081 [Protein of unknown function (DUF1349)]	66.35982092453415
+PF07083 [Protein of unknown function (DUF1351)]	26.89984995012537
+PF07085 [DRTGG domain]	95.53548638209426
+PF07125 [Protein of unknown function (DUF1378)]	3.5534185175332462
+PF07128 [Protein of unknown function (DUF1380)]	7.270583907191065
+PF07136 [Protein of unknown function (DUF1385)]	143.19546030116396
+PF07151 [Protein of unknown function (DUF1391)]	3.907806248472503
+PF07157 [DNA circularisation protein N-terminus]	1.855610740028062
+PF07166 [Protein of unknown function (DUF1398)]	3.2598925883632712
+PF07205 [Domain of unknown function (DUF1413)]	0.8210550362482122
+PF07208 [Protein of unknown function (DUF1414)]	4.018848335320196
+PF07210 [Protein of unknown function (DUF1416)]	1.8255796919772878
+PF07214 [Protein of unknown function (DUF1418)]	3.215798891972164
+PF07226 [Protein of unknown function (DUF1422)]	4.5158026993651665
+PF07233 [Protein of unknown function (DUF1425)]	3.492742058960648
+PF07237 [Protein of unknown function (DUF1428)]	4.453179857617422
+PF07254 [Membrane-bound toxin component of toxin-antitoxin system]	4.298464601534757
+PF07256 [Protein of unknown function (DUF1435)]	3.034785703600986
+PF07261 [Replication initiation and membrane attachment]	146.71067270932642
+PF07273 [Protein of unknown function (DUF1439)]	3.0383427009826884
+PF07274 [Protein of unknown function (DUF1440)]	3.652693624674973
+PF07275 [Antirestriction protein (ArdA)]	272.41711184840443
+PF07286 [Protein of unknown function (DUF1445)]	15.813734082988258
+PF07287 [Acyclic terpene utilisation family protein AtuA]	8.504920869664133
+PF07295 [Zinc-ribbon containing domain]	3.896186631637479
+PF07302 [AroM protein]	5.18337461434835
+PF07305 [Protein of unknown function (DUF1454)]	3.2842201449928488
+PF07308 [Protein of unknown function (DUF1456)]	2.1755343635621416
+PF07311 [Dodecin]	0.3149252193828759
+PF07313 [Protein of unknown function (DUF1460)]	47.6025989878338
+PF07314 [Protein of unknown function (DUF1461)]	15.459056440067346
+PF07319 [Primosomal protein DnaI N-terminus]	0.7837343527823842
+PF07351 [Protein of unknown function (DUF1480)]	3.7415166208779285
+PF07356 [Protein of unknown function (DUF1481)]	3.4856110029405225
+PF07358 [Protein of unknown function (DUF1482)]	13.415452824412752
+PF07362 [Post-segregation antitoxin CcdA]	12.77696604353382
+PF07364 [Metallopeptidase family M81]	1.6009782209695387
+PF07369 [Protein of unknown function (DUF1488)]	3.895237846386866
+PF07383 [Protein of unknown function (DUF1496)]	3.536852463838452
+PF07388 [Alpha-2,8-polysialyltransferase (POLYST)]	0.7219621870458417
+PF07411 [Domain of unknown function (DUF1508)]	2.3965930787785648
+PF07417 [Transcriptional regulator Crl]	3.431274778350737
+PF07441 [SigmaK-factor processing regulatory protein BofA]	28.429175795411926
+PF07478 [D-ala D-ala ligase C-terminus]	481.63187645057496
+PF07484 [Phage Tail Collar Domain]	16.768171308110173
+PF07510 [Protein of unknown function (DUF1524)]	63.396566087717474
+PF07523 [Bacterial Ig-like domain (group 3)]	32.6344333431508
+PF07532 [Bacterial Ig-like domain (group 4)]	40.73979980868802
+PF07537 [CamS sex pheromone cAM373 precursor]	2.031476378346092
+PF07538 [Clostridial hydrophobic W]	20.104640980968657
+PF07556 [Protein of unknown function (DUF1538)]	72.22804578769878
+PF07561 [Domain of Unknown Function (DUF1540)]	80.01213560949029
+PF07584 [Aerotolerance regulator N-terminal]	51.6972476351049
+PF07592 [Rhodopirellula transposase DDE domain]	4.63597197287252
+PF07603 [Protein of unknown function (DUF1566)]	1.3265254005834308
+PF07610 [Protein of unknown function (DUF1573)]	238.1667794035554
+PF07613 [Protein of unknown function (DUF1576)]	3.2689712992819118
+PF07659 [Domain of Unknown Function (DUF1599)]	72.8920538220896
+PF07675 [Cleaved Adhesin Domain]	1.9761907830705805
+PF07680 [TQO small subunit DoxA]	4.106145865266774
+PF07681 [DoxX]	60.73572644220588
+PF07683 [Cobalamin synthesis protein cobW C-terminal domain]	44.00405017821745
+PF07694 [5TMR of 5TMR-LYT]	13.496076393064312
+PF07697 [7TM-HD extracellular]	62.18234334271523
+PF07698 [7TM receptor with intracellular HD hydrolase]	56.65500541248332
+PF07703 [Alpha-2-macroglobulin family N-terminal region]	23.538968393630647
+PF07705 [CARDB]	2.1021902513985062
+PF07724 [AAA domain (Cdc48 subfamily)]	751.0495091036804
+PF07726 [ATPase family associated with various cellular activities (AAA)]	235.78925440643422
+PF07728 [AAA domain (dynein-related subfamily)]	813.918276801912
+PF07731 [Multicopper oxidase]	8.651714262555787
+PF07732 [Multicopper oxidase]	6.84101726558227
+PF07733 [Bacterial DNA polymerase III alpha subunit]	457.923257424702
+PF07736 [Chorismate mutase type I]	6.947388768254101
+PF07737 [Anthrax toxin lethal factor, N- and C-terminal domain]	9.799474683642629
+PF07751 [Abi-like protein]	189.41870358135313
+PF07758 [Protein of unknown function (DUF1614)]	0.389125609596309
+PF07759 [Protein of unknown function (DUF1615)]	3.086267149952184
+PF07784 [Protein of unknown function (DUF1622)]	34.66989245527553
+PF07796 [Protein of unknown function (DUF1638)]	2.5579022283117374
+PF07799 [Protein of unknown function (DUF1643)]	27.729371196504715
+PF07833 [Copper amine oxidase N-terminal domain]	69.99960132893932
+PF07836 [DmpG-like communication domain]	3.293936772640756
+PF07853 [Protein of unknown function (DUF1648)]	67.83657731935921
+PF07859 [alpha/beta hydrolase fold]	415.85190180041116
+PF07863 [Homologues of TraJ from Bacteroides conjugative transposon]	149.2133127888051
+PF07866 [Protein of unknown function (DUF1653)]	137.78215791618604
+PF07869 [Protein of unknown function (DUF1656)]	11.483599690655264
+PF07872 [Protein of unknown function (DUF1659)]	5.142872205071218
+PF07875 [Coat F domain]	70.81410466540291
+PF07876 [Stress responsive A/B Barrel Domain]	149.69511710602765
+PF07883 [Cupin domain]	346.16308794485496
+PF07892 [Protein of unknown function (DUF1667)]	108.9176743031958
+PF07931 [Chloramphenicol phosphotransferase-like protein]	2.4721339323779334
+PF07944 [Beta-L-arabinofuranosidase, GH127]	428.8730304964511
+PF07969 [Amidohydrolase family]	584.0280313986918
+PF08000 [Bacterial PH domain]	18.9256139290595
+PF08002 [Protein of unknown function (DUF1697)]	2.3646385043948506
+PF08020 [Protein of unknown function (DUF1706)   ]	66.59008747872028
+PF08028 [Acyl-CoA dehydrogenase, C-terminal domain]	179.43305686199793
+PF08148 [DSHCT (NUC185) domain]	13.46932968413451
+PF08211 [Cytidine and deoxycytidylate deaminase zinc-binding region ]	70.27907098431531
+PF08218 [Citrate lyase ligase C-terminal domain]	13.299340936823919
+PF08230 [CW_7 repeat]	36.880881377052084
+PF08240 [Alcohol dehydrogenase GroES-like domain]	352.15057645390584
+PF08264 [Anticodon-binding domain of tRNA]	686.4970030728263
+PF08269 [Cache domain]	28.05988256104721
+PF08275 [DNA primase catalytic core, N-terminal domain]	213.62703246316752
+PF08278 [DNA primase DnaG DnaB-binding ]	3.09800147697779
+PF08298 [PrkA AAA domain]	3.4155889507925616
+PF08299 [Bacterial dnaA protein helix-turn-helix]	241.00682551077392
+PF08327 [Activator of Hsp90 ATPase homolog 1-like protein]	0.8016600353919552
+PF08328 [Adenylosuccinate lyase C-terminal]	75.78139898171563
+PF08338 [Domain of unknown function (DUF1731)]	5.83381209965835
+PF08346 [AntA/AntB antirepressor]	11.95331076343952
+PF08349 [Protein of unknown function (DUF1722)]	1.622119167266033
+PF08401 [Domain of unknown function (DUF1738)]	191.22805832125482
+PF08410 [Domain of unknown function (DUF1737)]	7.857573431010927
+PF08442 [ATP-grasp domain]	20.541808821792657
+PF08494 [DEAD/H associated]	10.67857378505071
+PF08503 [Tetrahydrodipicolinate succinyltransferase N-terminal]	7.302606029888972
+PF08522 [Domain of unknown function (DUF1735)]	134.44457912760657
+PF08531 [Alpha-L-rhamnosidase N-terminal domain]	157.49132939324912
+PF08541 [3-Oxoacyl-[acyl-carrier-protein (ACP)] synthase III C terminal  ]	247.68719281058205
+PF08545 [3-Oxoacyl-[acyl-carrier-protein (ACP)] synthase III]	226.54932086519744
+PF08546 [Ketopantoate reductase PanE/ApbA C terminal]	155.31022765468498
+PF08643 [Fungal family of unknown function (DUF1776)]	0.5561985729423372
+PF08660 [Oligosaccharide biosynthesis protein Alg14 like]	17.49162649981639
+PF08679 [Dissimilatory sulfite reductase D (DsrD)]	1.8340009082690156
+PF08680 [TATA-box binding]	13.50109619834536
+PF08681 [Protein of unknown function (DUF1778)]	4.645248313188082
+PF08706 [D5 N terminal like]	36.00058506192367
+PF08713 [DNA alkylation repair enzyme]	132.70357244203905
+PF08735 [Putative pyruvate format-lyase activating enzyme (DUF1786)]	1.6932176931559881
+PF08747 [Domain of unknown function (DUF1788)]	26.3364371169083
+PF08757 [CotH kinase protein]	114.41529972972005
+PF08786 [DcrB]	4.343645998216347
+PF08795 [Putative papain-like cysteine peptidase (DUF1796)]	2.4884283406291967
+PF08796 [Protein of unknown function (DUF1797)]	1.0663052418807948
+PF08798 [CRISPR associated protein]	28.665830459017243
+PF08800 [VirE N-terminal domain]	316.0911670879848
+PF08820 [Domain of unknown function (DUF1803)]	0.701628849157563
+PF08821 [CGGC domain]	9.362908308093646
+PF08837 [Protein of unknown function (DUF1810)]	16.618945312012002
+PF08840 [BAAT / Acyl-CoA thioester hydrolase C terminal]	60.25529085469959
+PF08841 [Diol dehydratase reactivase ATPase-like domain]	4.023034857413243
+PF08843 [Nucleotidyl transferase AbiEii toxin, Type IV TA system]	303.49633430382056
+PF08849 [Putative inner membrane protein (DUF1819)]	32.99730039420205
+PF08860 [Domain of unknown function (DUF1827)]	0.6568440289985698
+PF08861 [Domain of unknown function DUF1828]	0.9309600411003349
+PF08862 [Domain of unknown function DUF1829]	3.920294402323479
+PF08870 [DNA sulphur modification protein DndE]	13.36406976599328
+PF08874 [Domain of unknown function (DUF1835)]	26.260342487235974
+PF08876 [Domain of unknown function (DUF1836)]	114.05039078131443
+PF08895 [Domain of unknown function (DUF1840)]	3.515887126174917
+PF08899 [Domain of unknown function (DUF1844)]	3.132640753685486
+PF08901 [Protein of unknown function (DUF1847)]	69.89999050828762
+PF08902 [Domain of unknown function (DUF1848)]	77.5675472086219
+PF08903 [Domain of unknown function (DUF1846)]	96.31586088183478
+PF08905 [Domain of unknown function (DUF1850)]	2.586954944978982
+PF08909 [Domain of unknown function (DUF1854)]	7.181975921467877
+PF08921 [Domain of unknown function (DUF1904)]	3.5031681546590376
+PF08922 [Domain of unknown function (DUF1905)]	6.775320299119104
+PF08930 [Domain of unknown function (DUF1912)]	0.7198290728751449
+PF08931 [Receptor-binding protein of phage tail base-plate Siphoviridae, head]	3.6182086343141546
+PF08942 [Domain of unknown function (DUF1919)]	34.54428423811608
+PF08943 [CsiD]	2.830876873444756
+PF08956 [Domain of unknown function (DUF1869)]	3.338059819500928
+PF08965 [Domain of unknown function (DUF1870)]	2.8702428157920687
+PF08974 [Domain of unknown function (DUF1877)]	8.166695790813078
+PF08980 [Domain of unknown function (DUF1883)]	0.8853115173458983
+PF08984 [Domain of unknown function (DUF1858)]	183.02051821500635
+PF08986 [Domain of unknown function (DUF1889)]	3.8425375696416326
+PF08989 [Domain of unknown function (DUF1896)]	142.7280148799275
+PF09003 [Bacteriophage lambda integrase, Arm DNA-binding domain ]	2.5358053666432716
+PF09053 [CagZ]	9.771501782301621
+PF09078 [CheY binding]	2.868051790741846
+PF09079 [CDC6, C terminal winged helix domain]	0.36491334944364984
+PF09087 [Cyclomaltodextrinase, N-terminal]	58.80223119344284
+PF09115 [DNA polymerase III, delta subunit, C terminal]	2.205819500368331
+PF09148 [Domain of unknown function (DUF1934)]	144.57980633996996
+PF09154 [Domain of unknown function (DUF1939)]	0.6198693651145442
+PF09186 [Domain of unknown function (DUF1949)]	73.75813222852524
+PF09190 [DALR domain]	84.66892120321593
+PF09209 [Domain of unknown function (DUF1956)]	4.10527518124106
+PF09210 [Domain of unknown function (DUF1957)]	9.322009548337382
+PF09211 [Domain of unknown function (DUF1958)]	0.7128539849596879
+PF09218 [Domain of unknown function (DUF1959)]	0.20669916996458487
+PF09224 [Domain of unknown function (DUF1961)]	1.835085313831924
+PF09234 [Domain of unknown function (DUF1963)]	38.98695323916964
+PF09261 [Alpha mannosidase middle domain]	75.25720497661557
+PF09269 [Domain of unknown function (DUF1967)]	142.46834856432548
+PF09290 [Prokaryotic acetaldehyde dehydrogenase, dimerisation]	3.2738598290780443
+PF09314 [Domain of unknown function (DUF1972)]	49.13265526194533
+PF09317 [Domain of unknown function (DUF1974)]	2.631405833963595
+PF09327 [Domain of unknown function (DUF1983)]	2.6630597956380635
+PF09344 [CT1975-like protein]	28.028344525075955
+PF09347 [Domain of unknown function (DUF1989)]	7.7715704421117895
+PF09350 [Domain of unknown function (DUF1992)]	4.376414286234656
+PF09365 [Conserved hypothetical protein (DUF2461)]	79.36903611969645
+PF09391 [Protein of unknown function (DUF2000)]	8.723508125796329
+PF09393 [Phage tail tube protein]	40.72485130964534
+PF09400 [Protein of unknown function (DUF2002)]	3.7697135577309218
+PF09407 [AbiEi antitoxin C-terminal domain]	38.36409779433994
+PF09413 [Putative prokaryotic signal transducing protein ]	32.905726017529894
+PF09481 [CRISPR-associated protein Cse1 (CRISPR_cse1)]	29.734979101535206
+PF09485 [CRISPR-associated protein Cse2 (CRISPR_cse2)]	24.833219426950834
+PF09526 [Probable metal-binding protein (DUF2387)]	4.264584367378773
+PF09527 [Putative F0F1-ATPase subunit Ca2+/Mg2+ transporter]	74.81844318794647
+PF09600 [Cyd operon protein YbgE (Cyd_oper_YbgE)]	1.89325631887823
+PF09614 [CRISPR-associated protein (Cas_Csy2)]	1.1104917037026178
+PF09615 [CRISPR-associated protein (Cas_Csy3)]	0.8349712233032665
+PF09617 [CRISPR-associated protein GSU0053 (Cas_GSU0053)]	0.6288932192539497
+PF09618 [CRISPR-associated protein (Cas_Csy4)]	0.5639569945947315
+PF09626 [Dihaem cytochrome c]	1.133491908448859
+PF09633 [Protein of unknown function (DUF2023)]	37.39716721473177
+PF09640 [Domain of unknown function (DUF2027)]	60.47679258382525
+PF09657 [CRISPR-associated protein Csx8 (Cas_Csx8)]	14.550919809065535
+PF09659 [CRISPR-associated protein (Cas_Csm6)]	20.616588029175357
+PF09660 [Protein of unknown function (DUF2397)]	10.865227782382512
+PF09661 [Protein of unknown function (DUF2398)]	6.4642933417027075
+PF09664 [Protein of unknown function C-terminus (DUF2399)]	13.255559834689688
+PF09670 [CRISPR-associated protein (Cas_Cas02710)]	2.907664495267846
+PF09674 [Protein of unknown function (DUF2400)]	72.65514544575318
+PF09704 [CRISPR-associated protein (Cas_Cas5)]	113.22609193709235
+PF09707 [CRISPR-associated protein (Cas_Cas2CT1978)]	13.174793655238265
+PF09709 [CRISPR-associated protein (Cas_Csd1)]	121.03882920483404
+PF09711 [CRISPR-associated protein (Cas_Csn2)]	17.15869153766949
+PF09719 [Putative redox-active protein (C_GCAxxG_C_C)]	219.84189930659062
+PF09818 [Predicted ATPase of the ABC class]	47.42678821819138
+PF09819 [ABC-type cobalt transport system, permease component]	19.39418422464198
+PF09820 [Predicted AAA-ATPase]	1073.0984027601748
+PF09822 [ABC-type uncharacterized transport system]	139.3458216955517
+PF09823 [Domain of unknown function (DUF2357)]	14.093464854448676
+PF09825 [Biotin-protein ligase, N terminal]	1.5520727055971424
+PF09826 [Beta propeller domain]	66.83544824989387
+PF09827 [CRISPR associated protein Cas2]	221.42363499241014
+PF09829 [Uncharacterized protein conserved in bacteria (DUF2057)]	3.150473623251058
+PF09831 [Uncharacterized protein conserved in bacteria (DUF2058)]	3.5579051570755857
+PF09832 [Uncharacterized protein conserved in bacteria (DUF2059)]	9.551715959540953
+PF09835 [Uncharacterized protein conserved in bacteria (DUF2062)]	22.491747943065626
+PF09837 [Uncharacterized protein conserved in bacteria (DUF2064)]	2.2600174709100274
+PF09838 [Uncharacterized protein conserved in bacteria (DUF2065)]	2.8221188180591814
+PF09850 [Type VI secretion system protein DotU]	4.653268633680072
+PF09852 [Predicted membrane protein (DUF2079)]	15.781678275055004
+PF09858 [Predicted membrane protein (DUF2085)]	9.272631101495321
+PF09862 [Protein of unknown function (DUF2089)]	29.23815953958854
+PF09863 [Uncharacterized protein conserved in bacteria (DUF2090)]	0.6218945814462201
+PF09869 [Uncharacterized protein conserved in archaea (DUF2096)]	0.3024939607230255
+PF09872 [Uncharacterized protein conserved in archaea (DUF2099)]	0.3071572797475326
+PF09879 [Predicted membrane protein (DUF2106)]	0.47564567617137804
+PF09882 [Predicted membrane protein (DUF2109)]	0.8601528951171745
+PF09885 [Uncharacterized protein conserved in archaea (DUF2112)]	0.5644753374206458
+PF09893 [Uncharacterized protein conserved in archaea (DUF2120)]	0.2855843604341607
+PF09898 [Uncharacterized protein conserved in bacteria (DUF2125)]	2.9529587470829073
+PF09902 [Uncharacterized protein conserved in bacteria (DUF2129)]	0.6690078073133578
+PF09903 [Uncharacterized protein conserved in bacteria (DUF2130)]	26.901025457834134
+PF09906 [Uncharacterized protein conserved in bacteria (DUF2135)]	2.8657673852061145
+PF09909 [Uncharacterized protein conserved in bacteria (DUF2138)]	2.560875033129414
+PF09911 [Uncharacterized protein conserved in bacteria (DUF2140)]	0.5401677870054027
+PF09912 [Uncharacterized protein conserved in bacteria (DUF2141)]	19.54630834897047
+PF09913 [Predicted membrane protein (DUF2142)]	31.226853367921137
+PF09918 [Uncharacterized protein containing a ferredoxin domain (DUF2148)]	40.68783846296695
+PF09919 [Uncharacterized conserved protein (DUF2149)]	61.11929257685746
+PF09923 [Uncharacterized protein conserved in bacteria (DUF2155)]	1.947618923193433
+PF09925 [Predicted membrane protein (DUF2157)]	5.398718046563586
+PF09926 [Uncharacterized small protein (DUF2158)]	1.2713110238681993
+PF09929 [Putative PD-(D/E)XK phosphodiesterase (DUF2161)]	0.9650315117988464
+PF09940 [Domain of unknown function (DUF2172)]	3.883084910107688
+PF09949 [Uncharacterized conserved protein (DUF2183)]	12.637758977388893
+PF09951 [Protein of unknown function (DUF2185)]	8.121393349661485
+PF09952 [Transcriptional regulator, AbiEi antitoxin, Type IV TA system]	1.8835968478635456
+PF09954 [Uncharacterized protein conserved in bacteria (DUF2188)]	4.1787548148352585
+PF09956 [Uncharacterized conserved protein (DUF2190)]	20.02787820562603
+PF09960 [Uncharacterised protein conserved in bacteria (DUF2194)]	60.3743186980343
+PF09966 [Uncharacterized protein conserved in bacteria (DUF2200)]	0.6958093527527222
+PF09967 [VWA-like domain (DUF2201)]	62.963423926055285
+PF09972 [Predicted membrane protein (DUF2207)]	38.07608448220754
+PF09979 [Uncharacterized protein conserved in bacteria (DUF2213)]	14.45378058921058
+PF09986 [Uncharacterized protein conserved in bacteria (DUF2225)]	41.131083168861
+PF09989 [CoA enzyme activase uncharacterised domain (DUF2229)]	181.15936962159049
+PF09991 [Predicted membrane protein (DUF2232)]	1.6446960726105915
+PF09997 [Predicted membrane protein (DUF2238)]	4.019259891729343
+PF10000 [ACT domain]	1.0217573784422194
+PF10009 [Uncharacterized protein conserved in bacteria (DUF2252)]	3.8813510804460933
+PF10011 [Predicted membrane protein (DUF2254)]	3.2533823971525395
+PF10020 [Uncharacterized protein conserved in bacteria (DUF2262)]	7.616412890741915
+PF10022 [Uncharacterized protein conserved in bacteria (DUF2264)]	110.69956631720144
+PF10031 [Small integral membrane protein (DUF2273)]	5.690480449245034
+PF10035 [Uncharacterized protein conserved in bacteria (DUF2179)]	476.87164075435044
+PF10040 [CRISPR-associated endoribonuclease Cas6]	32.42770009879201
+PF10050 [Predicted metal-binding protein (DUF2284)]	85.30965839356482
+PF10053 [Uncharacterized conserved protein (DUF2290)]	0.7984571912138575
+PF10054 [Predicted periplasmic lipoprotein (DUF2291)]	1.5888262648342986
+PF10055 [Uncharacterized small protein (DUF2292)]	1.9829253705617196
+PF10060 [Uncharacterized membrane protein (DUF2298)]	37.184545764502644
+PF10061 [Uncharacterized conserved protein (DUF2299)]	0.4597908202989988
+PF10062 [Predicted secreted protein (DUF2300)]	2.734859684375863
+PF10066 [Uncharacterized conserved protein (DUF2304)]	25.382821147919238
+PF10077 [Uncharacterized protein conserved in bacteria (DUF2314)]	2.7297414192148346
+PF10083 [Uncharacterized protein conserved in bacteria (DUF2321)]	3.6407926178777856
+PF10087 [Uncharacterized protein conserved in bacteria (DUF2325)]	69.96954546986004
+PF10088 [Uncharacterised protein conserved in bacteria (DUF2326)]	4.114902292218845
+PF10095 [Uncharacterized protein conserved in bacteria (DUF2333)]	1.0840073027590775
+PF10096 [Uncharacterized protein conserved in bacteria (DUF2334)]	4.361528026949101
+PF10098 [Uncharacterised protein conserved in bacteria (DUF2336)]	2.554393446105548
+PF10101 [Predicted membrane protein (DUF2339)]	6.885462532080875
+PF10105 [Uncharacterized protein conserved in bacteria (DUF2344)]	125.39869454095889
+PF10133 [Predicted RNA-binding protein]	24.114522501080085
+PF10137 [Predicted nucleotide-binding protein containing TIR-like domain]	10.212263195137153
+PF10369 [Small subunit of acetolactate synthase]	287.51976109554715
+PF10387 [Protein of unknown function (DUF2442)]	13.870784522986558
+PF10397 [Adenylosuccinate lyase C-terminus]	139.8106421427724
+PF10410 [DnaB-helicase binding domain of primase]	45.870570770075176
+PF10411 [Disulfide bond isomerase protein N-terminus]	6.259262985269751
+PF10414 [Sirohaem synthase dimerisation region]	3.34875722207786
+PF10417 [C-terminal domain of 1-Cys peroxiredoxin]	3.1752649743058816
+PF10418 [Iron-sulfur cluster binding domain of dihydroorotate dehydrogenase B]	361.9551751190793
+PF10423 [Bacterial AMP nucleoside phosphorylase N-terminus ]	3.006585039952216
+PF10431 [C-terminal, D2-small domain, of ClpB protein ]	487.23919814649844
+PF10438 [Cyclo-malto-dextrinase C-terminal domain]	63.36877916354291
+PF10592 [AIPR protein]	37.49819281840569
+PF10611 [Protein of unknown function (DUF2469)]	14.322557501326639
+PF10614 [Type VIII secretion system (T8SS), CsgF protein]	3.2369651788778437
+PF10627 [Curli assembly protein CsgE]	3.486326000069331
+PF10628 [Outer spore coat protein E (CotE)]	2.3400068533074045
+PF10635 [DisA bacterial checkpoint controller linker region ]	7.5893021755458445
+PF10651 [Domain of unknown function (DUF2479)]	3.745750063535631
+PF10677 [Protein of unknown function (DUF2490)]	27.420550423354168
+PF10678 [Protein of unknown function (DUF2492)]	19.353440140136428
+PF10684 [Putative biofilm-dependent modulation protein]	3.877204337838779
+PF10689 [Protein of unknown function (DUF2496)]	3.284220144992848
+PF10692 [Protein of unknown function (DUF2498)]	4.300764475585872
+PF10694 [Protein of unknown function (DUF2500)]	84.13228121430008
+PF10696 [Protein of unknown function (DUF2501)]	3.8849921227354423
+PF10697 [Protein of unknown function (DUF2502)]	7.105283967532604
+PF10704 [Protein of unknown function (DUF2508)]	12.973514569328522
+PF10706 [Aminoglycoside-2''-adenylyltransferase]	119.63240347976951
+PF10709 [Protein of unknown function (DUF2511)]	2.880894864028814
+PF10711 [Hypothetical protein (DUF2513)]	21.07400633475906
+PF10713 [Protein of unknown function (DUF2509) ]	4.177721213851197
+PF10719 [Late competence development protein ComFB]	8.512322380578123
+PF10728 [Domain of unknown function (DUF2520)]	106.8182311005881
+PF10729 [Cell division activator CedA]	2.7990512599370865
+PF10733 [Protein of unknown function (DUF2525)]	4.364555719003653
+PF10735 [Protein of unknown function (DUF2526)   ]	3.747379396209788
+PF10749 [Protein of unknown function (DUF2534)]	4.735387185803641
+PF10754 [Protein of unknown function (DUF2569)]	2.41289643305597
+PF10758 [Protein of unknown function (DUF2586)]	30.505675064854408
+PF10761 [Protein of unknown function (DUF2590)]	0.4829735507342424
+PF10762 [Protein of unknown function (DUF2583)   ]	3.813933071604598
+PF10766 [Multidrug efflux pump-associated protein AcrZ]	3.4812733536924196
+PF10769 [Protein of unknown function (DUF2594)]	3.4155889507925625
+PF10771 [Winged helix-turn-helix domain (DUF2582)]	287.961543280794
+PF10781 [Dextransucrase DSRB]	4.274699236339898
+PF10796 [Sigma-S stabilisation anti-adaptor protein ]	3.8882146544168203
+PF10807 [Protein of unknown function (DUF2541)]	3.6491334944364975
+PF10808 [Protein of unknown function (DUF2542) ]	2.9557981304935637
+PF10810 [Protein of unknown function (DUF2545)   ]	4.500597976471681
+PF10820 [Protein of unknown function (DUF2543)]	2.963808423530131
+PF10825 [Protein of unknown function (DUF2752)]	92.82353605389537
+PF10829 [Protein of unknown function (DUF2554)]	4.494195987884949
+PF10831 [Protein of unknown function (DUF2556)]	5.9663332634036745
+PF10836 [Protein of unknown function (DUF2574)  ]	3.598666754619823
+PF10840 [Protein of unknown function (DUF2645)]	4.0971459234564245
+PF10844 [Protein of unknown function (DUF2577)]	26.43087196724695
+PF10881 [Protein of unknown function (DUF2726)]	44.37224634869849
+PF10882 [Bacterial PH domain]	9.495054486775318
+PF10887 [Protein of unknown function (DUF2686)]	3.8798041091107227
+PF10897 [Protein of unknown function (DUF2713)]	3.6877895695894276
+PF10898 [Protein of unknown function (DUF2716)]	0.8530441935046359
+PF10899 [Putative abortive phage resistance protein AbiGi, antitoxin]	4.014500152388774
+PF10920 [Protein of unknown function (DUF2705)]	13.304229377168483
+PF10923 [P-loop Domain of unknown function (DUF2791)]	4.757388852006101
+PF10926 [Protein of unknown function (DUF2800)]	70.27754843875564
+PF10928 [Protein of unknown function (DUF2810)]	4.31562812441209
+PF10934 [Protein of unknown function (DUF2634)]	49.15297003116396
+PF10941 [Protein of unknown function DUF2620]	5.7369921520128235
+PF10946 [Protein of unknown function DUF2625]	3.3906532052472462
+PF10948 [Protein of unknown function (DUF2635)]	4.520216973753597
+PF10951 [Protein of unknown function (DUF2776)]	34.11222450134191
+PF10953 [Protein of unknown function (DUF2754)]	5.643307854776444
+PF10954 [Protein of unknown function (DUF2755)]	4.304560384213928
+PF10956 [Protein of unknown function (DUF2756)]	3.0608038085987768
+PF10962 [Protein of unknown function (DUF2764)]	53.75932789509572
+PF10964 [Protein of unknown function (DUF2766)]	3.0105351329101104
+PF10965 [Protein of unknown function (DUF2767)]	4.222568757847948
+PF10967 [Protein of unknown function (DUF2769)]	2.890113727593707
+PF10968 [Protein of unknown function (DUF2770)]	6.222732906302239
+PF10971 [Protein of unknown function (DUF2773)]	2.0177957717391486
+PF10973 [Protein of unknown function (DUF2799)]	4.36991275490784
+PF10974 [Protein of unknown function (DUF2804)]	5.922913930918819
+PF10979 [Protein of unknown function (DUF2786)]	13.525899822658474
+PF10987 [Protein of unknown function (DUF2806)]	1.2871489053103284
+PF10988 [Putative auto-transporter adhesin, head GIN domain]	144.60195769410592
+PF10990 [Protein of unknown function (DUF2809)]	13.930748363363703
+PF10996 [Beta-Casp domain]	97.25579662954134
+PF11007 [Spore coat associated protein JA (CotJA)]	95.0897886779448
+PF11010 [Protein of unknown function (DUF2848)]	0.8281946452590662
+PF11013 [Protein of unknown function (DUF2851)]	81.3955284895454
+PF11026 [Protein of unknown function (DUF2721)]	45.9428163480868
+PF11041 [Protein of unknown function (DUF2612)]	9.09959084759165
+PF11062 [Protein of unknown function (DUF2863)]	1.592349161208654
+PF11066 [Protein of unknown function (DUF2867)]	34.59109492191648
+PF11070 [Protein of unknown function (DUF2871)]	1.5549777013027366
+PF11074 [Domain of unknown function(DUF2779)]	0.3374198779102241
+PF11101 [Protein of unknown function (DUF2884)]	3.817905918554186
+PF11115 [Protein of unknown function (DUF2623)]	3.9342220486893495
+PF11119 [Protein of unknown function (DUF2633)]	5.605824040591241
+PF11143 [Protein of unknown function (DUF2919)]	26.824662603619004
+PF11146 [Protein of unknown function (DUF2905)]	0.5096203673264764
+PF11148 [Protein of unknown function (DUF2922)]	16.281148161967387
+PF11149 [Protein of unknown function (DUF2924)]	12.161877724426642
+PF11153 [Protein of unknown function (DUF2931)]	3.0022416476954827
+PF11159 [Protein of unknown function (DUF2939)]	1.1543546054182783
+PF11171 [Protein of unknown function (DUF2958)]	7.663180338316646
+PF11175 [Protein of unknown function (DUF2961)]	253.44608060311566
+PF11178 [Protein of unknown function (DUF2963)]	9.250255924687737
+PF11184 [Protein of unknown function (DUF2969)]	1.9620016450606623
+PF11185 [Protein of unknown function (DUF2971)]	29.803384082065467
+PF11188 [Protein of unknown function (DUF2975)]	84.6116054430388
+PF11193 [Protein of unknown function (DUF2812)]	50.52559487034569
+PF11195 [Protein of unknown function (DUF2829) ]	12.398157055419327
+PF11208 [Protein of unknown function (DUF2992)]	35.27826377106881
+PF11213 [Protein of unknown function (DUF3006)]	27.5608204059535
+PF11217 [Protein of unknown function (DUF3013)]	1.1923601800292507
+PF11220 [Protein of unknown function (DUF3015)]	1.7933570528579368
+PF11228 [Protein of unknown function (DUF3027)]	9.470420568653378
+PF11236 [Protein of unknown function (DUF3037)]	22.88712250730983
+PF11238 [Protein of unknown function (DUF3039)]	13.126387863853205
+PF11240 [Protein of unknown function (DUF3042)]	1.0019654679639198
+PF11241 [Protein of unknown function (DUF3043)]	8.279935295122813
+PF11245 [Protein of unknown function (DUF2544)]	3.7516821364334367
+PF11248 [Protein of unknown function (DUF3046)]	6.3818368726565575
+PF11253 [Protein of unknown function (DUF3052)]	10.86864220645115
+PF11254 [Protein of unknown function (DUF3053)]	3.3812224277563505
+PF11258 [Protein of unknown function (DUF3048) N-terminal domain]	67.29102081756771
+PF11268 [Protein of unknown function (DUF3071)]	8.806467617172249
+PF11273 [Protein of unknown function (DUF3073)]	12.516240552571169
+PF11276 [Protein of unknown function (DUF3078)]	84.85659027542508
+PF11283 [Protein of unknown function (DUF3084)]	0.74549782432353
+PF11288 [Protein of unknown function (DUF3089)]	1.9764763768508995
+PF11297 [Protein of unknown function (DUF3098)]	81.6449732667209
+PF11299 [Protein of unknown function (DUF3100)]	4.278294441753135
+PF11300 [Protein of unknown function (DUF3102)]	3.901389031300229
+PF11305 [Protein of unknown function (DUF3107)]	11.166348492975683
+PF11306 [Protein of unknown function (DUF3108)]	74.82195088390965
+PF11307 [Protein of unknown function (DUF3109)]	70.41100289625932
+PF11325 [Domain of unknown function (DUF3127)]	80.7464758904861
+PF11335 [Protein of unknown function (DUF3137) ]	22.884791029087125
+PF11348 [Protein of unknown function (DUF3150)]	1.755129794085247
+PF11350 [Protein of unknown function (DUF3152)]	11.859683856918618
+PF11361 [Protein of unknown function (DUF3159)]	9.663759780826586
+PF11363 [Protein of unknown function (DUF3164)]	2.533120470577443
+PF11364 [Protein of unknown function (DUF3165)]	0.5383967450807948
+PF11368 [Protein of unknown function (DUF3169)]	35.52408110303237
+PF11369 [Protein of unknown function (DUF3160)]	1.9953707267477558
+PF11372 [Domain of unknown function (DUF3173)]	23.701606444616523
+PF11376 [Protein of unknown function (DUF3179)]	0.9383486128550995
+PF11377 [Protein of unknown function (DUF3180)]	10.173942840466975
+PF11387 [Protein of unknown function (DUF2795)]	75.16265409897511
+PF11391 [Protein of unknown function (DUF2798)]	16.350363675687472
+PF11392 [Protein of unknown function (DUF2877)]	6.310394421450544
+PF11398 [Protein of unknown function (DUF2813)]	12.246038663512424
+PF11412 [Disulphide bond corrector protein DsbC]	9.060879007832561
+PF11436 [Protein of unknown function (DUF3199)]	4.74093069317516
+PF11443 [Domain of unknown function (DUF2828)]	30.347039559292156
+PF11449 [Putative, 10TM heavy-metal exporter]	58.72384293217247
+PF11452 [Protein of unknown function (DUF3000)]	10.810557977268127
+PF11457 [Protein of unknown function (DUF3021)]	25.386134093728504
+PF11459 [Transcriptional regulator, AbiEi antitoxin, Type IV TA system]	11.269058025883403
+PF11490 [DNA polymerase III polC-type N-terminus II]	0.7741958158171727
+PF11536 [Protein of unknown function (DUF3226)]	17.059907846988022
+PF11554 [Protein of unknown function (DUF3232)]	13.894777536508203
+PF11564 [Restriction endonuclease BpuJI - N terminal]	0.7879339201362885
+PF11589 [Domain of unknown function (DUF3244)]	85.69474341498552
+PF11604 [Copper binding periplasmic protein CusF]	2.3078303721571363
+PF11622 [Protein of unknown function (DUF3251)]	3.5943964920199507
+PF11638 [DnaA N-terminal domain]	55.43976226288442
+PF11644 [Protein of unknown function (DUF3256)]	60.28828266162725
+PF11655 [Protein of unknown function (DUF2589)   ]	69.46875809231067
+PF11658 [Cellulose biosynthesis protein BcsG]	1.6391298364301876
+PF11659 [Protein of unknown function (DUF3261)]	1.4908630921349113
+PF11667 [Putative zincin peptidase]	29.488625103115915
+PF11672 [zinc-finger-containing domain]	49.59150317861509
+PF11674 [Protein of unknown function (DUF3270)]	0.7630006397458132
+PF11680 [Protein of unknown function (DUF3276)]	55.33366168459515
+PF11683 [Protein of unknown function (DUF3278)]	0.7451591925614025
+PF11700 [Vacuole effluxer Atg22 like]	82.87634943235662
+PF11728 [Putative aromatic acid exporter C-terminal domain]	13.550498996589246
+PF11731 [Pathogenicity locus]	4.942861526943934
+PF11737 [Protein of unknown function (DUF3300)]	3.16199188716949
+PF11738 [Protein of unknown function (DUF3298)]	74.12167679893189
+PF11739 [Dicarboxylate transport]	2.2541692813360004
+PF11741 [AMIN domain]	3.9484032134215696
+PF11742 [Protein of unknown function (DUF3302)]	8.834408774303906
+PF11750 [Protein of unknown function (DUF3307)]	52.05660750000622
+PF11753 [Protein of unknwon function (DUF3310)]	20.491019469237678
+PF11755 [Protein of unknown function (DUF3311)]	1.0683607700579145
+PF11760 [Cobalamin synthesis G N-terminal]	124.98048968071244
+PF11761 [Cobalamin biosynthesis central region]	52.84755224116327
+PF11762 [L-arabinose isomerase C-terminal domain]	106.06620556626847
+PF11769 [Protein of unknown function (DUF3313)]	2.150206911071551
+PF11773 [Type II secretory pathway pseudopilin ]	1.0151225902705168
+PF11775 [Cobalamin biosynthesis protein CobT VWA domain]	20.605075848682908
+PF11777 [Protein of unknown function (DUF3316)]	53.270546373110804
+PF11784 [Protein of unknown function (DUF3320)]	6.743316070195077
+PF11791 [Aconitate B N-terminal domain]	3.1894100946177657
+PF11795 [Uncharacterized protein conserved in bacteria N-term (DUF3322)]	14.313194871102203
+PF11796 [Protein of unknown function N-terminus (DUF3323)]	10.771262233657952
+PF11805 [Protein of unknown function (DUF3326)]	4.474749947552756
+PF11809 [Domain of unknown function (DUF3330)]	3.901765813282102
+PF11810 [Domain of unknown function (DUF3332)]	55.783445109804994
+PF11818 [C-terminal domain of tail specific protease (DUF3340)]	2.4667714998262538
+PF11832 [Protein of unknown function (DUF3352)]	4.265481041972419
+PF11842 [Domain of unknown function (DUF3362)]	123.46653135038883
+PF11845 [Protein of unknown function (DUF3365)]	4.233240793461716
+PF11855 [Protein of unknown function (DUF3375)]	10.656313534042306
+PF11858 [Domain of unknown function (DUF3378)]	0.6803027443199471
+PF11862 [Domain of unknown function (DUF3382)]	3.5386315646753927
+PF11863 [Protein of unknown function (DUF3383)]	23.717716522210793
+PF11877 [Protein of unknown function (DUF3397)]	0.8628035974133755
+PF11880 [Domain of unknown function (DUF3400)]	1.0499261282238346
+PF11888 [Protein of unknown function (DUF3408)]	574.0495486427421
+PF11890 [Domain of unknown function (DUF3410)]	2.7992446313540085
+PF11893 [Domain of unknown function (DUF3413)]	18.89117513275164
+PF11897 [Protein of unknown function (DUF3417)]	82.71029234722518
+PF11898 [Domain of unknown function (DUF3418)]	15.95506106168784
+PF11906 [Protein of unknown function (DUF3426)]	2.0054586134090115
+PF11907 [Domain of unknown function (DUF3427)]	68.69647929993086
+PF11922 [Domain of unknown function (DUF3440)]	54.041402799498314
+PF11969 [Scavenger mRNA decapping enzyme C-term binding]	206.06553345243628
+PF11974 [Alpha-2-macroglobulin MG1 domain]	43.35176218548075
+PF12167 [Arm DNA-binding domain]	2.6766009612588086
+PF12168 [DNA polymerase III subunits tau domain IV DnaB-binding]	2.687552820514334
+PF12169 [DNA polymerase III subunits gamma and tau domain III]	100.49586772348673
+PF12170 [DNA polymerase III tau subunit V interacting with alpha]	2.687552820514334
+PF12186 [Acyl-CoA dehydrogenase C terminal]	52.07078310548885
+PF12224 [Putative amidoligase enzyme]	110.85013093079792
+PF12245 [Bacterial Ig-like domain (group 3)]	1.1764678185639375
+PF12399 [Branched-chain amino acid ATP-binding cassette transporter]	60.983437532055085
+PF12592 [Protein of unknown function (DUF3763)]	3.2644753345019093
+PF12633 [Adenylate cyclase NT domain]	3.7058691388729663
+PF12639 [DNase/tRNase domain of colicin-like bacteriocin]	12.535148464364827
+PF12652 [CotJB protein]	108.26567470289001
+PF12671 [Putative amidase domain]	34.77814348259643
+PF12679 [ABC-2 family transporter protein]	158.6511555225136
+PF12695 [Alpha/beta hydrolase family]	27.831585936682757
+PF12697 [Alpha/beta hydrolase family]	152.92505111323757
+PF12698 [ABC-2 family transporter protein]	768.3642910339652
+PF12715 [Abhydrolase family]	45.93468132144162
+PF12729 [Four helix bundle sensory module for signal transduction]	68.7143333624051
+PF12730 [ABC-2 family transporter protein]	225.63893482253405
+PF12733 [Cadherin-like beta sandwich domain]	32.00981673280836
+PF12762 [ISXO2-like transposase domain]	68.26474384027631
+PF12770 [CHAT domain]	8.90836387199125
+PF12792 [CSS motif domain associated with EAL ]	14.912912739172938
+PF12796 [Ankyrin repeats (3 copies)]	43.395333289210875
+PF12811 [Bax inhibitor 1 like ]	7.019308662491941
+PF12846 [AAA-like domain]	65.70824478838686
+PF12848 [ABC transporter]	511.2412619753586
+PF12852 [Cupin]	3.848875538342496
+PF12867 [DinB superfamily]	1.4427787920199797
+PF12876 [Sugar-binding cellulase-like]	3.616332294486507
+PF12890 [Dihydro-orotase-like]	58.49154185772114
+PF12894 [Anaphase-promoting complex subunit 4 WD40 domain]	1.2883887872653825
+PF12895 [Anaphase-promoting complex, cyclosome, subunit 3]	145.41597333248575
+PF12897 [Alanine-glyoxylate amino-transferase]	177.23105786398168
+PF12904 [Putative collagen-binding domain of a collagenase ]	35.909402642609024
+PF13000 [Acetyl-coenzyme A transporter 1]	5.254752231988558
+PF13004 [Putative binding domain, N-terminal]	111.02088186500565
+PF13086 [AAA domain]	250.29760829884955
+PF13087 [AAA domain]	215.19669074542304
+PF13088 [BNR repeat-like domain]	161.34591407962895
+PF13144 [Chaperone for flagella basal body P-ring formation]	6.204122231487306
+PF13166 [AAA domain]	22.66073527383812
+PF13173 [AAA domain]	824.120761159995
+PF13175 [AAA ATPase domain]	533.1718425443504
+PF13177 [DNA polymerase III, delta subunit]	510.35720844089144
+PF13189 [Cytidylate kinase-like family]	708.9001372943765
+PF13191 [AAA ATPase domain]	105.56427929581476
+PF13193 [AMP-binding enzyme C-terminal domain]	213.87602186637568
+PF13203 [Putative metallopeptidase domain]	16.812927423390718
+PF13205 [Bacterial Ig-like domain]	74.27344858846607
+PF13207 [AAA domain]	244.14513621687325
+PF13229 [Right handed beta helix region]	63.41563070626765
+PF13238 [AAA domain]	19.31766093241815
+PF13239 [2TM domain]	5.358464447093595
+PF13245 [AAA domain]	928.3780518181213
+PF13246 [Cation transport ATPase (P-type)]	171.23960978698875
+PF13279 [Thioesterase-like superfamily]	174.17634526779935
+PF13290 [Chitobiase/beta-hexosaminidase C-terminal domain]	263.1504448205175
+PF13291 [ACT domain]	287.5432394916809
+PF13302 [Acetyltransferase (GNAT) domain]	617.3304141133925
+PF13304 [AAA domain, putative AbiEii toxin, Type IV TA system]	2773.0061242020247
+PF13336 [Acetyl-CoA hydrolase/transferase C-terminal domain]	147.91042938020968
+PF13337 [Putative ATP-dependent Lon protease]	33.23434713888285
+PF13338 [Transcriptional regulator, AbiEi antitoxin]	1.0781530779016928
+PF13346 [ABC-2 family transporter protein]	134.87362737733946
+PF13354 [Beta-lactamase enzyme family]	268.3539786434438
+PF13356 [Arm DNA-binding domain]	27.618951660345036
+PF13358 [DDE superfamily endonuclease]	72.41581952786487
+PF13359 [DDE superfamily endonuclease]	1.8010239504799488
+PF13372 [Alginate export ]	6.028779702780299
+PF13380 [CoA binding domain]	52.991326710680774
+PF13382 [Adenine deaminase C-terminal domain]	75.28899707084898
+PF13386 [Cytochrome C biogenesis protein transmembrane region ]	29.377474548874957
+PF13401 [AAA domain]	103.0714726711647
+PF13420 [Acetyltransferase (GNAT) domain]	146.229554754148
+PF13421 [SPFH domain-Band 7 family]	120.57907472070951
+PF13427 [Domain of unknown function (DUF4111)]	11.057035716426583
+PF13442 [Cytochrome C oxidase, cbb3-type, subunit III ]	0.572478740870313
+PF13444 [Acetyltransferase (GNAT) domain]	17.97560035992662
+PF13473 [Cupredoxin-like domain]	9.307214382778504
+PF13476 [AAA domain]	519.6830355980757
+PF13479 [AAA domain]	59.13873016720224
+PF13480 [Acetyltransferase (GNAT) domain]	26.739128589947708
+PF13481 [AAA domain]	791.7134947840616
+PF13500 [AAA domain]	246.89611641966974
+PF13502 [AsmA-like C-terminal region]	42.20055414005679
+PF13508 [Acetyltransferase (GNAT) domain]	798.4079955599284
+PF13514 [AAA domain]	8.642560682629924
+PF13520 [Amino acid permease]	381.1725031125504
+PF13521 [AAA domain]	32.477887793746035
+PF13523 [Acetyltransferase (GNAT) domain]	2.96203399152836
+PF13527 [Acetyltransferase (GNAT) domain]	149.50241992589113
+PF13532 [2OG-Fe(II) oxygenase superfamily]	3.117738939486298
+PF13533 [Biotin-lipoyl like]	392.13202885912835
+PF13535 [ATP-grasp domain]	28.760410463035193
+PF13541 [Subunit ChlI of Mg-chelatase]	233.94221910162236
+PF13546 [DDE superfamily endonuclease]	180.67763017923735
+PF13549 [ATP-grasp domain]	66.51562312934485
+PF13555 [P-loop containing region of AAA domain]	82.85179241901368
+PF13561 [Enoyl-(Acyl carrier protein) reductase]	1630.7084458284176
+PF13563 [2'-5' RNA ligase superfamily]	4.459821674166425
+PF13584 [Oxygen tolerance]	65.99575505252753
+PF13585 [C-terminal domain of CHU protein family]	16.964965177154276
+PF13586 [Transposase DDE domain]	8.751147801284523
+PF13602 [Zinc-binding dehydrogenase]	14.73371584521737
+PF13604 [AAA domain]	447.8465538580695
+PF13606 [Ankyrin repeat]	21.88551178404603
+PF13610 [DDE domain]	6.7383137457611895
+PF13612 [Transposase DDE domain]	309.4588942169711
+PF13614 [AAA domain]	1276.4787995135805
+PF13620 [Carboxypeptidase regulatory-like domain]	1283.719289963048
+PF13622 [Thioesterase-like superfamily]	14.36411564171607
+PF13631 [Cytochrome b(N-terminal)/b6/petB]	0.8671433646862613
+PF13637 [Ankyrin repeats (many copies)]	22.731083590005632
+PF13640 [2OG-Fe(II) oxygenase superfamily]	2.5689899800832943
+PF13644 [DKNYY family]	2.87830529561171
+PF13650 [Aspartyl protease]	14.47702134390392
+PF13654 [AAA domain]	14.095295868212439
+PF13657 [HipA N-terminal domain]	199.1121553106204
+PF13671 [AAA domain]	40.635796702103484
+PF13673 [Acetyltransferase (GNAT) domain]	501.3987008017272
+PF13682 [Chemoreceptor zinc-binding domain]	0.5303709550920128
+PF13686 [DsrE/DsrF/DrsH-like family]	57.031791319007176
+PF13690 [Chemotaxis phosphatase CheX]	55.82015382639927
+PF13701 [Transposase DDE domain group 1]	141.07138090548582
+PF13710 [ACT domain]	186.1263816938794
+PF13715 [CarboxypepD_reg-like domain]	4685.0980294196825
+PF13720 [Udp N-acetylglucosamine O-acyltransferase; Domain 2]	127.00124228072966
+PF13727 [CoA-binding domain]	198.02065209616725
+PF13740 [ACT domain]	209.42566003815259
+PF13750 [Bacterial Ig-like domain (group 3)]	2.0156793792391667
+PF13751 [Transposase DDE domain]	442.2087726951771
+PF13754 [Domain of unknown function]	13.650444571106936
+PF13772 [AIG2-like family]	0.2880894864028814
+PF13808 [DDE_Tnp_1-associated]	49.26428268545997
+PF13817 [IS66 C-terminal element]	72.06003183103682
+PF13840 [ACT domain ]	160.86661769472366
+PF13857 [Ankyrin repeats (many copies)]	12.046652386466835
+PF13859 [BNR repeat-like domain]	73.69310717847932
+PF13872 [P-loop containing NTP hydrolase pore-1]	2.087333966391668
+PF13906 [C-terminus of AA_permease]	54.50246167028784
+PF13944 [Calycin-like beta-barrel domain]	34.62321341231433
+PF13991 [BssS protein family]	5.138838579812338
+PF14031 [Putative serine dehydratase domain]	5.921069972943837
+PF14052 [Capsule assembly protein Wzi]	48.41034520472076
+PF14072 [DNA-sulfur modification-associated]	8.948073744918478
+PF14102 [Capsule biosynthesis CapC]	1.9756636809722603
+PF14130 [Domain of unknown function (DUF4297)]	3.8673994230756903
+PF14194 [Cysteine-rich VLP]	253.99795590597452
+PF14196 [L-2-amino-thiazoline-4-carboxylic acid hydrolase]	156.47812886214555
+PF14205 [Cysteine-rich KTR]	178.17935889776146
+PF14206 [Cysteine-rich CPCC]	58.095733664306294
+PF14207 [DpnD/PcfM-like protein]	86.72980104178227
+PF14253 [Bacteriophage abortive infection AbiH]	57.65802645138817
+PF14262 [Carbohydrate-binding domain-containing protein Cthe_2159]	53.46845430601957
+PF14269 [Arylsulfotransferase (ASST)]	19.543844542447527
+PF14274 [Domain of unknown function (DUF4361)]	22.050359055191773
+PF14286 [DHHW protein]	126.78270113039889
+PF14305 [TupA-like ATPgrasp]	48.09355246965646
+PF14337 [Domain of unknown function (DUF4393)]	7.913049678877206
+PF14350 [Beta protein]	8.148639569802722
+PF14353 [CpXC protein]	15.048022596338946
+PF14355 [Abortive infection C-terminus]	1.2713110238681993
+PF14384 [BrnA antitoxin of type II toxin-antitoxin system]	6.217698332753451
+PF14397 [Sugar-transfer associated ATP-grasp]	64.59295200540183
+PF14399 [Butirosin biosynthesis protein H, N-terminal]	2.245536062992098
+PF14402 [7 transmembrane helices usually fused to an inactive transglutaminase]	2.05263759062053
+PF14403 [Circularly permuted ATP-grasp type 2 ]	12.553608384695167
+PF14412 [A nuclease family of the HNH/ENDO VII superfamily with conserved AHH]	5.03939353395624
+PF14428 [SCP1.201-like deaminase]	3.3868520245238747
+PF14480 [DNA polymerase III polC-type N-terminus I]	58.290490549530894
+PF14487 [Domain of unknown function (DUF4433)]	16.791628125937795
+PF14504 [CAP-associated N-terminal]	0.4971525907557981
+PF14507 [CppA C-terminal]	1.032940206892912
+PF14516 [AAA-like domain]	3.866126047951823
+PF14525 [AraC-binding-like domain]	2.30547904218041
+PF14526 [Integron-associated effector binding protein]	139.26249863152407
+PF14535 [AMP-binding enzyme C-terminal domain]	130.3881716150891
+PF14537 [Cytochrome c3]	26.953675698571836
+PF14542 [GCN5-related N-acetyl-transferase]	76.0305471908189
+PF14592 [Chondroitinase B]	3.622508915292541
+PF14657 [Arm DNA-binding domain]	182.6568608112489
+PF14683 [Polysaccharide lyase family 4, domain III]	1.2075104178103657
+PF14698 [Argininosuccinate lyase C-terminal]	140.02475773583268
+PF14743 [DNA ligase OB-like domain]	2.1501207136533447
+PF14840 [Processivity clamp loader gamma complex DNA pol III C-term]	2.635013837261704
+PF14863 [Alkyl sulfatase dimerisation]	31.469515425254823
+PF14864 [Alkyl sulfatase C-terminal]	26.21282943183531
+PF14873 [N-terminal domain of BNR-repeat neuraminidase]	48.003195939180095
+PF15516 [BpuSI N-terminal domain]	10.548354936118708
+PF15617 [C-C_Bond_Lyase of the TIM-Barrel fold]	20.401251408663846
+PF15632 [ATP-grasp in the biosynthetic pathway with Ter operon]	114.13459494122242
+PF15780 [Abnormal spindle-like microcephaly-assoc'd, ASPM-SPD-2-Hydin]	1.465672922486777
+PF15892 [BNR repeat-containing family member]	43.54804813406421
+PF15976 [CS1-pili formation C-terminal]	2.7771552770010786
+PF15980 [Putative Competence protein ComGF]	1.147227584894762
+PF16011 [Carbohydrate-binding family 9]	87.01795196779837
+PF16036 [Chalcone isomerase-like]	0.8703183384231049
+PF16078 [2-oxoglutarate dehydrogenase N-terminus]	1.1395605211387674
+PF16168 [Adhesin of bacterial autotransporter system, probable stalk ]	17.036175831465997
+PF16177 [Acetyl-coenzyme A synthetase N-terminus]	9.510570257637411
+PF16189 [Creatinase/Prolidase N-terminal domain]	142.2664761612033
+PF16193 [AAA C-terminal domain]	184.87002278031335
+PF16200 [C-terminal region of band_7]	3.9159864283908847
+PF16326 [ABC transporter C-terminal domain]	182.5400350460397
+PF16327 [Cytochrome c-type biogenesis protein CcmF C-terminal]	11.660083602021588
+PF16364 [Cell surface antigen C-terminus]	7.952543788277489
+PF16380 [Domain of unknown function]	6.7211947153342
+PF16403 [Domain of unknown function (DUF5011)]	65.10031758538776
+PF16404 [Domain of unknown function (DUF5012)]	0.5140518487814894
+PF16561 [Glycogen recognition site of AMP-activated protein kinase]	1.8159805507607514
+PF16592 [REC lobe of CRISPR-associated endonuclease Cas9]	27.732303455687653
+PF16593 [Bridge helix of CRISPR-associated endonuclease Cas9]	7.189022829424879
+PF16595 [PAM-interacting domain of CRISPR-associated endonuclease Cas9]	26.633856619458534
+PF16640 [Bacterial Ig-like domain (group 3)]	3.5187104813873025
+PF16654 [Diaminopimelic acid dehydrogenase C-terminal domain]	111.66461966937678
+PF16738 [Starch-binding module 26]	45.01028592997085
+PF16747 [Surface-adhesin protein E]	0.9165265520910274
+PF16774 [Baseplate protein]	4.414274388431247
+PF16792 [Phage tail base-plate attachment protein of Caudovirales ORF16]	6.295743310437554
+PF16813 [CRISPR-associated protein Csn2 subfamily St]	1.8523802647063319
+PF16822 [SGNH hydrolase-like domain, acetyltransferase AlgX]	83.08692332046108
+PF16838 [Caudoviral major tail protein N-terminus]	3.4012936586042257
+PF16861 [Carbamoyltransferase C-terminus]	1.1647524932823472
+PF16873 [Putative abortive phage resistance protein AbiGii toxin]	1.6739957049720828
+PF16884 [N-terminal domain of oxidoreductase]	2.467911091613123
+PF16886 [ATPsynthase alpha/beta subunit N-term extension]	133.58237477648024
+PF16901 [C-terminal domain of alpha-glycerophosphate oxidase]	13.088651422236394
+PF16924 [Dipicolinate synthase subunit A N-terminal domain]	33.59472067951546
+PF16929 [Accessory Sec system GspB-transporter]	21.74897450918194
+PF16962 [Putative ABC exporter]	6.713215694928015
+PF16980 [Putative citrate transport]	61.59690973643821
+PF16990 [Carbohydrate binding module (family 35)]	19.102320103582194
+PF16993 [Accessory Sec system protein Asp1]	18.3761091716882
+PF16996 [Accessory secretory protein Sec Asp4]	0.7115810314151172
+PF17000 [Accessory secretory protein Sec, Asp5]	0.7006336309318077
+PF17113 [Regulatory signalling modulator protein AmpE]	3.341838042273425
+PF17151 [Periplasmic sensor domain]	2.126322016950498
+PF17152 [Periplasmic sensor domain]	3.1477122172058594
+PF17153 [Periplasmic sensor domain, extracellular]	2.801863418716759
+PF17194 [Transcriptional regulator, AbiEi antitoxin N-terminal domain]	11.269058025883403
+PF17201 [Cache 3/Cache 2 fusion domain]	7.101586069057361
+PF17262 [Family of unknown function (DUF5328)]	2.8718516962941947
+PF17293 [Arm DNA-binding domain]	878.1836673412338
+PF17384 [RimP C-terminal SH3 domain]	78.6211165635421
+PF17389 [Bacterial alpha-L-rhamnosidase 6 hairpin glycosidase domain]	271.81656834893386
+PF17390 [Bacterial alpha-L-rhamnosidase C-terminal domain]	151.54618981826087
+PF17425 [Arylsulfotransferase Ig-like domain]	14.007023749123555
+PF17479 [Protein of unknown function (DUF3048) C-terminal domain]	65.4596171462822
+PF17645 []	1.117738788842104
+PF17657 []	419.08853481647856
+PF17668 []	47.13294211808482
+PF17726 []	9.892985102515974
+PF17727 []	9.020768091526554
+PF17728 []	10.598858065606441
+PF17761 []	313.1181391729276
+PF17763 []	195.23139601536732
+PF17782 []	32.215598858729116
+PF17783 []	146.12716378176742
+PF17803 []	2.3806822324833252
+PF17805 []	3.8858671967646474
+PF17810 []	56.16815852435538
+PF17837 []	5.30705363008212
+PF17839 []	1.9191084624494126
+PF17862 []	291.9956349820653
+PF17863 []	259.87945876984924
+PF17864 []	209.92738774950536
+PF17866 []	31.757771850866526
+PF17868 []	33.74963248081143
+PF17871 []	413.1094937115678
+PF17876 []	165.06319756159874
+PF17892 []	8.987771905552279
+PF17893 []	0.9750028555447517
+PF17894 []	0.9750028555447517
+PF17936 []	11.74804594543114
+PF17944 []	63.92015240874511
+PF17948 []	3.0287808003822936
+PF17953 []	28.25586759106182
+PF17955 []	2.8718516962941947
+PF17957 []	5.330015610311311
+PF17961 []	0.3261979376516599
+PF17962 []	19.83020851364815
+PF17963 []	23.08734387811232
+PF17970 []	2.86326810706148
+PF17972 []	13.226280822784794
+PF17973 []	80.51002319037087
+PF17989 []	61.35678068354843
+PF17996 []	84.18998749681948
+PF17998 []	17.569389890368218
+PF18011 []	3.0166170220675053
+PF18019 []	23.636819183484423
+PF18050 []	36.48108179338197
+PF18061 []	2.114457334107208
+PF18070 []	2.114457334107208
+PF18089 []	0.6226588378982723
+PF18094 []	9.79416026364586
+PF18099 []	3.588196507927462
+PF18134 []	1.0881452287626907
+PF18146 []	45.15978263521171
+PF18152 []	85.0763863650349
+PF18211 []	30.01295182894978
+PF18220 []	0.6190153152866101
+PF18259 []	40.36085583298147
+PF18283 []	14.3141844122555
+PF18284 []	2.6523722946876704
+PF18305 []	8.747795623194824
+PF18338 []	0.9215923876255442
+PF18344 []	26.202966249441094
+PF18395 []	19.239915542072012
+PF18406 []	12.517794027523234
+PF18419 []	1.1933018533253756
+PF18425 []	78.26541898926847
+PF18427 []	4.023034857413243
+PF18430 []	73.62490247411445
+PF18470 []	4.977886111548947
+PF18483 []	3.5639728527927055
+PF18500 []	3.521093722701884
+PF18525 []	0.9750028555447517
+PF18537 []	23.77405787243486
+PF18612 []	3.7880493717815233
+PF18651 []	0.7831601884213715
+PF18652 []	0.6190153152866101
+PF18709 []	1.8284488041272242
+PF18710 []	1.9241345170802975
+PF18719 []	0.6285588794244685
+PF18742 []	8.478689909480941
+PF18760 []	7.583562880256213
+PF18763 []	0.616051434041751
+PF18789 []	53.961723876982134
+PF18836 []	1.4596533977745993
+PF18860 []	22.586215733985906
+PF18862 []	1.2713110238681993
+PF18863 []	8.659737422671725
+PF18864 []	4.027450059321799
+PF18883 []	14.74062546216369
+PF18889 []	22.645774400714902
+PF18909 []	15.00004393145772
+PF18927 []	13.389139734387385
+PF18938 []	1.0813895599366696
+PF19076 []	5.3774966705943905
+PF19077 []	40.08551670680659
+PF19085 []	15.659112004591355
+PF19127 []	271.68286461941767
+PF19190 []	61.04679931542967
+PF19266 []	2.595120382427384
+PF19268 []	4.044049279876471
+PF19269 []	199.89785709844466
+PF19288 []	14.968974687761127
+PF19293 []	98.0138718658694
+PF19300 []	111.85862208583788
+PF19303 []	83.62006708056131
+PF19328 []	7.943948962476819
+PF19368 []	27.855731881553247
+PF19420 []	14.919434277089222
+PF19425 []	7.097811686664106
+PF19436 []	26.28591622494932
+PF19567 []	208.24032918320722
+PF19571 []	138.07351988554373
+PF19576 []	77.20063732221696
+PF19577 []	21.353364492850968
+PF19769 []	0.2815045838565299
+PF19975 []	5.616492421871829
+PF19993 []	5.136717032101959
+PF20030 []	137.6605410820559
+PF20091 []	4.596627805272641
+PF20251 []	45.466674907801526
+PF20274 []	15.877454306405335
+PF20276 []	2.111284378923974
+PF20277 []	2.4161175928043503
+PF20279 []	0.40519599191470207
+PF20280 []	3.3665126770997302
+PF20282 []	13.624591745917199
+PF20283 []	16.063578025635906
+PF20423 []	2.938214222981512
+PF20434 []	552.3940878387132
+PF20442 []	27.56391545874356
+PF20446 []	47.53319189257199
+PF20578 []	18.30869177862933
+PF20616 []	6.594979442672507
+PF20712 []	3.7477979388188767
+PF20747 []	4.852862173133326
+PF20789 []	10.97008321059225
+PF20791 []	77.94832299002631
+PF20794 []	2.228577955530861
+PF20824 []	33.45048743586629
+PF20914 []	2.786353869782907
+PF20921 []	87.26115662290938
+PF20938 []	10.054744548891616
+PF20953 []	5.437280318324755
+PF20954 []	6.463847291737516
+PF20955 []	3.6115135615041627
+PF20979 []	219.91512073464312
+PF20990 []	45.743980806956635
+PF21018 []	215.02417875035354
+PF21085 []	2.321486173175818
+PF21095 []	22.141583782232253
+PF21118 []	2.6074285749834765
+PF21133 []	0.58850187569236
+PF21135 []	1.3632611922611824
+PF21142 []	2.86326810706148
+PF21157 []	12.957218646437866
+PF21190 []	1.0870306113708723
+PF21209 []	16.06250411792108
+PF21212 []	20.52978843752803
+PF21254 []	0.7220394661200158
+PF21291 []	3.033196949197217
+PF21317 []	74.06920875273427
+PF21347 []	9.058337423166321
+PF21350 []	1.226790404355305
+PF21368 []	116.02044029798857
+PF21384 []	0.7568432242371423
+PF21445 []	177.06050022385884
+PF21448 []	12.422390165238708
+PF21467 []	81.11090452547437
+PF21474 []	3.0328767665495184
+PF21537 []	124.20916433751762
+PF21540 []	87.00196091933518
+PF21543 []	1.307875278979453
+PF21570 []	4.022909575704016
+PF21605 []	2.96444081508565
+PF21615 []	10.036136420732335
+PF21694 []	113.1365665447316
+PF21715 []	2.761975302264477
+PF21716 []	14.655978839664877
+PF21765 []	2.86326810706148
+PF21766 []	7.2849974125295915
+PF21784 []	7.635216306807719
+PF21785 []	4.3249685972706695
+PF21786 []	1.4544403499254042
+PF21817 []	2.2193706099269077
+PF21821 []	13.980602779797008
+PF21825 []	22.85924381231211
+PF21918 []	2.234703185174401
+PF21986 []	2.8947453201058755
+PF22008 []	23.363692677037733
+PF22054 []	13.987901128491439
+PF22057 []	23.86629125059354
+PF22073 []	0.40360295757743436
+PF22095 []	1.1456581901137841
+PF22206 []	13.248842630368875
+PF22208 []	18.2490394562976
+PF22222 []	3.2824420073940432
+PF22256 []	1.583760983625993
+PF22335 []	35.28192295201339
+PF22359 []	59.785888642858055
+PF22452 []	3.512926283223548
+PF22468 []	359.38342383042107
+PF22494 []	2.384145146502599
+PF22527 []	29.98244317746082
+PF22548 []	79.68824967474843
+PF22555 []	5.131054092913604
+PF22587 []	3.0328767665495184
+PF22590 []	130.19185355802637
+PF22608 []	166.70026673094924
+PF22619 []	6.757387356755494
+PF22624 []	9.75671692512482
+PF22629 []	235.21997946361697
+PF22678 []	3.4753652327966655
+PF22702 []	18.62933942626879
+PF22769 []	30.232543669976554
+PF22815 []	1.2335099136123373
+PF22816 []	0.6266709817300842
+PF22817 []	6.411473885997068
+PF22818 []	2.2168485978701726
+PF22847 []	29.200859367543007
+PF22848 []	134.49846382164998
+PF22866 []	4.564710309827605
+PF22879 []	17.6756614497105
+PF22919 []	486.9531257282386
+Unclassified	796862.0531094044
