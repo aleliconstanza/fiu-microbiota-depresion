@@ -1,0 +1,4 @@
+lecturas 79,464,078 -> 71,545,414 (90.0 %); Q30 0.942 -> 0.947; GC despues 48.0 %
+desvio maximo de composicion de bases (desde la pos. 1 de la lectura recortada, FRONT=15): 0.8 puntos (limite 3.0)
+adaptadores residuales (5 adaptadores, 600,000 lecturas): 0.000 % (limite 0.05 %)
+VEREDICTO: OK

@@ -1,0 +1,35 @@
+	SRR16681846
+k_Bacteria;p_Actinomycetota;c_Actinomycetes	1185449
+k_Bacteria;p_Actinomycetota;c_Coriobacteriia	1471235
+k_Bacteria;p_Actinomycetota;c_Unclassified Actinomycetota	9505
+k_Bacteria;p_Bacillota;c_Bacilli	1549574
+k_Bacteria;p_Bacillota;c_Bacillota bacterium (no class in NCBI)	879
+k_Bacteria;p_Bacillota;c_Candidatus Avanaerovorax (no class in NCBI)	13
+k_Bacteria;p_Bacillota;c_Clostridia	35415535
+k_Bacteria;p_Bacillota;c_Erysipelotrichia	973301
+k_Bacteria;p_Bacillota;c_Firmicutes bacterium (no class in NCBI)	1320
+k_Bacteria;p_Bacillota;c_Negativicutes	1064578
+k_Bacteria;p_Bacillota;c_Unclassified Bacillota	1032257
+k_Bacteria;p_Bacteroidota;c_Bacteroidia	24838282
+k_Bacteria;p_Bacteroidota;c_Unclassified Bacteroidota	7157
+k_Bacteria;p_Campylobacterota;c_Epsilonproteobacteria	52
+k_Bacteria;p_Elusimicrobiota;c_Elusimicrobia	28
+k_Bacteria;p_Fusobacteriota;c_Fusobacteriia	17
+k_Bacteria;p_Pseudomonadota;c_Betaproteobacteria	282232
+k_Bacteria;p_Pseudomonadota;c_Gammaproteobacteria	1252085
+k_Bacteria;p_Pseudomonadota;c_Proteobacteria bacterium (no class in NCBI)	266
+k_Bacteria;p_Pseudomonadota;c_Pseudomonadota bacterium (no class in NCBI)	584
+k_Bacteria;p_Pseudomonadota;c_Unclassified Pseudomonadota	14143
+k_Bacteria;p_Synergistota;c_Synergistia	18
+k_Bacteria;p_Thermodesulfobacteriota;c_Desulfovibrionia	5820
+k_Bacteria;p_Unclassified Bacteria;c_Unclassified Bacteria	490113
+k_Eukaryota;p_Arthropoda;c_Insecta	60
+k_No CDS;p_No CDS;c_No CDS	1686178
+k_Unclassified;p_Unclassified;c_Unclassified	883350
+k_Unmapped;p_Unmapped;c_Unmapped	2283998
+k_Viruses;p_Bacteriophage sp. (no phylum in NCBI);c_Bacteriophage sp. (no class in NCBI)	124083
+k_Viruses;p_Phixviricota;c_Malgrandaviricetes	132
+k_Viruses;p_Unclassified Viruses;c_Unclassified Viruses	58225
+k_Viruses;p_Uroviricota;c_Caudoviricetes	53775
+k_Viruses;p_virus sp. ctML55 (no phylum in NCBI);c_virus sp. ctML55 (no class in NCBI)	54
+k_Viruses;p_virus sp. ctyg714 (no phylum in NCBI);c_virus sp. ctyg714 (no class in NCBI)	2280
