@@ -1,0 +1,39 @@
+	SRR15966662
+k_Archaea;p_Euryarchaeota	36
+k_Archaea;p_Nanoarchaeota	37
+k_Bacteria;p_Acidobacteriota	52
+k_Bacteria;p_Actinomycetota	873116
+k_Bacteria;p_Bacillota	43438755
+k_Bacteria;p_Bacteroidota	14633786
+k_Bacteria;p_Campylobacterota	517
+k_Bacteria;p_Candidatus Cloacimonadota	13
+k_Bacteria;p_Chlamydiota	16
+k_Bacteria;p_Chloroflexota	33
+k_Bacteria;p_Cyanobacteriota	18
+k_Bacteria;p_Kiritimatiellota	114
+k_Bacteria;p_Mycoplasmatota	3414
+k_Bacteria;p_Myxococcota	106
+k_Bacteria;p_Nitrospirota	91
+k_Bacteria;p_Planctomycetota	22
+k_Bacteria;p_Pseudomonadota	164087
+k_Bacteria;p_Spirochaetota	153
+k_Bacteria;p_Synergistota	76
+k_Bacteria;p_Thermodesulfobacteriota	7358
+k_Bacteria;p_Unclassified Bacteria	366215
+k_Bacteria;p_Verrucomicrobiota	30981
+k_Bacteria;p_bacterium 1XD21-13 (no phylum in NCBI)	9
+k_Bacteria;p_bacterium 1xD42-87 (no phylum in NCBI)	25
+k_Bacteria;p_bacterium 210702-DFI.5.13 (no phylum in NCBI)	72
+k_Bacteria;p_bacterium 210917-SL.2.15 (no phylum in NCBI)	33
+k_Bacteria;p_bacterium TM462 (no phylum in NCBI)	19
+k_Eukaryota;p_Arthropoda	38
+k_Eukaryota;p_Chordata	62
+k_No CDS;p_No CDS	1016672
+k_Unclassified;p_Unclassified	1839240
+k_Unmapped;p_Unmapped	4753979
+k_Viruses;p_Bacteriophage sp. (no phylum in NCBI)	32137
+k_Viruses;p_Hofneiviricota	533
+k_Viruses;p_Phixviricota	372
+k_Viruses;p_Unclassified Viruses	328090
+k_Viruses;p_Uroviricota	361386
+k_Viruses;p_virus sp. ctyg714 (no phylum in NCBI)	589
